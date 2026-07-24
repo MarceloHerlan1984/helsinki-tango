@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { format } from "date-fns";
 import Section from "@/components/Section";
+import AppearOnScroll from "@/components/AppearOnScroll";
 import {
   sanityClient,
   sanityEnabled,
@@ -65,7 +66,7 @@ export default function UpcomingMilongas() {
   if (!ready || items.length === 0) return null;
 
   return (
-    <Section className="pt-20 md:pt-32">
+    <Section className="pt-20 md:pt-22">
       <h2
         className="text-[hsl(var(--editorial-text))] w-full mb-12 pb-4 border-b border-border text-left"
         style={{
@@ -75,8 +76,21 @@ export default function UpcomingMilongas() {
           fontWeight: 600,
         }}
       >
-        Upcoming Milongas
+        Tango Events & Milongas in Helsinki
       </h2>
+
+      <AppearOnScroll className="mb-14">
+        <div>
+          <h3>
+            Tango Club Helsinki brings unique Argentine tango experiences to
+            Helsinki with international DJs, world-class tango performances and
+            special events throughout the year. Our tango events in Helsinki
+            welcome dancers from Finland and around the world, creating
+            unforgettable evenings of music, connection and authentic tango
+            culture.
+          </h3>
+        </div>
+      </AppearOnScroll>
 
       <div className="grid w-full gap-12 md:grid-cols-2 lg:grid-cols-3 text-left">
         {items.map((m) => (
@@ -97,19 +111,9 @@ export default function UpcomingMilongas() {
                 )}
               </div>
 
-              <p className="text-[1.3rem] uppercase tracking-[0.2rem] text-muted-foreground mb-2">
-                {format(new Date(m.date), "EEE, MMM d")}
-                {m.time ? ` · ${m.time}` : ""}
-                {m.location ? ` · ${m.location}` : ""}
-              </p>
-
               <h3 className="text-[2.4rem] md:text-[2.8rem] font-semibold leading-tight mb-6">
                 {m.title}
               </h3>
-
-              <span className="mt-auto inline-flex self-center  items-center text-[1.4rem] font-medium px-6 h-[44px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors">
-                View Details
-              </span>
             </Link>
           </div>
         ))}

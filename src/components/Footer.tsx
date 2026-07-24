@@ -8,115 +8,70 @@ const Footer = () => {
   const { theme, setTheme } = useTheme();
 
   return (
-    <footer className="border-t border-border mt-24">
-      <div className="py-12 px-6 md:px-[calc(18vw-10rem)]">
-        <div className="max-w-[138rem] mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
-            {/* THEME */}
-            <div className="flex flex-col gap-3 items-center lg:items-start">
-              <Link to="/">
-                <img
-                  src="/footerimage.png"
-                  alt="Tango Club Helsinki"
-                  className="w-60 h-auto"
-                />
-              </Link>
-            </div>
-            {/* NAVIGATION */}
-            <nav className="flex flex-col gap-3 items-center lg:items-start">
-              <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
-                Navigation
-              </h3>
+    <footer className="border-t border-border m-10">
+      {/* BRAND */}
+      <div className="flex flex-col gap-6 items-center lg:items-start w-full">
+        <Link to="/">
+          <img
+            src="/footerimage.png"
+            alt="Tango Club Helsinki"
+            className="w-60 h-auto"
+          />
+        </Link>
 
-              <Link to="/registration" className={linkCls}>
-                Classes
-              </Link>
-              <Link to="/events" className={linkCls}>
-                Events
-              </Link>
-              <Link to="/milongas" className={linkCls}>
-                Milongas
-              </Link>
-              <Link to="/gallery" className={linkCls}>
-                Gallery
-              </Link>
-            </nav>
+        <p className="text-[1.4rem] leading-[1.8] text-muted-foreground text-center lg:text-left max-w-[28rem]">
+          Argentine tango, milongas and special events in Helsinki, Finland.
+        </p>
 
-            {/* SOCIAL */}
-            <div className="flex items-center gap-5 flex-col justify-center">
-              <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
-                Follow
-              </h3>
+        {/* SOCIAL ICONS */}
+        <div className="flex justify-center lg:justify-start items-center gap-6 mt-1">
+          <a
+            href="https://www.instagram.com/neotangohelsinki/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
+          >
+            <Instagram size={20} />
+          </a>
 
-              <div className="flex items-center gap-5 flex-col justify-center">
-                <a
-                  href="https://www.instagram.com/neotangohelsinki/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
-                >
-                  <Instagram size={16} />
-                </a>
+          <a
+            href="https://www.facebook.com/TangoClubHki/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            className="transition-all duration-300 hover:text-blue-400 hover:scale-110"
+          >
+            <Facebook size={20} />
+          </a>
 
-                <a
-                  href="https://www.facebook.com/TangoClubHki/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-all duration-300 hover:text-blue-400 hover:scale-110"
-                >
-                  <Facebook size={16} />
-                </a>
+          <a
+            href="https://www.youtube.com/@neotangohelsinki"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Youtube"
+            className="transition-all duration-300 hover:text-red-400 hover:scale-110"
+          >
+            <Youtube size={20} />
+          </a>
 
-                <a
-                  href="https://www.youtube.com/@neotangohelsinki"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-all duration-300 hover:text-red-400 hover:scale-110"
-                >
-                  <Youtube size={16} />
-                </a>
+          <a
+            href="https://www.tiktok.com/@tangoneohelsinki"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+            className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
+          >
+            <Music2 size={20} />
+          </a>
 
-                <a
-                  href="https://www.tiktok.com/@tangoneohelsinki"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
-                >
-                  <Music2 size={16} />
-                </a>
-
-                <a
-                  href="mailto:tangoclubhelsinki@gmail.com"
-                  className="transition-all duration-300 hover:text-cyan-400 hover:scale-110"
-                >
-                  <Mail size={16} />
-                </a>
-              </div>
-            </div>
-
-            {/* LEGAL */}
-            <nav className="flex flex-col gap-3 items-center lg:items-start">
-              <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
-                Legal
-              </h3>
-
-              <Link to="/privacy" className={linkCls}>
-                Privacy Policy
-              </Link>
-
-              <Link to="/terms" className={linkCls}>
-                Terms
-              </Link>
-
-              <Link to="/videos" className={linkCls}>
-                Videos
-              </Link>
-
-              <p className="text-[1.3rem] text-muted-foreground mt-2">
-                © {new Date().getFullYear()}
-              </p>
-            </nav>
-          </div>
+          <a
+            href="mailto:tangoclubhelsinki@gmail.com"
+            aria-label="Email"
+            className="transition-all duration-300 hover:text-cyan-400 hover:scale-110"
+          >
+            <Mail size={20} />
+          </a>
         </div>
       </div>
     </footer>
