@@ -1,0 +1,327 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* ☀️ PREMIUM TANGO LIGHT THEME */
+    --background: 0 0% 100%;
+    --foreground: 220 25% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 10%;
+
+    /* 🎯 Core brand colors */
+    --primary: 210 90% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-light: 210 80% 60%;
+    --primary-glow: 210 100% 85%;
+
+    --secondary: 350 70% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 38 85% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --accent-red: 350 70% 50%;
+
+    /* 🧊 Surfaces */
+    --muted: 220 15% 96%;
+    --muted-foreground: 220 10% 40%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 210 90% 45%;
+
+    --radius: 1.2rem;
+
+    /* ✨ Editorial text */
+    --editorial-text: 220 25% 10%;
+    --editorial-text-light: 220 10% 40%;
+    --editorial-tag: 210 90% 45%;
+    --editorial-tag-bg: 220 15% 96%;
+    --editorial-hover: 220 15% 94%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(210 90% 45%), hsl(350 70% 45%));
+
+    --gradient-hero: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(220 15% 96%) 45%, hsl(350 60% 90%) 100%);
+
+    --gradient-accent: linear-gradient(90deg, hsl(350 70% 45%), hsl(38 85% 55%));
+
+    /* 📱 Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 25% 10%;
+    --sidebar-primary: 210 90% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 96%;
+    --sidebar-accent-foreground: 220 25% 10%;
+    --sidebar-border: 220 15% 88%;
+    --sidebar-ring: 210 90% 45%;
+  }
+
+  .dark {
+    --background: 220 25% 6%;
+    --foreground: 220 15% 92%;
+
+    --card: 220 20% 10%;
+    --card-foreground: 220 15% 92%;
+
+    --popover: 220 20% 10%;
+    --popover-foreground: 220 15% 92%;
+
+    --primary: 210 90% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-light: 210 80% 70%;
+    --primary-glow: 210 100% 20%;
+
+    --secondary: 350 70% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 38 85% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --accent-red: 350 70% 50%;
+
+    --muted: 220 20% 12%;
+    --muted-foreground: 220 10% 65%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 18%;
+    --input: 220 15% 18%;
+    --ring: 210 90% 60%;
+
+    --editorial-text: 220 15% 92%;
+    --editorial-text-light: 220 10% 65%;
+    --editorial-tag: 210 90% 60%;
+    --editorial-tag-bg: 220 20% 12%;
+    --editorial-hover: 220 20% 14%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(210 90% 60%), hsl(350 70% 45%));
+
+    --gradient-hero: linear-gradient(135deg, hsl(220 25% 6%) 0%, hsl(220 20% 10%) 45%, hsl(350 60% 25%) 100%);
+
+    --gradient-accent: linear-gradient(90deg, hsl(350 70% 45%), hsl(38 85% 55%));
+
+    --sidebar-background: 220 25% 6%;
+    --sidebar-foreground: 220 15% 92%;
+    --sidebar-primary: 210 90% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 10%;
+    --sidebar-accent-foreground: 220 15% 92%;
+    --sidebar-border: 220 15% 18%;
+    --sidebar-ring: 210 90% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-size: 1.6rem;
+    -webkit-font-smoothing: antialiased;
+    -moz-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 2;
+  }
+  html {
+    font-size: 62.5%;
+  }
+
+  @media (min-width: 40em) {
+    body {
+      font-size: 1.8rem;
+    }
+  }
+}
+
+/* Add the keyframes definition */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer components {
+  .blog-feed__item {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  .blog-feed__item.animate-fadeInUp {
+    animation: fadeInUp 0.3s ease-out forwards;
+  }
+
+  /* Stagger delays for grid layouts */
+  @media (min-width: 32em) {
+    .blog-feed__item:nth-child(2).animate-fadeInUp {
+      animation-delay: 150ms;
+    }
+  }
+
+  @media (min-width: 60em) {
+    .blog-feed__item:nth-child(2).animate-fadeInUp {
+      animation-delay: 150ms;
+    }
+    .blog-feed__item:nth-child(3).animate-fadeInUp {
+      animation-delay: 300ms;
+    }
+  }
+
+  /* About Page Animations */
+  @keyframes gradientShift {
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  @keyframes pulse {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+  }
+
+  @keyframes drawLine {
+    from {
+      height: 0;
+    }
+    to {
+      height: 100%;
+    }
+  }
+
+  @keyframes slideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .gradient-background {
+    background: linear-gradient(-45deg, hsl(217 100% 95%), hsl(320 98% 95%), hsl(27 100% 95%), hsl(217 100% 95%));
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+  }
+
+  .float-animation {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .pulse-animation {
+    animation: pulse 2s ease-in-out infinite;
+  }
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes video-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-video-marquee {
+  animation: video-marquee 80s linear infinite;
+}
+
+.animate-video-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.35s ease;
+}
