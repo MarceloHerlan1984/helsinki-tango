@@ -7,12 +7,7 @@ import heroPhoto from "@/assets/herophoto.jpeg";
 import Section from "@/components/Section";
 import InviteFriend from "@/components/InviteFriend";
 import UpcomingMilongas from "@/components/UpcomingMilongas";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import milonga1 from "/classes/g8.jpg";
 import milonga2 from "/classes/g7.jpg";
 import milonga3 from "/classes/g4.jpg";
@@ -112,7 +107,7 @@ export default function HomeFI() {
 
                 <AppearOnScroll delay={100}>
                   <h1 className="text-[4.2rem] md:text-[6.2rem] lg:text-[7rem] font-semibold leading-[1.05] tracking-[-0.02em] mb-10">
-                    Argentiinalaista
+                    Argentiinalainen
                     <br />
                     Tangoa
                     <br />
@@ -122,11 +117,9 @@ export default function HomeFI() {
 
                 <AppearOnScroll delay={200}>
                   <p className="text-[1.8rem] md:text-[2rem] leading-[1.6] text-muted-foreground max-w-[58rem] mb-12">
-                    Tango Club Helsinki tarjoaa viikoittaisia argentiinalaisen
-                    tangon kursseja, alkeiskursseja, milongoja, työpajoja ja
-                    yksityistunteja Helsingin sydämessä. Opi tanssimaan
-                    kokeneiden opettajien johdolla ja liity ystävälliseen
-                    kansainväliseen tanssiyhteisöön.
+                    Tango Club Helsinki tarjoaa viikoittaisia argentiinalaisen tangon kursseja, alkeiskursseja,
+                    milongoja, työpajoja ja yksityistunteja Helsingin sydämessä. Opi tanssimaan kokeneiden opettajien
+                    johdolla ja liity ystävälliseen kansainväliseen tanssiyhteisöön.
                   </p>
                 </AppearOnScroll>
 
@@ -182,24 +175,21 @@ export default function HomeFI() {
           <AppearOnScroll delay={200}>
             <div className="space-y-6 text-[1.8rem] leading-[1.8] text-muted-foreground">
               <p>
-                Tango Club Helsinki tarjoaa korkeatasoisia argentiinalaisen
-                tangon kursseja kaiken tasoisille tanssijoille. Olitpa
-                aloittelija tai kokenut tanssija, löydät meiltä viikoittaiset
-                tunnit, milongat, työpajat ja inspiroivan yhteisön.
+                Tango Club Helsinki tarjoaa korkeatasoisia argentiinalaisen tangon kursseja kaiken tasoisille
+                tanssijoille. Olitpa aloittelija tai kokenut tanssija, löydät meiltä viikoittaiset tunnit, milongat,
+                työpajat ja inspiroivan yhteisön.
               </p>
 
               <p>
                 Studiomme sijaitsee osoitteessa
-                <strong> Kuortaneenkatu 13B, Helsinki</strong>. Järjestämme
-                säännöllisesti alkeiskursseja, jatkotunteja, neotango-iltoja
-                sekä kansainvälisiä tango-opettajia ja tapahtumia ympäri vuoden.
+                <strong> Kuortaneenkatu 13B, Helsinki</strong>. Järjestämme säännöllisesti alkeiskursseja, jatkotunteja,
+                neotango-iltoja sekä kansainvälisiä tango-opettajia ja tapahtumia ympäri vuoden.
               </p>
 
               <p>
                 {" "}
-                Argentiinalainen tango on paljon enemmän kuin tanssi – se on
-                musiikkia, yhteyttä, improvisaatiota ja elämyksiä, jotka tuovat
-                ihmisiä yhteen.
+                Argentiinalainen tango on paljon enemmän kuin tanssi – se on musiikkia, yhteyttä, improvisaatiota ja
+                elämyksiä, jotka tuovat ihmisiä yhteen.
               </p>
             </div>
           </AppearOnScroll>
@@ -258,12 +248,10 @@ export default function HomeFI() {
         <AppearOnScroll className="mb-14">
           <div>
             <h3>
-              Tango Club Helsinki järjestää perinteisiä milongoja,
-              neotango-iltoja, työpajoja ja kansainvälisiä tangotapahtumia
-              ympäri vuoden. Tapahtumamme kokoavat yhteen tanssijoita
-              Helsingistä, muualta Suomesta ja eri puolilta maailmaa. Koe aito
-              argentiinalaisen tangon tunnelma, huippuluokan DJ:t, vierailevat
-              opettajat ja lämmin tanssiyhteisö.
+              Tango Club Helsinki järjestää perinteisiä milongoja, neotango-iltoja, työpajoja ja kansainvälisiä
+              tangotapahtumia ympäri vuoden. Tapahtumamme kokoavat yhteen tanssijoita Helsingistä, muualta Suomesta ja
+              eri puolilta maailmaa. Koe aito argentiinalaisen tangon tunnelma, huippuluokan DJ:t, vierailevat opettajat
+              ja lämmin tanssiyhteisö.
             </h3>
           </div>
         </AppearOnScroll>
@@ -336,26 +324,20 @@ export default function HomeFI() {
       </Section>
 
       <Section>
-        <h2
-          className={sectionTitle}
-          style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}
-        >
+        <h2 className={sectionTitle} style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}>
           Viikoittaiset Argentiinalaisen Tangon Kurssit Helsingissä
         </h2>
 
         <p>
-          Etsitkö argentiinalaisen tangon kursseja Helsingissä? Tango Club
-          Helsinki tarjoaa viikoittaisia tunteja aloittelijoille, keskitason
-          tanssijoille ja edistyneille. Opetuksessa keskitytään hyvään
-          perustekniikkaan, musiikillisuuteen, pariyhteyteen ja luonnolliseen
-          liikkeeseen, jotta voit nauttia tanssimisesta alusta alkaen.
+          Etsitkö argentiinalaisen tangon kursseja Helsingissä? Tango Club Helsinki tarjoaa viikoittaisia tunteja
+          aloittelijoille, keskitason tanssijoille ja edistyneille. Opetuksessa keskitytään hyvään perustekniikkaan,
+          musiikillisuuteen, pariyhteyteen ja luonnolliseen liikkeeseen, jotta voit nauttia tanssimisesta alusta alkaen.
         </p>
 
         <p className="mt-6">
-          Tarjoamme alkeiskursseja, viikoittaisia jatkotunteja,
-          Neotango-tunteja, Tango Barrea sekä säännöllisiä milongoja ja
-          työpajoja. Voit aloittaa ilman aiempaa tanssikokemusta tai kehittää jo
-          olemassa olevia taitojasi kokeneiden opettajien ohjauksessa.
+          Tarjoamme alkeiskursseja, viikoittaisia jatkotunteja, Neotango-tunteja, Tango Barrea sekä säännöllisiä
+          milongoja ja työpajoja. Voit aloittaa ilman aiempaa tanssikokemusta tai kehittää jo olemassa olevia taitojasi
+          kokeneiden opettajien ohjauksessa.
         </p>
 
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -363,8 +345,7 @@ export default function HomeFI() {
             <h4 className="text-xl font-semibold">Alkeiskurssit</h4>
 
             <p className="mt-3 text-muted-foreground leading-relaxed">
-              Aloita argentiinalainen tango turvallisesti askel askeleelta ilman
-              aiempaa kokemusta.
+              Aloita argentiinalainen tango turvallisesti askel askeleelta ilman aiempaa kokemusta.
             </p>
           </div>
 
@@ -372,8 +353,7 @@ export default function HomeFI() {
             <h4 className="text-xl font-semibold">Yhteys & Paritekniikka</h4>
 
             <p className="mt-3 text-muted-foreground leading-relaxed">
-              Kehitä tasapainoa, yhteyttä pariin ja luonnollista liikkumista
-              musiikin mukana.
+              Kehitä tasapainoa, yhteyttä pariin ja luonnollista liikkumista musiikin mukana.
             </p>
           </div>
 
@@ -381,8 +361,7 @@ export default function HomeFI() {
             <h4 className="text-xl font-semibold">Musiikillisuus</h4>
 
             <p className="mt-3 text-muted-foreground leading-relaxed">
-              Opi tulkitsemaan argentiinalaisen tangon musiikkia ja tanssimaan
-              itsevarmasti erilaisiin orkestereihin.
+              Opi tulkitsemaan argentiinalaisen tangon musiikkia ja tanssimaan itsevarmasti erilaisiin orkestereihin.
             </p>
           </div>
 
@@ -390,8 +369,7 @@ export default function HomeFI() {
             <h4 className="text-xl font-semibold">Improvisaatio</h4>
 
             <p className="mt-3 text-muted-foreground leading-relaxed">
-              Opi rakentamaan oma tanssisi luonnollisesti sen sijaan, että
-              muistaisit valmiita koreografioita.
+              Opi rakentamaan oma tanssisi luonnollisesti sen sijaan, että muistaisit valmiita koreografioita.
             </p>
           </div>
 
@@ -399,8 +377,7 @@ export default function HomeFI() {
             <h4 className="text-xl font-semibold">Tekniikka</h4>
 
             <p className="mt-3 text-muted-foreground leading-relaxed">
-              Kehitä kehonhallintaa, tasapainoa ja liikelaatua jokaisella
-              tunnilla.
+              Kehitä kehonhallintaa, tasapainoa ja liikelaatua jokaisella tunnilla.
             </p>
           </div>
 
@@ -408,8 +385,7 @@ export default function HomeFI() {
             <h4 className="text-xl font-semibold">Milongat</h4>
 
             <p className="mt-3 text-muted-foreground leading-relaxed">
-              Harjoittele oppimaasi oikeissa milongoissa ja tule osaksi
-              Helsingin aktiivista tangoyhteisöä.
+              Harjoittele oppimaasi oikeissa milongoissa ja tule osaksi Helsingin aktiivista tangoyhteisöä.
             </p>
           </div>
         </div>
@@ -437,45 +413,34 @@ export default function HomeFI() {
       </Section>
 
       <Section>
-        <h2
-          className={sectionTitle}
-          style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}
-        >
+        <h2 className={sectionTitle} style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}>
           Miksi Valita Tango Club Helsinki?
         </h2>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
           <div className="rounded-2xl border p-8">
-            <h3 className="text-2xl font-semibold mb-4">
-              Aloittelijaystävällinen
-            </h3>
+            <h3 className="text-2xl font-semibold mb-4">Aloittelijaystävällinen</h3>
 
             <p className="text-muted-foreground leading-relaxed">
-              Voit aloittaa ilman aiempaa tanssikokemusta tai omaa paria.
-              Kurssimme sopivat kaikenikäisille ja etenevät selkeästi askel
-              askeleelta.
+              Voit aloittaa ilman aiempaa tanssikokemusta tai omaa paria. Kurssimme sopivat kaikenikäisille ja etenevät
+              selkeästi askel askeleelta.
             </p>
           </div>
 
           <div className="rounded-2xl border p-8">
-            <h3 className="text-2xl font-semibold mb-4">
-              Kansainväliset Opettajat
-            </h3>
+            <h3 className="text-2xl font-semibold mb-4">Kansainväliset Opettajat</h3>
 
             <p className="text-muted-foreground leading-relaxed">
-              Opettajillamme on vuosien kokemus argentiinalaisen tangon
-              opettamisesta Suomessa ja kansainvälisesti.
+              Opettajillamme on vuosien kokemus argentiinalaisen tangon opettamisesta Suomessa ja kansainvälisesti.
             </p>
           </div>
 
           <div className="rounded-2xl border p-8">
-            <h3 className="text-2xl font-semibold mb-4">
-              Aktiivinen Tangoyhteisö
-            </h3>
+            <h3 className="text-2xl font-semibold mb-4">Aktiivinen Tangoyhteisö</h3>
 
             <p className="text-muted-foreground leading-relaxed">
-              Viikoittaiset tunnit, milongat, työpajat ja tapahtumat tarjoavat
-              mahdollisuuden harjoitella ja tutustua uusiin ihmisiin.
+              Viikoittaiset tunnit, milongat, työpajat ja tapahtumat tarjoavat mahdollisuuden harjoitella ja tutustua
+              uusiin ihmisiin.
             </p>
           </div>
 
@@ -483,30 +448,25 @@ export default function HomeFI() {
             <h3 className="text-2xl font-semibold mb-4">Kaikille Tasoille</h3>
 
             <p className="text-muted-foreground leading-relaxed">
-              Tarjoamme kursseja aloittelijoille, keskitason tanssijoille ja
-              edistyneille sekä yksityistunteja henkilökohtaiseen oppimiseen.
+              Tarjoamme kursseja aloittelijoille, keskitason tanssijoille ja edistyneille sekä yksityistunteja
+              henkilökohtaiseen oppimiseen.
             </p>
           </div>
 
           <div className="rounded-2xl border p-8">
-            <h3 className="text-2xl font-semibold mb-4">
-              Moderni Tanssistudio
-            </h3>
+            <h3 className="text-2xl font-semibold mb-4">Moderni Tanssistudio</h3>
 
             <p className="text-muted-foreground leading-relaxed">
-              Tilava ja viihtyisä studio Helsingin Vallilassa tarjoaa
-              erinomaiset puitteet oppimiseen ja tanssimiseen.
+              Tilava ja viihtyisä studio Helsingin Vallilassa tarjoaa erinomaiset puitteet oppimiseen ja tanssimiseen.
             </p>
           </div>
 
           <div className="rounded-2xl border p-8">
-            <h3 className="text-2xl font-semibold mb-4">
-              Enemmän kuin Tanssikoulu
-            </h3>
+            <h3 className="text-2xl font-semibold mb-4">Enemmän kuin Tanssikoulu</h3>
 
             <p className="text-muted-foreground leading-relaxed">
-              Tango Club Helsinki on yhteisö, jossa voit oppia, kehittyä ja
-              löytää uusia ystäviä yhteisen harrastuksen parissa.
+              Tango Club Helsinki on yhteisö, jossa voit oppia, kehittyä ja löytää uusia ystäviä yhteisen harrastuksen
+              parissa.
             </p>
           </div>
         </div>
@@ -536,29 +496,22 @@ export default function HomeFI() {
       </Section>
 
       <Section>
-        <h2
-          className={sectionTitle}
-          style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}
-        >
+        <h2 className={sectionTitle} style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}>
           Aloita Argentiinalainen Tango Tänään
         </h2>
 
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div>
-            <h3 className="mb-8">
-              Jokainen voi oppia tanssimaan argentiinalaista tangoa.
-            </h3>
+            <h3 className="mb-8">Jokainen voi oppia tanssimaan argentiinalaista tangoa.</h3>
 
             <p className="mb-6">
-              Et tarvitse aiempaa tanssikokemusta aloittaaksesi. Kurssimme on
-              suunniteltu niin, että opit rauhallisesti askel askeleelta
-              ammattitaitoisten opettajien johdolla.
+              Et tarvitse aiempaa tanssikokemusta aloittaaksesi. Kurssimme on suunniteltu niin, että opit rauhallisesti
+              askel askeleelta ammattitaitoisten opettajien johdolla.
             </p>
 
             <p className="mb-6">
-              Argentiinalainen tango kehittää tasapainoa, musiikillisuutta,
-              kehonhallintaa ja yhteyttä parin kanssa. Samalla tutustut uusiin
-              ihmisiin ja pääset osaksi aktiivista tanssiyhteisöä Helsingissä.
+              Argentiinalainen tango kehittää tasapainoa, musiikillisuutta, kehonhallintaa ja yhteyttä parin kanssa.
+              Samalla tutustut uusiin ihmisiin ja pääset osaksi aktiivista tanssiyhteisöä Helsingissä.
             </p>
 
             <ul className="space-y-4 mt-10">
@@ -615,8 +568,7 @@ export default function HomeFI() {
             <div>
               <div className="text-center max-w-[70rem] mx-auto mb-[4rem]">
                 <h2 className="text-[3rem] md:text-[3.6rem] font-bold">
-                  Usein Kysytyt Kysymykset Argentiinalaisesta Tangosta
-                  Helsingissä
+                  Usein Kysytyt Kysymykset Argentiinalaisesta Tangosta Helsingissä
                 </h2>
               </div>
 
@@ -627,10 +579,9 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Et tarvitse. Voit osallistua argentiinalaisen tangon
-                    kursseille myös ilman omaa paria. Vaihdamme pareja tunneilla
-                    tarvittaessa, jotta kaikki pääsevät harjoittelemaan rennossa
-                    ja kannustavassa ilmapiirissä.
+                    Et tarvitse. Voit osallistua argentiinalaisen tangon kursseille myös ilman omaa paria. Vaihdamme
+                    pareja tunneilla tarvittaessa, jotta kaikki pääsevät harjoittelemaan rennossa ja kannustavassa
+                    ilmapiirissä.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -640,9 +591,8 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Kyllä. Alkeiskurssimme on suunniteltu täysin
-                    aloittelijoille. Opit perusteet askel askeleelta kokeneiden
-                    opettajien johdolla.
+                    Kyllä. Alkeiskurssimme on suunniteltu täysin aloittelijoille. Opit perusteet askel askeleelta
+                    kokeneiden opettajien johdolla.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -652,9 +602,8 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Argentiinalainen tango on Buenos Airesista lähtöisin oleva
-                    paritanssi, joka perustuu improvisaatioon, musiikillisuuteen
-                    ja hyvään yhteyteen tanssiparin kanssa.
+                    Argentiinalainen tango on Buenos Airesista lähtöisin oleva paritanssi, joka perustuu
+                    improvisaatioon, musiikillisuuteen ja hyvään yhteyteen tanssiparin kanssa.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -664,11 +613,9 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Argentiinalainen tango perustuu improvisaatioon,
-                    musiikillisuuteen ja parin väliseen yhteyteen. Suomalainen
-                    tango puolestaan tanssitaan yleensä ennalta määrättyjen
-                    askelkuvioiden mukaan. Molemmilla on oma ainutlaatuinen
-                    historiansa ja tanssityylinsä.
+                    Argentiinalainen tango perustuu improvisaatioon, musiikillisuuteen ja parin väliseen yhteyteen.
+                    Suomalainen tango puolestaan tanssitaan yleensä ennalta määrättyjen askelkuvioiden mukaan.
+                    Molemmilla on oma ainutlaatuinen historiansa ja tanssityylinsä.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -678,8 +625,7 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Studiomme sijaitsee osoitteessa Kuortaneenkatu 13B,
-                    Helsingissä. Sinne on helppo saapua julkisilla
+                    Studiomme sijaitsee osoitteessa Kuortaneenkatu 13B, Helsingissä. Sinne on helppo saapua julkisilla
                     liikennevälineillä sekä autolla.
                   </AccordionContent>
                 </AccordionItem>
@@ -690,8 +636,8 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Kurssien hinnat vaihtelevat kurssin pituuden ja sisällön
-                    mukaan. Ajantasaiset hinnat löydät kurssisivultamme.
+                    Kurssien hinnat vaihtelevat kurssin pituuden ja sisällön mukaan. Ajantasaiset hinnat löydät
+                    kurssisivultamme.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -701,9 +647,8 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Kyllä. Järjestämme säännöllisesti perinteisiä milongoja,
-                    neotango-iltoja, työpajoja sekä kansainvälisiä
-                    tango-tapahtumia Helsingissä.
+                    Kyllä. Järjestämme säännöllisesti perinteisiä milongoja, neotango-iltoja, työpajoja sekä
+                    kansainvälisiä tango-tapahtumia Helsingissä.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -713,9 +658,8 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Kyllä. Tarjoamme yksityistunteja yksittäisille oppilaille,
-                    pareille sekä hääpareille. Opetus suunnitellaan aina
-                    tavoitteidesi mukaan.
+                    Kyllä. Tarjoamme yksityistunteja yksittäisille oppilaille, pareille sekä hääpareille. Opetus
+                    suunnitellaan aina tavoitteidesi mukaan.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -725,23 +669,19 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Mukavat vaatteet ja kengät, joissa on helppo liikkua,
-                    riittävät ensimmäiselle tunnille. Erillisiä tanssikenkiä ei
-                    tarvita aloittaessa.
+                    Mukavat vaatteet ja kengät, joissa on helppo liikkua, riittävät ensimmäiselle tunnille. Erillisiä
+                    tanssikenkiä ei tarvita aloittaessa.
                   </AccordionContent>
                 </AccordionItem>
 
-                <AccordionItem
-                  value="faq-10"
-                  className="border-b border-border"
-                >
+                <AccordionItem value="faq-10" className="border-b border-border">
                   <AccordionTrigger className="text-[1.8rem] md:text-[2rem] font-medium text-left hover:no-underline py-6">
                     Kuinka usein järjestätte alkeiskursseja?
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Järjestämme alkeiskursseja useita kertoja vuoden aikana sekä
-                    viikoittaisia tunteja uusille oppilaille.
+                    Järjestämme alkeiskursseja useita kertoja vuoden aikana sekä viikoittaisia tunteja uusille
+                    oppilaille.
                   </AccordionContent>
                 </AccordionItem>
               </Accordion>
