@@ -7,11 +7,7 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
 import heroPhoto from "@/assets/herophoto.jpeg";
 import { supabase } from "@/integrations/supabase/client";
-import { format } from "date-fns";
-import video from "@/assets/hero1.mp4";
-import Classes from "./Classes";
-import Services from "./Services";
-import FAQ from "./FAQ";
+
 import UpcomingMilongas from "@/components/UpcomingMilongas";
 import {
   Accordion,
@@ -219,6 +215,7 @@ const Home = () => {
           </div>
         </div>
       </section>
+
       <Section className="pt-10 md:pt-18">
         <div className="w-full max-w-[100rem]">
           <AppearOnScroll delay={0}>
@@ -254,6 +251,7 @@ const Home = () => {
           </AppearOnScroll>
         </div>
       </Section>
+
       <Section>
         <AppearOnScroll className="w-full mt-4 ">
           <img
