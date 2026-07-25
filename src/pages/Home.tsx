@@ -7,6 +7,7 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
 import heroPhoto from "@/assets/herophoto.jpeg";
 import { supabase } from "@/integrations/supabase/client";
+import image from "/og-image.jpg";
 
 import UpcomingMilongas from "@/components/UpcomingMilongas";
 import {
@@ -105,7 +106,7 @@ const Home = () => {
         description="Learn Argentine tango in Helsinki with Tango Club Helsinki. Weekly classes, milongas, workshops, private lessons and international tango events."
         path="/"
         jsonLd={homeJsonLd}
-        image="/classes/og-image.jpg"
+        image={image}
       />
       <Header />
       {/* Hero */}

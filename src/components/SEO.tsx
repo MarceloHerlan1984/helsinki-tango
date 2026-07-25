@@ -1,4 +1,6 @@
 import { Helmet } from "react-helmet-async";
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
 type SEOProps = {
   title: string;
@@ -26,12 +28,35 @@ export default function SEO({
 
   const ldArray = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    document.documentElement.lang = pathname.startsWith("/fi") ? "fi" : "en";
+  }, [pathname]);
+
   return (
     <Helmet>
       {/* Basic SEO */}
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
+      <link
+        rel="alternate"
+        hrefLang="en"
+        href="https://www.tangoclubhelsinki.com/"
+      />
+
+      <link
+        rel="alternate"
+        hrefLang="fi"
+        href="https://www.tangoclubhelsinki.com/fi"
+      />
+
+      <link
+        rel="alternate"
+        hrefLang="x-default"
+        href="https://www.tangoclubhelsinki.com/"
+      />
 
       {/* Open Graph */}
       <meta property="og:title" content={title} />
@@ -39,13 +64,17 @@ export default function SEO({
       <meta property="og:type" content={type} />
       <meta property="og:url" content={url} />
       <meta property="og:site_name" content="Tango Club Helsinki" />
-      <meta property="og:locale" content="en_US" />
+      <meta
+        property="og:locale"
+        content={pathname.startsWith("/fi") ? "fi_FI" : "en_US"}
+      />
       {fullImage && <meta property="og:image" content={fullImage} />}
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
+      <meta name="robots" content="index,follow,max-image-preview:large" />
       {fullImage && <meta name="twitter:image" content={fullImage} />}
 
       {/* Structured Data */}

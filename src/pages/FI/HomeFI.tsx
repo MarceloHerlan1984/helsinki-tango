@@ -16,7 +16,7 @@ import {
 import milonga1 from "/classes/g8.jpg";
 import milonga2 from "/classes/g7.jpg";
 import milonga3 from "/classes/g4.jpg";
-import FooterFI from "./FooterFI";
+import image from "/og-image.jpg";
 
 const homeJsonLd = [
   {
@@ -92,7 +92,7 @@ export default function HomeFI() {
         description="Opi argentiinalaista tangoa Helsingissä. Tango Club Helsinki tarjoaa alkeiskursseja, viikkotunteja, milongoja, työpajoja ja yksityistunteja kaikille tasoille."
         path="/fi"
         jsonLd={homeJsonLd}
-        image="/classes/og-image.jpg"
+        image={image}
       />
 
       <Header />
