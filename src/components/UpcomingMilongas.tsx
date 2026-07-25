@@ -10,6 +10,7 @@ import {
   milongasQuery,
   type SanityMilonga,
 } from "@/lib/sanity";
+import InviteFriend from "./InviteFriend";
 
 type MilongaCard = {
   id: string;
@@ -119,13 +120,28 @@ export default function UpcomingMilongas() {
         ))}
       </div>
 
-      <div className="flex justify-center md:justify-center mt-16 w-full">
+      <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
         <Link
           to="/milongas"
-          className="inline-flex items-center text-[1.6rem] font-medium px-28 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
+          className="
+         inline-flex items-center justify-center
+         w-full sm:w-auto
+         text-[1.6rem]
+         font-medium
+         px-8 md:px-12
+         h-[56px]
+         rounded-full
+         border border-foreground
+         text-foreground
+         hover:bg-foreground
+         hover:text-background
+         transition-colors
+       "
         >
-          View All Milongas
+          All Milongas
         </Link>
+
+        <InviteFriend />
       </div>
     </Section>
   );

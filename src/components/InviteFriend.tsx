@@ -70,8 +70,7 @@ export default function InviteFriend({
     setCanShare("share" in navigator && typeof navigator.share === "function");
   }, [title]);
 
-  const shareMessage =
-    message ?? "Check this out from Tango Club Helsinki.";
+  const shareMessage = message ?? "Check this out from Tango Club Helsinki.";
 
   const links = buildShareLinks(shareUrl, shareTitle, shareMessage);
 
@@ -108,16 +107,27 @@ export default function InviteFriend({
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
-        className={cn(variants[variant], className)}
+        className="
+      inline-flex items-center justify-center
+      w-full sm:w-auto
+      text-[1.6rem]
+      font-medium
+      px-8 md:px-12
+      h-[56px]
+      rounded-full
+      border border-foreground
+      text-foreground
+      hover:bg-foreground
+      hover:text-background
+      transition-colors
+    "
         aria-label="Invite a friend"
       >
         <Share2
-          className={cn(
-            "transition-transform duration-200",
-            variant === "compact" ? "w-5 h-5" : "w-5 h-5"
-          )}
+          className="w-7 h-7 mr-3 transition-transform duration-200"
           aria-hidden="true"
         />
+
         {variant === "button" && <span>Invite a friend</span>}
       </DropdownMenuTrigger>
 
@@ -172,10 +182,7 @@ export default function InviteFriend({
           className="flex items-center gap-3 px-3 py-3 rounded-xl text-base cursor-pointer hover:bg-muted transition-colors"
           onSelect={() => open(links.email)}
         >
-          <Mail
-            className="w-5 h-5 text-destructive"
-            aria-hidden="true"
-          />
+          <Mail className="w-5 h-5 text-destructive" aria-hidden="true" />
           Email
         </DropdownMenuItem>
 

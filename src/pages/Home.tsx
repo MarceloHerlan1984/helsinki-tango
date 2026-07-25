@@ -19,6 +19,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import InviteFriend from "@/components/InviteFriend";
 
 const homeJsonLd = [
   {
@@ -108,7 +109,7 @@ const Home = () => {
         description="Learn Argentine tango in Helsinki with Tango Club Helsinki. Weekly classes, milongas, workshops, private lessons and international tango events."
         path="/"
         jsonLd={homeJsonLd}
-        image="/classes/ogimage.png"
+        image="/classes/og-image.jpg"
       />
       <Header />
       {/* Hero */}
@@ -257,15 +258,29 @@ const Home = () => {
           />
         </AppearOnScroll>
       </Section>
-      <div className="flex justify-center md:justify-center mt-2 w-full">
+      <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
         <Link
           to="/classes"
-          className="inline-flex items-center text-[1.6rem] font-medium px-28 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
+          className="
+      inline-flex items-center justify-center
+      w-full sm:w-auto
+      text-[1.6rem]
+      font-medium
+      px-8 md:px-12
+      h-[56px]
+      rounded-full
+      border border-foreground
+      text-foreground
+      hover:bg-foreground
+      hover:text-background
+      transition-colors
+    "
         >
           Book Your First Tango Class
         </Link>
-      </div>
 
+        <InviteFriend />
+      </div>
       {/* Upcoming events strip */}
       <UpcomingMilongas />
 
@@ -350,13 +365,28 @@ const Home = () => {
             </p>
           </div>
         </div>
-        <div className="flex justify-center md:justify-center mt-16 w-full">
+        <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
           <Link
             to="/classes"
-            className="inline-flex items-center text-[1.6rem] font-medium px-28 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
+            className="
+      inline-flex items-center justify-center
+      w-full sm:w-auto
+      text-[1.6rem]
+      font-medium
+      px-8 md:px-12
+      h-[56px]
+      rounded-full
+      border border-foreground
+      text-foreground
+      hover:bg-foreground
+      hover:text-background
+      transition-colors
+    "
           >
-            Register Tango Classes
+            Book Tango Lesson
           </Link>
+
+          <InviteFriend />
         </div>
       </Section>
 
