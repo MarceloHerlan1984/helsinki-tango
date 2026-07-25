@@ -28,7 +28,7 @@ const homeJsonLd = [
     url: "https://www.tangoclubhelsinki.com",
     description:
       "Argentine tango school in Helsinki offering beginner and advanced tango classes, milongas, workshops, festivals and private lessons.",
-    image: "https://www.tangoclubhelsinki.com/og-image.jpg",
+    image: "https://www.tangoclubhelsinki.com/ogimage.png",
     email: "tangoclubhelsinki@gmail.com",
     address: {
       "@type": "PostalAddress",
@@ -37,12 +37,16 @@ const homeJsonLd = [
       addressLocality: "Helsinki",
       addressCountry: "FI",
     },
-    areaServed: "Helsinki",
+    areaServed: {
+      "@type": "City",
+      name: "Helsinki",
+    },
     priceRange: "€€",
     sameAs: [
       "https://www.instagram.com/neotangohelsinki/",
       "https://www.facebook.com/TangoClubHki/",
       "https://www.youtube.com/@neotangohelsinki",
+      "https://www.tiktok.com/@tangoneohelsinki",
     ],
   },
   {
@@ -101,9 +105,10 @@ const Home = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Tango Helsinki | Argentine Tango Classes, Milongas & Events"
-        description="Tango Club Helsinki brings Argentine tango to Helsinki with weekly classes, milongas, workshops, private lessons, international events and a welcoming tango community."
+        description="Learn Argentine tango in Helsinki with Tango Club Helsinki. Weekly classes, milongas, workshops, private lessons and international tango events."
         path="/"
         jsonLd={homeJsonLd}
+        image="/classes/ogimage.png"
       />
       <Header />
       {/* Hero */}
@@ -257,7 +262,7 @@ const Home = () => {
           to="/classes"
           className="inline-flex items-center text-[1.6rem] font-medium px-28 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
         >
-          Book Your First Class
+          Book Your First Tango Class
         </Link>
       </div>
 

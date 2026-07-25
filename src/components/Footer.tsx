@@ -16,7 +16,7 @@ const Footer = () => {
             <Link to="/">
               <img
                 src="/footerimage.png"
-                alt="Tango Club Helsinki"
+                alt="Tango Club Helsinki - Argentine Tango School in Helsinki"
                 className="w-60 h-auto"
               />
             </Link>
