@@ -8,70 +8,153 @@ const Footer = () => {
   const { theme, setTheme } = useTheme();
 
   return (
-    <footer className="border-t border-border m-10">
-      {/* BRAND */}
-      <div className="flex flex-col gap-6 items-center lg:items-start w-full">
-        <Link to="/">
-          <img
-            src="/footerimage.png"
-            alt="Tango Club Helsinki"
-            className="w-60 h-auto"
-          />
-        </Link>
+    <footer className="border-t border-border mt-24">
+      <div className="max-w-[138rem] mx-auto px-6 py-14">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+          {/* BRAND */}
+          <div className="flex flex-col gap-6 items-center lg:items-start">
+            <Link to="/">
+              <img
+                src="/footerimage.png"
+                alt="Tango Club Helsinki"
+                className="w-60 h-auto"
+              />
+            </Link>
 
-        <p className="text-[1.4rem] leading-[1.8] text-muted-foreground text-center lg:text-left max-w-[28rem]">
-          Argentine tango, milongas and special events in Helsinki, Finland.
-        </p>
+            <p className="text-[1.4rem] leading-[1.8] text-muted-foreground text-center lg:text-left max-w-[28rem]">
+              Kuortaneenkatu 13B, 2nd Floor
+              <br />
+              Helsinki, Finland
+            </p>
 
-        {/* SOCIAL ICONS */}
-        <div className="flex justify-center lg:justify-start items-center gap-6 mt-1">
-          <a
-            href="https://www.instagram.com/neotangohelsinki/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Instagram"
-            className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
-          >
-            <Instagram size={20} />
-          </a>
+            {/* SOCIAL ICONS */}
+            <div className="flex items-center justify-center lg:justify-start gap-6">
+              <a
+                href="https://www.instagram.com/neotangohelsinki/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
+              >
+                <Instagram size={20} />
+              </a>
 
-          <a
-            href="https://www.facebook.com/TangoClubHki/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Facebook"
-            className="transition-all duration-300 hover:text-blue-400 hover:scale-110"
-          >
-            <Facebook size={20} />
-          </a>
+              <a
+                href="https://www.facebook.com/TangoClubHki/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                className="transition-all duration-300 hover:text-blue-400 hover:scale-110"
+              >
+                <Facebook size={20} />
+              </a>
 
-          <a
-            href="https://www.youtube.com/@neotangohelsinki"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Youtube"
-            className="transition-all duration-300 hover:text-red-400 hover:scale-110"
-          >
-            <Youtube size={20} />
-          </a>
+              <a
+                href="https://www.youtube.com/@neotangohelsinki"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Youtube"
+                className="transition-all duration-300 hover:text-red-400 hover:scale-110"
+              >
+                <Youtube size={20} />
+              </a>
 
-          <a
-            href="https://www.tiktok.com/@tangoneohelsinki"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="TikTok"
-            className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
-          >
-            <Music2 size={20} />
-          </a>
+              <a
+                href="https://www.tiktok.com/@tangoneohelsinki"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+                className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
+              >
+                <Music2 size={20} />
+              </a>
 
-          <a
-            href="mailto:tangoclubhelsinki@gmail.com"
-            aria-label="Email"
-            className="transition-all duration-300 hover:text-cyan-400 hover:scale-110"
-          >
-            <Mail size={20} />
-          </a>
+              <a
+                href="mailto:tangoclubhelsinki@gmail.com"
+                aria-label="Email"
+                className="transition-all duration-300 hover:text-cyan-400 hover:scale-110"
+              >
+                <Mail size={20} />
+              </a>
+            </div>
+          </div>
+
+          {/* TANGO */}
+          <div className="flex flex-col gap-4 items-center lg:items-start">
+            <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
+              Tango
+            </h3>
+
+            <Link to="/classes" className={linkCls}>
+              Classes
+            </Link>
+
+            <Link to="/milongas" className={linkCls}>
+              Milongas
+            </Link>
+
+            <Link to="/events" className={linkCls}>
+              Events
+            </Link>
+
+            <Link to="/contact" className={linkCls}>
+              Private Lessons
+            </Link>
+          </div>
+
+          {/* EXPLORE */}
+          <div className="flex flex-col gap-4 items-center lg:items-start">
+            <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
+              Explore
+            </h3>
+
+            <Link to="/about" className={linkCls}>
+              About Tango Club Helsinki
+            </Link>
+
+            <Link to="/gallery" className={linkCls}>
+              Gallery
+            </Link>
+
+            <Link to="/videos" className={linkCls}>
+              Videos
+            </Link>
+
+            <Link to="/services" className={linkCls}>
+              Services
+            </Link>
+          </div>
+
+          {/* INFORMATION */}
+          <div className="flex flex-col gap-4 items-center lg:items-start">
+            <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
+              Information
+            </h3>
+
+            <Link to="/contact" className={linkCls}>
+              Contact
+            </Link>
+
+            <Link to="/rent" className={linkCls}>
+              Rent Studio
+            </Link>
+
+            <Link to="/privacy" className={linkCls}>
+              Privacy Policy
+            </Link>
+
+            <Link to="/terms" className={linkCls}>
+              Terms
+            </Link>
+          </div>
+        </div>
+
+        {/* COPYRIGHT */}
+        <div className="border-t border-border mt-12 pt-6 text-center">
+          <p className="text-[1.3rem] text-muted-foreground">
+            © {new Date().getFullYear()} Tango Club Helsinki. All rights
+            reserved.
+          </p>
         </div>
       </div>
     </footer>

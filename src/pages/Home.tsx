@@ -129,8 +129,8 @@ const Home = () => {
                   <p className="text-[1.8rem] md:text-[2rem] leading-[1.6] text-muted-foreground max-w-[58rem] mb-12">
                     Tango Club Helsinki is the home of Argentine tango in
                     Helsinki, offering weekly tango classes, milongas,
-                    workshops, private lessons and special events for dancers of
-                    all levels.
+                    workshops, private lessons and special events for beginner,
+                    intermediate and advanced dancers
                   </p>
                 </AppearOnScroll>
 
@@ -222,12 +222,6 @@ const Home = () => {
           <AppearOnScroll delay={200}>
             <div className="space-y-6 text-[1.8rem] leading-[1.8] text-muted-foreground">
               <p>
-                We offer beginner, intermediate and advanced tango classes in
-                Helsinki throughout the week, together with Milonga, Vals and
-                Neotango lessons
-              </p>
-
-              <p>
                 Whether you're taking your first steps or have years of
                 experience, you'll find beginner courses, intermediate and
                 advanced classes, social dance evenings and a welcoming
@@ -237,9 +231,11 @@ const Home = () => {
               <p>
                 Our studio is located in
                 <strong> Kuortaneenkatu 13B, 2 Floor, Helsinki</strong>, where
-                we organize regular classes, festivals and special events
-                throughout the year.
+                we organize regular tango argentino lessons, festivals and
+                special events throughout the year.
               </p>
+
+              <p>No dance experience? Try Argentine Tango!</p>
             </div>
           </AppearOnScroll>
         </div>
@@ -256,6 +252,14 @@ const Home = () => {
           />
         </AppearOnScroll>
       </Section>
+      <div className="flex justify-center md:justify-center mt-2 w-full">
+        <Link
+          to="/classes"
+          className="inline-flex items-center text-[1.6rem] font-medium px-28 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
+        >
+          Book Your First Class
+        </Link>
+      </div>
 
       {/* Upcoming events strip */}
       <UpcomingMilongas />
@@ -346,21 +350,9 @@ const Home = () => {
             to="/classes"
             className="inline-flex items-center text-[1.6rem] font-medium px-28 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
           >
-            All Tango Classes
+            Register Tango Classes
           </Link>
         </div>
-      </Section>
-      <Section>
-        <AppearOnScroll className="w-full mt-4 ">
-          <img
-            src="/classes/g10.jpg"
-            alt="Beginner Argentine Tango class in Helsinki"
-            loading="eager"
-            decoding="async"
-            className="w-full rounded-[var(--radius)] object-cover"
-            style={{ aspectRatio: "16/9" }}
-          />
-        </AppearOnScroll>
       </Section>
 
       <Section className="mt-10">
@@ -413,6 +405,19 @@ const Home = () => {
               </div>
             </div>
           </div>
+        </AppearOnScroll>
+      </Section>
+
+      <Section>
+        <AppearOnScroll className="w-full mt-4 ">
+          <img
+            src="/classes/g10.jpg"
+            alt="Beginner Argentine Tango class in Helsinki"
+            loading="eager"
+            decoding="async"
+            className="w-full rounded-[var(--radius)] object-cover"
+            style={{ aspectRatio: "16/9" }}
+          />
         </AppearOnScroll>
       </Section>
       {/* FAQ Section */}
