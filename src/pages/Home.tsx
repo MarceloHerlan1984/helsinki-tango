@@ -129,7 +129,7 @@ const Home = () => {
                 </AppearOnScroll>
 
                 <AppearOnScroll delay={200}>
-                  <p className="text-[1.8rem] md:text-[2rem] leading-[1.6] text-muted-foreground max-w-[58rem] mb-12">
+                  <p className="text-[1.8rem] md:text-[2rem] leading-[1.6] text-muted-foreground max-w-[58rem] mb-16">
                     Tango Club Helsinki is the home of Argentine tango in
                     Helsinki, offering weekly tango classes, milongas,
                     workshops, private lessons and special events for beginner,
