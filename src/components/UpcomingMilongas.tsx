@@ -134,7 +134,7 @@ export default function UpcomingMilongas() {
          border border-foreground
          text-foreground
          hover:bg-foreground
-         hover:text-background
+         hover:text-background`
          transition-colors
        "
         >

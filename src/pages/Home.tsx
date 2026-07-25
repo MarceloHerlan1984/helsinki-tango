@@ -174,22 +174,30 @@ const Home = () => {
         </div>
         <div className="overflow-hidden border-y border-border py-4 mt-12 mb-12">
           <div className="flex w-max animate-marquee gap-12 whitespace-nowrap text-[1.5rem] text-muted-foreground">
-            <span>✓ Weekly Tango Classes</span>
+            <span>✓ Regular Tango Classes</span>
             <span>✓ Beginners Welcome</span>
             <span>✓ Argentine Tango in Helsinki</span>
-            <span>✓ Weekly Milongas</span>
+            <span>✓ Tango Schedule</span>
             <span>✓ Private Lessons</span>
-            <span>✓ International Community</span>
+            <span>✓ Groupal lessons</span>
             <span>✓ Workshops</span>
+            <span>✓ Try out Classes</span>
+            <span>✓ Neotango</span>
+            <span>✓ Tango Barre</span>
+            <span>✓ Tango Queens</span>
 
             {/* Duplicado para el loop */}
-            <span>✓ Weekly Tango Classes</span>
+            <span>✓ Regular Tango Classes</span>
             <span>✓ Beginners Welcome</span>
             <span>✓ Argentine Tango in Helsinki</span>
-            <span>✓ Weekly Milongas</span>
+            <span>✓ Tango Schedule</span>
             <span>✓ Private Lessons</span>
-            <span>✓ International Community</span>
+            <span>✓ Groupal lessons</span>
             <span>✓ Workshops</span>
+            <span>✓ Try out Classes</span>
+            <span>✓ Neotango</span>
+            <span>✓ Tango Barre</span>
+            <span>✓ Tango Queens</span>
           </div>
         </div>
 
