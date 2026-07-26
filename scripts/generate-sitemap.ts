@@ -6,13 +6,11 @@ import { writeFileSync } from "fs";
 import { resolve } from "path";
 import { createClient } from "@sanity/client";
 
-const BASE_URL = "https://tangoclubhelsinki.com";
+const BASE_URL = "https://www.tangoclubhelsinki.com";
 
-const SANITY_PROJECT_ID =
-  process.env.VITE_SANITY_PROJECT_ID || "zos8z5hl";
+const SANITY_PROJECT_ID = process.env.VITE_SANITY_PROJECT_ID || "zos8z5hl";
 const SANITY_DATASET = process.env.VITE_SANITY_DATASET || "production";
-const SANITY_API_VERSION =
-  process.env.VITE_SANITY_API_VERSION || "2024-01-01";
+const SANITY_API_VERSION = process.env.VITE_SANITY_API_VERSION || "2024-01-01";
 
 interface SitemapEntry {
   path: string;
@@ -30,6 +28,7 @@ interface SitemapEntry {
 
 const staticEntries: SitemapEntry[] = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
+  { path: "/fi", changefreq: "weekly", priority: "1.0" },
   { path: "/classes", changefreq: "weekly", priority: "0.9" },
   { path: "/events", changefreq: "weekly", priority: "0.9" },
   { path: "/milongas", changefreq: "weekly", priority: "0.9" },
@@ -73,9 +72,7 @@ async function fetchEventEntries(): Promise<SitemapEntry[]> {
     });
     const events = await client.fetch<
       Array<{ _id: string; _updatedAt?: string; slug?: { current?: string } }>
-    >(
-      `*[_type == "event" && defined(slug.current)]{ _id, _updatedAt, slug }`,
-    );
+    >(`*[_type == "event" && defined(slug.current)]{ _id, _updatedAt, slug }`);
     return events.map((e) => ({
       path: `/events/${e.slug?.current ?? e._id}`,
       lastmod: e._updatedAt ? e._updatedAt.slice(0, 10) : undefined,
