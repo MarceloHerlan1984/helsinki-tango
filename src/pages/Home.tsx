@@ -182,19 +182,6 @@ const Home = () => {
             <span>✓ Neotango</span>
             <span>✓ Tango Barre</span>
             <span>✓ Tango Queens</span>
-
-            {/* Duplicado para el loop */}
-            <span>✓ Regular Tango Classes</span>
-            <span>✓ Beginners Welcome</span>
-            <span>✓ Argentine Tango in Helsinki</span>
-            <span>✓ Tango Schedule</span>
-            <span>✓ Private Lessons</span>
-            <span>✓ Groupal lessons</span>
-            <span>✓ Workshops</span>
-            <span>✓ Try out Classes</span>
-            <span>✓ Neotango</span>
-            <span>✓ Tango Barre</span>
-            <span>✓ Tango Queens</span>
           </div>
         </div>
 
@@ -301,15 +288,12 @@ const Home = () => {
         </h2>
         <p>
           We offer beginner, intermediate and advanced Argentine tango classes
-          throughout the week, together with Milonga, Vals and Neotango lessons
-          that help students expand their dancing and explore different styles.
-          Our welcoming international community makes it easy to learn at your
-          own pace, meet new people and enjoy one of the world's most beautiful
-          social dances. Whether you're looking for your first Argentine tango
-          class in Helsinki or want to continue developing your technique, Tango
-          Club Helsinki offers a structured learning path with experienced
-          teachers and regular opportunities to practice at milongas, workshops
-          and special events.
+          throughout the week, along with Milonga, Vals and Neotango lessons.
+          Whether you're taking your first steps or looking to improve your
+          technique, musicality and connection, our experienced teachers offer a
+          structured learning path for every level. You'll also have regular
+          opportunities to practice your dancing at milongas, workshops and
+          special events with our welcoming international community.
         </p>
 
         <AppearOnScroll className="w-full mt-16 ">
