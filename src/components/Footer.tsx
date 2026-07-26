@@ -100,6 +100,9 @@ const Footer = () => {
             <Link to="/contact" className={linkCls}>
               Private Lessons
             </Link>
+            <Link to="/fi" className={linkCls}>
+              Suomi
+            </Link>
           </div>
 
           {/* EXPLORE */}
