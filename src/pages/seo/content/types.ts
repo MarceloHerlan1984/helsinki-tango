@@ -17,6 +17,7 @@ export type SEOLandingContent = Partial<
     | "faq"
     | "benefits"
     | "stats"
+    | "achievements"
     | "testimonials"
     | "teachers"
     | "classes"
@@ -33,5 +34,6 @@ export type SEOLandingContent = Partial<
     | "readingTimeMinutes"
     | "author"
     | "extraJsonLd"
+    | "countries"
   >
 >;

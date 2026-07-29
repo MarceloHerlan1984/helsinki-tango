@@ -75,6 +75,7 @@ const App = () => (
               "wedding-dance-helsinki",
               "corporate-tango-workshops-helsinki",
               "tango-festival-helsinki",
+              "alejandro-herlan",
             ].map((slug) => (
               <Route
                 key={slug}

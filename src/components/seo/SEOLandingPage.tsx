@@ -6,9 +6,21 @@ import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
+import { ExternalLink } from "lucide-react";
 import ImagePlaceholder from "@/components/ImagePlaceholder";
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
-import { sanityClient, eventsQuery, type SanityEvent, urlFor } from "@/lib/sanity";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
+import {
+  sanityClient,
+  eventsQuery,
+  type SanityEvent,
+  urlFor,
+} from "@/lib/sanity";
 import { Clock, Calendar as CalendarIcon, Star, Quote } from "lucide-react";
 import heroImage from "/classes/g3.jpg";
 
@@ -16,10 +28,30 @@ import heroImage from "/classes/g3.jpg";
 
 export type FAQItem = { question: string; answer: string };
 
+export type CountryItem = {
+  name: string;
+  code?: string; // FI, AR, EE...
+};
+
+export type AchievementItem = {
+  year?: string;
+  title: string;
+  description?: string;
+  location?: string;
+  image?: string;
+  href?: string;
+};
 export type CTA = {
   label: string;
   href: string;
   external?: boolean;
+};
+export type CollaborationItem = {
+  name: string;
+  role?: string;
+  description?: string;
+  image?: string;
+  href?: string;
 };
 
 export type InternalLink = {
@@ -55,8 +87,12 @@ export type Testimonial = {
   quote: string;
   author: string;
   role?: string;
-  rating?: number; // 1..5
+  rating?: number;
   image?: string;
+  verified?: boolean;
+  source?: "Google" | "Facebook";
+  date?: string;
+  href?: string;
 };
 
 export type TeacherItem = {
@@ -120,7 +156,11 @@ export type SEOLandingPageProps = {
   // Reusable modular sections (all optional)
   benefits?: BenefitItem[];
   stats?: StatItem[];
+  achievements?: AchievementItem[];
+  countries?: CountryItem[];
+
   testimonials?: Testimonial[];
+
   teachers?: TeacherItem[];
   classes?: ClassItem[];
   showUpcomingEvents?: boolean; // pulls from Sanity
@@ -129,6 +169,7 @@ export type SEOLandingPageProps = {
   youtubeId?: string; // e.g. "dQw4w9WgXcQ"
   videoTitle?: string;
   articles?: ArticleItem[];
+  collaborations?: CollaborationItem[];
   relatedPages?: InternalLink[];
 
   // CTA
@@ -175,7 +216,9 @@ function slugify(s: string) {
 }
 
 function estimateReadingMinutes(sections: ContentSection[]): number {
-  const text = sections.map((s) => (typeof s.body === "string" ? s.body : "")).join(" ");
+  const text = sections
+    .map((s) => (typeof s.body === "string" ? s.body : ""))
+    .join(" ");
   const words = text.trim().split(/\s+/).filter(Boolean).length;
   const mins = Math.max(1, Math.round(words / 220));
   return mins;
@@ -208,8 +251,14 @@ function ReadingProgress() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
   return (
-    <div className="fixed top-0 left-0 right-0 h-[3px] z-50 pointer-events-none" aria-hidden="true">
-      <div className="h-full bg-foreground transition-[width] duration-100" style={{ width: `${progress}%` }} />
+    <div
+      className="fixed top-0 left-0 right-0 h-[3px] z-50 pointer-events-none"
+      aria-hidden="true"
+    >
+      <div
+        className="h-full bg-foreground transition-[width] duration-100"
+        style={{ width: `${progress}%` }}
+      />
     </div>
   );
 }
@@ -246,6 +295,8 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
     cta,
     internalLinks,
     course,
+    countries,
+    achievements,
   } = props;
 
   const url = `${SITE_URL}${canonicalPath}`;
@@ -297,7 +348,11 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
       "@type": "LocalBusiness",
       name: ORG_NAME,
       url: SITE_URL,
-      image: heroImage ? (heroImage.startsWith("http") ? heroImage : `${SITE_URL}${heroImage}`) : undefined,
+      image: heroImage
+        ? heroImage.startsWith("http")
+          ? heroImage
+          : `${SITE_URL}${heroImage}`
+        : undefined,
       address: {
         "@type": "PostalAddress",
         addressLocality: "Helsinki",
@@ -339,9 +394,15 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
       "@type": "Article",
       headline: title,
       description: metaDescription,
-      image: heroImage ? (heroImage.startsWith("http") ? heroImage : `${SITE_URL}${heroImage}`) : undefined,
+      image: heroImage
+        ? heroImage.startsWith("http")
+          ? heroImage
+          : `${SITE_URL}${heroImage}`
+        : undefined,
       dateModified: lastUpdated,
-      author: author ? { "@type": "Person", name: author.name } : { "@type": "Organization", name: ORG_NAME },
+      author: author
+        ? { "@type": "Person", name: author.name }
+        : { "@type": "Organization", name: ORG_NAME },
       publisher: {
         "@type": "Organization",
         name: ORG_NAME,
@@ -363,7 +424,13 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
 
   return (
     <div className="min-h-screen bg-background">
-      <SEO title={seoTitle} description={metaDescription} path={canonicalPath} image={heroImage} jsonLd={jsonLd} />
+      <SEO
+        title={seoTitle}
+        description={metaDescription}
+        path={canonicalPath}
+        image={heroImage}
+        jsonLd={jsonLd}
+      />
       <ReadingProgress />
       <Header />
 
@@ -380,7 +447,10 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
                   <span key={c.href}>
                     {i > 0 && <span className="mx-2">/</span>}
                     {i < crumbs.length - 1 ? (
-                      <Link to={c.href} className="hover:text-foreground transition-colors">
+                      <Link
+                        to={c.href}
+                        className="hover:text-foreground transition-colors"
+                      >
                         {c.name}
                       </Link>
                     ) : (
@@ -413,7 +483,11 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
                     Updated {formatDate(lastUpdated)}
                   </span>
                 )}
-                {author && <span className="inline-flex items-center gap-2">By {author.name}</span>}
+                {author && (
+                  <span className="inline-flex items-center gap-2">
+                    By {author.name}
+                  </span>
+                )}
               </div>
             </div>
           </AppearOnScroll>
@@ -425,8 +499,8 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
                 alt={title}
                 loading="eager"
                 decoding="async"
-                className="w-full rounded-[var(--radius)] object-cover"
-                style={{ aspectRatio: "16/9" }}
+                className="w-full rounded-[var(--radius)] object-contain"
+                style={{ aspectRatio: "4/5" }}
               />
             ) : (
               <ImagePlaceholder label={`${title} — hero image`} />
@@ -457,7 +531,9 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
                             href={`#${s.id}`}
                             className="text-[1.5rem] md:text-[1.6rem] hover:text-foreground text-muted-foreground transition-colors"
                           >
-                            <span className="text-muted-foreground/60 mr-3">{String(i + 1).padStart(2, "0")}</span>
+                            <span className="text-muted-foreground/60 mr-3">
+                              {String(i + 1).padStart(2, "0")}
+                            </span>
                             {s.heading}
                           </a>
                         </li>
@@ -471,7 +547,9 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
               {sectionsWithIds.map((s) => (
                 <AppearOnScroll key={s.id}>
                   <section id={s.id} className="scroll-mt-32">
-                    <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-6">{s.heading}</h2>
+                    <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-6">
+                      {s.heading}
+                    </h2>
                     {s.body && (
                       <div className="text-[1.6rem] md:text-[1.8rem] text-muted-foreground leading-relaxed">
                         {s.body}
@@ -487,11 +565,31 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
             {hasSidebarCTA && (
               <aside className="hidden lg:block">
                 <div className="sticky top-32 border border-border rounded-[var(--radius)] p-8 bg-muted/20">
-                  {cta!.heading && <h3 className="text-[2rem] font-serif leading-tight mb-3">{cta!.heading}</h3>}
-                  {cta!.body && <p className="text-[1.4rem] text-muted-foreground mb-6 leading-relaxed">{cta!.body}</p>}
+                  {cta!.heading && (
+                    <h3 className="text-[2rem] font-serif leading-tight mb-3">
+                      {cta!.heading}
+                    </h3>
+                  )}
+                  {cta!.body && (
+                    <p className="text-[1.4rem] text-muted-foreground mb-6 leading-relaxed">
+                      {cta!.body}
+                    </p>
+                  )}
                   <div className="flex flex-col gap-3">
-                    {cta!.primary && <CTAButton cta={cta!.primary} variant="primary" fullWidth />}
-                    {cta!.secondary && <CTAButton cta={cta!.secondary} variant="secondary" fullWidth />}
+                    {cta!.primary && (
+                      <CTAButton
+                        cta={cta!.primary}
+                        variant="primary"
+                        fullWidth
+                      />
+                    )}
+                    {cta!.secondary && (
+                      <CTAButton
+                        cta={cta!.secondary}
+                        variant="secondary"
+                        fullWidth
+                      />
+                    )}
                   </div>
                 </div>
               </aside>
@@ -500,34 +598,56 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
         </Section>
 
         {/* Benefits Grid */}
-        {benefits && benefits.length > 0 && <BenefitsSection benefits={benefits} />}
+        {benefits && benefits.length > 0 && (
+          <BenefitsSection benefits={benefits} />
+        )}
 
         {/* Stats */}
         {stats && stats.length > 0 && <StatsSection stats={stats} />}
 
+        {/* Countries */}
+        {countries && countries.length > 0 && (
+          <CountriesSection countries={countries} />
+        )}
+
+        {/* Achievements */}
+        {achievements && achievements.length > 0 && (
+          <AchievementsSection achievements={achievements} />
+        )}
+
         {/* YouTube video */}
-        {youtubeId && <VideoSection youtubeId={youtubeId} title={videoTitle ?? title} />}
+        {youtubeId && (
+          <VideoSection youtubeId={youtubeId} title={videoTitle ?? title} />
+        )}
 
         {/* Teachers */}
-        {teachers && teachers.length > 0 && <TeachersSection teachers={teachers} />}
+        {teachers && teachers.length > 0 && (
+          <TeachersSection teachers={teachers} />
+        )}
 
         {/* Upcoming Classes */}
         {classes && classes.length > 0 && <ClassesSection classes={classes} />}
 
         {/* Upcoming Events (Sanity) */}
-        {showUpcomingEvents && <UpcomingEventsSection limit={upcomingEventsLimit} />}
+        {showUpcomingEvents && (
+          <UpcomingEventsSection limit={upcomingEventsLimit} />
+        )}
 
         {/* Gallery */}
         {gallery && gallery.length > 0 && <GallerySection images={gallery} />}
 
         {/* Testimonials */}
-        {testimonials && testimonials.length > 0 && <TestimonialsSection items={testimonials} />}
+        {testimonials && testimonials.length > 0 && (
+          <TestimonialsSection items={testimonials} />
+        )}
 
         {/* Author */}
         {author && <AuthorSection author={author} />}
 
         {/* Mid CTA (before FAQ) */}
-        {cta && (cta.primary || cta.secondary) && <CTASection cta={cta} eyebrow="Ready to start?" />}
+        {cta && (cta.primary || cta.secondary) && (
+          <CTASection cta={cta} eyebrow="Ready to start?" />
+        )}
 
         {/* FAQ */}
         {faq.length > 0 && (
@@ -539,9 +659,16 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
                 </h2>
                 <div className="flex flex-col gap-6">
                   {faq.map((f, i) => (
-                    <div key={i} className="border border-border rounded-[var(--radius)] p-6 md:p-8">
-                      <h3 className="text-[1.8rem] md:text-[2rem] font-medium mb-3">{f.question}</h3>
-                      <p className="text-[1.5rem] md:text-[1.6rem] text-muted-foreground leading-relaxed">{f.answer}</p>
+                    <div
+                      key={i}
+                      className="border border-border rounded-[var(--radius)] p-6 md:p-8"
+                    >
+                      <h3 className="text-[1.8rem] md:text-[2rem] font-medium mb-3">
+                        {f.question}
+                      </h3>
+                      <p className="text-[1.5rem] md:text-[1.6rem] text-muted-foreground leading-relaxed">
+                        {f.answer}
+                      </p>
                     </div>
                   ))}
                 </div>
@@ -551,20 +678,23 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
         )}
 
         {/* Related Articles */}
-        {articles && articles.length > 0 && <ArticlesSection articles={articles} />}
+        {articles && articles.length > 0 && (
+          <ArticlesSection articles={articles} />
+        )}
 
         {/* Related Landing Pages */}
-        {relatedPages && relatedPages.length > 0 && <RelatedPagesSection pages={relatedPages} />}
-
-        {/* Final CTA */}
-        {cta && (cta.primary || cta.secondary) && <CTASection cta={cta} />}
+        {relatedPages && relatedPages.length > 0 && (
+          <RelatedPagesSection pages={relatedPages} />
+        )}
 
         {/* Internal links */}
         {links.length > 0 && (
           <Section>
             <AppearOnScroll className="w-full max-w-[90rem]">
               <div>
-                <h2 className="text-[2rem] md:text-[2.4rem] font-serif mb-6">Explore more</h2>
+                <h2 className="text-[2rem] md:text-[2.4rem] font-serif mb-6">
+                  Explore more
+                </h2>
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                   {links.map((l) => (
                     <Link
@@ -573,7 +703,11 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
                       className="border border-border rounded-[var(--radius)] p-5 hover:bg-muted/40 transition-colors"
                     >
                       <div className="text-[1.6rem] font-medium">{l.label}</div>
-                      {l.description && <div className="text-[1.3rem] text-muted-foreground mt-1">{l.description}</div>}
+                      {l.description && (
+                        <div className="text-[1.3rem] text-muted-foreground mt-1">
+                          {l.description}
+                        </div>
+                      )}
                     </Link>
                   ))}
                 </div>
@@ -595,7 +729,9 @@ function BenefitsSection({ benefits }: { benefits: BenefitItem[] }) {
     <Section>
       <AppearOnScroll className="w-full max-w-[120rem]">
         <div>
-          <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-10 text-center">Why choose us</h2>
+          <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-10 text-center">
+            Why choose us
+          </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {benefits.map((b, i) => (
               <div
@@ -603,14 +739,80 @@ function BenefitsSection({ benefits }: { benefits: BenefitItem[] }) {
                 className="border border-border rounded-[var(--radius)] p-8 hover:bg-muted/30 transition-colors"
               >
                 {b.icon && <div className="mb-4 text-foreground">{b.icon}</div>}
-                <h3 className="text-[1.8rem] md:text-[2rem] font-medium mb-3">{b.title}</h3>
+                <h3 className="text-[1.8rem] md:text-[2rem] font-medium mb-3">
+                  {b.title}
+                </h3>
                 {b.description && (
-                  <p className="text-[1.5rem] text-muted-foreground leading-relaxed">{b.description}</p>
+                  <p className="text-[1.5rem] text-muted-foreground leading-relaxed">
+                    {b.description}
+                  </p>
                 )}
               </div>
             ))}
           </div>
         </div>
+      </AppearOnScroll>
+    </Section>
+  );
+}
+
+function CountriesSection({ countries }: { countries: CountryItem[] }) {
+  return (
+    <Section>
+      <AppearOnScroll className="w-full max-w-[120rem]">
+        <>
+          <h2 className="text-center mb-10">
+            International Teaching Experience
+          </h2>
+
+          <div className="flex flex-wrap justify-center gap-3">
+            {countries.map((country) => (
+              <span
+                key={country.name}
+                className="rounded-full border border-border px-5 py-2 text-sm"
+              >
+                {country.code && `${country.code} · `}
+                {country.name}
+              </span>
+            ))}
+          </div>
+        </>
+      </AppearOnScroll>
+    </Section>
+  );
+}
+
+function AchievementsSection({
+  achievements,
+}: {
+  achievements: AchievementItem[];
+}) {
+  return (
+    <Section>
+      <AppearOnScroll className="w-full max-w-5xl">
+        <>
+          <h2 className="mb-10">Career Highlights</h2>
+
+          <div className="space-y-8">
+            {achievements.map((item, index) => (
+              <div key={index} className="border-l-2 border-primary pl-6">
+                {item.year && (
+                  <div className="text-sm uppercase tracking-widest text-muted-foreground">
+                    {item.year}
+                  </div>
+                )}
+
+                <h3 className="mt-2 text-2xl font-semibold">{item.title}</h3>
+
+                {item.description && (
+                  <p className="mt-3 text-muted-foreground leading-relaxed">
+                    {item.description}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+        </>
       </AppearOnScroll>
     </Section>
   );
@@ -624,8 +826,12 @@ function StatsSection({ stats }: { stats: StatItem[] }) {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
             {stats.map((s, i) => (
               <div key={i} className="text-center">
-                <div className="text-[4rem] md:text-[5.6rem] font-serif leading-none">{s.value}</div>
-                <div className="mt-3 text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">{s.label}</div>
+                <div className="text-[4rem] md:text-[5.6rem] font-serif leading-none">
+                  {s.value}
+                </div>
+                <div className="mt-3 text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
+                  {s.label}
+                </div>
               </div>
             ))}
           </div>
@@ -635,7 +841,13 @@ function StatsSection({ stats }: { stats: StatItem[] }) {
   );
 }
 
-function VideoSection({ youtubeId, title }: { youtubeId: string; title: string }) {
+function VideoSection({
+  youtubeId,
+  title,
+}: {
+  youtubeId: string;
+  title: string;
+}) {
   return (
     <Section>
       <AppearOnScroll className="w-full max-w-[120rem]">
@@ -682,12 +894,18 @@ function TeachersSection({ teachers }: { teachers: TeacherItem[] }) {
                       <div className="w-full h-full" />
                     )}
                   </div>
-                  <h3 className="text-[1.8rem] md:text-[2rem] font-medium">{t.name}</h3>
+                  <h3 className="text-[1.8rem] md:text-[2rem] font-medium">
+                    {t.name}
+                  </h3>
                   {t.role && (
-                    <p className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground mt-1">{t.role}</p>
+                    <p className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground mt-1">
+                      {t.role}
+                    </p>
                   )}
                   {t.bio && (
-                    <p className="text-[1.4rem] text-muted-foreground mt-4 leading-relaxed max-w-[36rem]">{t.bio}</p>
+                    <p className="text-[1.4rem] text-muted-foreground mt-4 leading-relaxed max-w-[36rem]">
+                      {t.bio}
+                    </p>
                   )}
                 </div>
               );
@@ -734,8 +952,14 @@ function ClassesSection({ classes }: { classes: ClassItem[] }) {
                         {c.level}
                       </div>
                     )}
-                    <h3 className="text-[1.8rem] font-medium mb-2">{c.title}</h3>
-                    {c.schedule && <p className="text-[1.4rem] text-muted-foreground">{c.schedule}</p>}
+                    <h3 className="text-[1.8rem] font-medium mb-2">
+                      {c.title}
+                    </h3>
+                    {c.schedule && (
+                      <p className="text-[1.4rem] text-muted-foreground">
+                        {c.schedule}
+                      </p>
+                    )}
                   </div>
                 </div>
               );
@@ -765,7 +989,9 @@ function UpcomingEventsSection({ limit }: { limit: number }) {
   });
 
   const now = Date.now();
-  const items = (data ?? []).filter((e) => e.startDate && new Date(e.startDate).getTime() >= now).slice(0, limit);
+  const items = (data ?? [])
+    .filter((e) => e.startDate && new Date(e.startDate).getTime() >= now)
+    .slice(0, limit);
 
   if (items.length === 0) return null;
 
@@ -773,7 +999,9 @@ function UpcomingEventsSection({ limit }: { limit: number }) {
     <Section>
       <AppearOnScroll className="w-full max-w-[120rem]">
         <div>
-          <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-10 text-center">Upcoming events</h2>
+          <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-10 text-center">
+            Upcoming events
+          </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {items.map((e) => (
               <Link
@@ -783,7 +1011,11 @@ function UpcomingEventsSection({ limit }: { limit: number }) {
               >
                 {e.coverImage && (
                   <img
-                    src={urlFor(e.coverImage).width(1200).fit("max").auto("format").url()}
+                    src={urlFor(e.coverImage)
+                      .width(1200)
+                      .fit("max")
+                      .auto("format")
+                      .url()}
                     alt={e.title}
                     loading="lazy"
                     decoding="async"
@@ -797,7 +1029,9 @@ function UpcomingEventsSection({ limit }: { limit: number }) {
                   </div>
                   <h3 className="text-[1.8rem] font-medium">{e.title}</h3>
                   {e.shortDescription && (
-                    <p className="text-[1.4rem] text-muted-foreground mt-2 leading-relaxed">{e.shortDescription}</p>
+                    <p className="text-[1.4rem] text-muted-foreground mt-2 leading-relaxed">
+                      {e.shortDescription}
+                    </p>
                   )}
                 </div>
               </Link>
@@ -822,7 +1056,9 @@ function GallerySection({ images }: { images: GalleryImage[] }) {
     <Section>
       <AppearOnScroll className="w-full max-w-[120rem]">
         <div>
-          <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-10 text-center">Gallery</h2>
+          <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-10 text-center">
+            Gallery
+          </h2>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
             {images.map((img, i) => (
               <img
@@ -856,15 +1092,22 @@ function TestimonialsSection({ items }: { items: Testimonial[] }) {
                 <CarouselItem key={i} className="md:basis-1/2 lg:basis-1/3">
                   <div className="h-full border border-border rounded-[var(--radius)] p-8 flex flex-col">
                     <Quote className="text-muted-foreground mb-4" size={24} />
-                    <p className="text-[1.5rem] md:text-[1.6rem] leading-relaxed flex-1">{t.quote}</p>
+                    <p className="text-[1.5rem] md:text-[1.6rem] leading-relaxed flex-1">
+                      {t.quote}
+                    </p>
                     {typeof t.rating === "number" && (
-                      <div className="flex gap-1 mt-6" aria-label={`Rated ${t.rating} out of 5`}>
+                      <div
+                        className="flex gap-1 mt-6"
+                        aria-label={`Rated ${t.rating} out of 5`}
+                      >
                         {Array.from({ length: 5 }).map((_, s) => (
                           <Star
                             key={s}
                             size={14}
                             className={
-                              s < (t.rating ?? 0) ? "fill-foreground text-foreground" : "text-muted-foreground/40"
+                              s < (t.rating ?? 0)
+                                ? "fill-foreground text-foreground"
+                                : "text-muted-foreground/40"
                             }
                           />
                         ))}
@@ -879,9 +1122,37 @@ function TestimonialsSection({ items }: { items: Testimonial[] }) {
                           className="w-12 h-12 rounded-full object-cover"
                         />
                       )}
-                      <div>
-                        <div className="text-[1.4rem] font-medium">{t.author}</div>
-                        {t.role && <div className="text-[1.2rem] text-muted-foreground">{t.role}</div>}
+
+                      <div className="flex-1">
+                        <div className="text-[1.4rem] font-medium">
+                          {t.author}
+                        </div>
+
+                        {(t.source || t.verified) && (
+                          <div className="flex items-center gap-2 text-[1.15rem] text-muted-foreground">
+                            {t.source && <span>{t.source}</span>}
+                            {t.source && t.verified && <span>•</span>}
+                            {t.verified && <span>Verified Review</span>}
+                          </div>
+                        )}
+
+                        {t.role && (
+                          <div className="text-[1.2rem] text-muted-foreground">
+                            {t.role}
+                          </div>
+                        )}
+
+                        {t.href && (
+                          <a
+                            href={t.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-2 inline-flex items-center gap-1 text-[1.2rem] font-medium hover:underline"
+                          >
+                            Read original review
+                            <ExternalLink size={13} />
+                          </a>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -906,16 +1177,31 @@ function AuthorSection({ author }: { author: AuthorInfo }) {
         <div className="border border-border rounded-[var(--radius)] p-6 md:p-8 flex flex-col sm:flex-row gap-6 items-start">
           <div className="w-20 h-20 rounded-full overflow-hidden bg-muted/40 flex-shrink-0">
             {author.image ? (
-              <img src={author.image} alt={author.name} loading="lazy" className="w-full h-full object-cover" />
+              <img
+                src={author.image}
+                alt={author.name}
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
             ) : (
               <div className="w-full h-full" />
             )}
           </div>
           <div>
-            <div className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground mb-1">Written by</div>
+            <div className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground mb-1">
+              Written by
+            </div>
             <div className="text-[1.8rem] font-medium">{author.name}</div>
-            {author.role && <div className="text-[1.4rem] text-muted-foreground">{author.role}</div>}
-            {author.bio && <p className="text-[1.5rem] text-muted-foreground leading-relaxed mt-3">{author.bio}</p>}
+            {author.role && (
+              <div className="text-[1.4rem] text-muted-foreground">
+                {author.role}
+              </div>
+            )}
+            {author.bio && (
+              <p className="text-[1.5rem] text-muted-foreground leading-relaxed mt-3">
+                {author.bio}
+              </p>
+            )}
           </div>
         </div>
       </AppearOnScroll>
@@ -955,7 +1241,11 @@ function ArticlesSection({ articles }: { articles: ArticleItem[] }) {
                     </div>
                   )}
                   <h3 className="text-[1.8rem] font-medium">{a.title}</h3>
-                  {a.excerpt && <p className="text-[1.4rem] text-muted-foreground mt-2 leading-relaxed">{a.excerpt}</p>}
+                  {a.excerpt && (
+                    <p className="text-[1.4rem] text-muted-foreground mt-2 leading-relaxed">
+                      {a.excerpt}
+                    </p>
+                  )}
                 </div>
               </Link>
             ))}
@@ -971,7 +1261,9 @@ function RelatedPagesSection({ pages }: { pages: InternalLink[] }) {
     <Section>
       <AppearOnScroll className="w-full max-w-[120rem]">
         <div>
-          <h2 className="text-[2rem] md:text-[2.4rem] font-serif mb-6">Related topics</h2>
+          <h2 className="text-[2rem] md:text-[2.4rem] font-serif mb-6">
+            Related topics
+          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {pages.map((p) => (
               <Link
@@ -980,7 +1272,11 @@ function RelatedPagesSection({ pages }: { pages: InternalLink[] }) {
                 className="border border-border rounded-[var(--radius)] p-5 hover:bg-muted/40 transition-colors"
               >
                 <div className="text-[1.6rem] font-medium">{p.label}</div>
-                {p.description && <div className="text-[1.3rem] text-muted-foreground mt-1">{p.description}</div>}
+                {p.description && (
+                  <div className="text-[1.3rem] text-muted-foreground mt-1">
+                    {p.description}
+                  </div>
+                )}
               </Link>
             ))}
           </div>
@@ -990,23 +1286,37 @@ function RelatedPagesSection({ pages }: { pages: InternalLink[] }) {
   );
 }
 
-function CTASection({ cta, eyebrow }: { cta: NonNullable<SEOLandingPageProps["cta"]>; eyebrow?: string }) {
+function CTASection({
+  cta,
+  eyebrow,
+}: {
+  cta: NonNullable<SEOLandingPageProps["cta"]>;
+  eyebrow?: string;
+}) {
   return (
     <Section>
       <AppearOnScroll className="w-full max-w-[90rem]">
         <div className="text-center flex flex-col items-center border border-border rounded-[var(--radius)] p-10 md:p-16 bg-muted/20">
           {eyebrow && (
-            <div className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground mb-4">{eyebrow}</div>
+            <div className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground mb-4">
+              {eyebrow}
+            </div>
           )}
           {cta.heading && (
-            <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-4">{cta.heading}</h2>
+            <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-4">
+              {cta.heading}
+            </h2>
           )}
           {cta.body && (
-            <p className="text-[1.6rem] md:text-[1.8rem] text-muted-foreground max-w-[60rem] mb-8">{cta.body}</p>
+            <p className="text-[1.6rem] md:text-[1.8rem] text-muted-foreground max-w-[60rem] mb-8">
+              {cta.body}
+            </p>
           )}
           <div className="flex flex-wrap gap-4 justify-center">
             {cta.primary && <CTAButton cta={cta.primary} variant="primary" />}
-            {cta.secondary && <CTAButton cta={cta.secondary} variant="secondary" />}
+            {cta.secondary && (
+              <CTAButton cta={cta.secondary} variant="secondary" />
+            )}
           </div>
         </div>
       </AppearOnScroll>
@@ -1014,7 +1324,15 @@ function CTASection({ cta, eyebrow }: { cta: NonNullable<SEOLandingPageProps["ct
   );
 }
 
-function CTAButton({ cta, variant, fullWidth }: { cta: CTA; variant: "primary" | "secondary"; fullWidth?: boolean }) {
+function CTAButton({
+  cta,
+  variant,
+  fullWidth,
+}: {
+  cta: CTA;
+  variant: "primary" | "secondary";
+  fullWidth?: boolean;
+}) {
   const base = fullWidth ? "w-full " : "";
   const cls =
     base +
@@ -1024,7 +1342,12 @@ function CTAButton({ cta, variant, fullWidth }: { cta: CTA; variant: "primary" |
 
   if (cta.external) {
     return (
-      <a href={cta.href} target="_blank" rel="noopener noreferrer" className={cls}>
+      <a
+        href={cta.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={cls}
+      >
         {cta.label}
       </a>
     );

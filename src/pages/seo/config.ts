@@ -27,8 +27,12 @@ const relatedLinks = [
   { label: "Milonga Helsinki", href: "/milonga-helsinki" },
   { label: "Tango Barre", href: "/tango-barre-helsinki" },
   { label: "Wedding Dance Helsinki", href: "/wedding-dance-helsinki" },
-  { label: "Corporate Tango Workshops", href: "/corporate-tango-workshops-helsinki" },
+  {
+    label: "Corporate Tango Workshops",
+    href: "/corporate-tango-workshops-helsinki",
+  },
   { label: "Tango Festival Helsinki", href: "/tango-festival-helsinki" },
+  { label: "Alejandro Herlan", href: "/alejandro-herlan" },
 ];
 
 const coreInternalLinks = [
@@ -41,10 +45,7 @@ const coreInternalLinks = [
 
 function linksFor(slug: string) {
   const self = `/${slug}`;
-  return [
-    ...coreInternalLinks,
-    ...relatedLinks.filter((l) => l.href !== self),
-  ];
+  return [...coreInternalLinks, ...relatedLinks.filter((l) => l.href !== self)];
 }
 
 export const seoLandingPages: SEOLandingMeta[] = [
@@ -127,6 +128,16 @@ export const seoLandingPages: SEOLandingMeta[] = [
     seoTitle: "Tango Festival Helsinki — Neotango & Argentine Tango Festivals",
     metaDescription:
       "International Argentine tango and neotango festivals in Helsinki. Workshops, milongas and shows with world-class teachers and DJs.",
+  },
+  {
+    slug: "alejandro-herlan",
+    title: "Alejandro Herlan",
+    subtitle:
+      "Argentine Tango Teacher, Performer & Founder of Tango Club Helsinki",
+    seoTitle:
+      "Alejandro Herlan | Argentine Tango Teacher in Helsinki | Tango Club Helsinki",
+    metaDescription:
+      "Meet Alejandro Herlan, an Argentine Tango teacher from Buenos Aires and founder of Tango Club Helsinki. Discover his international career, weekly tango classes, private lessons, festivals and workshops in Helsinki.",
   },
 ];
 
