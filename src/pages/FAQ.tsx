@@ -89,10 +89,10 @@ const FAQ = () => {
       {/* Hero Section */}
       <Section>
         <div className="text-center w-full max-w-[80rem] mx-auto">
-          <h2 className="text-[3.4rem] md:text-[4.2rem] lg:text-[6rem] font-semibold tracking-[-0.01em] leading-[1.2] md:leading-[1] mb-[2rem]">
+          <h2 className="text-[4rem] md:text-[5.6rem] font-semibold tracking-[-0.01em] leading-[1.1] mb-10">
             Questions Before Your First Class?
           </h2>
-          <p className="text-[1.8rem] md:text-[2rem] text-muted-foreground leading-[1.8]">
+          <p className="text-[1.8rem] text-muted-foreground leading-[1.9] max-w-[70rem] mx-auto">
             Find answers to the most common questions about our tango classes,
             beginner courses, private lessons, milongas, and how to get started
             at Tango Club Helsinki.
@@ -110,10 +110,10 @@ const FAQ = () => {
                 value={`item-${index}`}
                 className="border-b border-border"
               >
-                <AccordionTrigger className="text-[1.8rem] md:text-[2rem] font-medium text-left hover:no-underline py-6 w-full">
+                <AccordionTrigger className="text-[1.8rem] font-medium text-left hover:no-underline py-8 w-full">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6 w-full">
+                <AccordionContent className="text-[1.8rem] leading-[1.9] text-muted-foreground pb-8 w-full">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>
@@ -125,10 +125,10 @@ const FAQ = () => {
       {/* Still Have Questions */}
       <Section>
         <div className="text-center max-w-[70rem] mx-auto border-t border-border pt-[4rem]">
-          <h3 className="text-[2.4rem] font-semibold mb-[1.5rem]">
+          <h3 className="text-[3.2rem] font-semibold leading-[1.2] mb-8">
             Still have questions?
           </h3>
-          <p className="text-muted-foreground mb-10">
+          <p className="text-[1.8rem] leading-[1.9] text-muted-foreground mb-12">
             We're happy to help! Send us a message by email or reach out on
             Instagram, Facebook, or TikTok. We'll get back to you as soon as
             possible.
