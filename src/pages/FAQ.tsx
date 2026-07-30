@@ -89,9 +89,9 @@ const FAQ = () => {
       {/* Hero Section */}
       <Section>
         <div className="text-center w-full max-w-[80rem] mx-auto">
-          <h1 className="text-[3.4rem] md:text-[4.2rem] lg:text-[6rem] font-semibold tracking-[-0.01em] leading-[1.2] md:leading-[1] mb-[2rem]">
-            Frequently Asked Questions
-          </h1>
+          <h2 className="text-[3.4rem] md:text-[4.2rem] lg:text-[6rem] font-semibold tracking-[-0.01em] leading-[1.2] md:leading-[1] mb-[2rem]">
+            Questions Before Your First Class?
+          </h2>
           <p className="text-[1.8rem] md:text-[2rem] text-muted-foreground leading-[1.8]">
             Find answers to the most common questions about our tango classes,
             beginner courses, private lessons, milongas, and how to get started
