@@ -23,19 +23,19 @@ function CTA() {
             Ready to Begin?
           </p>
 
-          <h2 className="mt-6 font-serif text-[5rem] md:text-[8rem] leading-[1.05]">
+          <h2 className="mt-8 font-serif text-[5.6rem] md:text-[8rem] leading-[1.05] tracking-tight">
             Your tango journey
             <br />
             starts today.
           </h2>
 
-          <p className="mt-8 max-w-[70rem] text-[2rem] leading-[1.8] text-white/80">
+          <p className="mt-10 max-w-[70rem] text-[2rem] leading-[1.9] text-white/80">
             Join Tango Club Helsinki and discover authentic Argentine Tango
             through weekly classes, private lessons, workshops and one of
             Finland's most welcoming tango communities.
           </p>
 
-          <div className="mt-14 flex flex-col sm:flex-row gap-5">
+          <div className="mt-16 flex flex-col sm:flex-row gap-5">
             <Link
               to="/registration"
               className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full bg-background text-foreground hover:opacity-90 transition-opacity"

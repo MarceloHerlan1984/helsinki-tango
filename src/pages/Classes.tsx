@@ -20,7 +20,7 @@ import { Quote, Star } from "lucide-react";
 import CTA from "@/components/CTA";
 
 const sectionTitle =
-  "text-[hsl(var(--editorial-text))] w-full mb-12 pb-4 border-b border-border text-left uppercase font-semibold";
+  "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
 
 const classesJsonLd = {
   "@context": "https://schema.org",
@@ -86,13 +86,13 @@ const Classes = () => {
       <Section className="pt-20 md:pt-28">
         <div className="w-full max-w-[100rem]">
           <AppearOnScroll delay={0}>
-            <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-6">
+            <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-8">
               Argentine Tango Classes · Helsinki
             </p>
           </AppearOnScroll>
 
           <AppearOnScroll delay={100}>
-            <h1 className="text-[3.6rem] md:text-[5.6rem] font-semibold leading-[1.15] tracking-[-0.01em] mb-10">
+            <h1 className="text-[4rem] md:text-[5.6rem] font-semibold leading-[1.1] tracking-[-0.01em] mb-12">
               Learn Argentine Tango in Helsinki
             </h1>
           </AppearOnScroll>
@@ -114,11 +114,10 @@ const Classes = () => {
       <Section>
         <h2
           className={sectionTitle}
-          style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}
         >
           Why Learn Argentine Tango?
         </h2>
-        <p>
+        <p className="max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
           Argentine Tango is much more than a dance. Born in the neighborhoods
           of Buenos Aires, it is a unique form of communication built on
           connection, musicality and improvisation. Rather than memorising long
@@ -127,7 +126,7 @@ const Classes = () => {
           new conversation.
         </p>
         <br />
-        <p>
+        <p className="max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
           Learning Argentine Tango also provides benefits that go far beyond the
           dance floor. It improves coordination, confidence and concentration
           while encouraging mindfulness and genuine human connection. Many
@@ -143,11 +142,10 @@ const Classes = () => {
       <Section>
         <h2
           className={sectionTitle}
-          style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}
         >
           Weekly Argentine Tango Classes in Helsinki
         </h2>
-        <p>
+        <p className="max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
           We offer beginner, intermediate and advanced Argentine tango classes
           throughout the week, together with Milonga, Vals and Neotango lessons
           that help students expand their dancing and explore different styles.
@@ -159,51 +157,51 @@ const Classes = () => {
           teachers and regular opportunities to practice at milongas, workshops
           and special events.
         </p>
-        <div className="mt-12 inline-flex rounded-full border border-border px-5 py-2 text-[1.4rem] uppercase tracking-[0.15rem] text-muted-foreground">
+        <div className="mt-12 inline-flex rounded-full border border-border px-6 py-3 text-[1.4rem] uppercase tracking-[0.2rem] text-muted-foreground">
           Autumn Season · August 17 – December 13, 2026
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 w-full mt-10">
           {/* Tuesday */}
-          <div className="rounded-[2rem] border border-border p-8 bg-card">
-            <h3 className="text-[2.8rem] font-semibold mb-8 text-center">
+          <div className="rounded-[2rem] border border-border p-10 bg-card">
+            <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
               Tuesday
             </h3>
 
             <div className="space-y-6">
               <div className="border-t border-border pt-5">
-                <p className="text-[1.3rem] uppercase tracking-widest text-muted-foreground">
+                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
                   16:00 – 17:00
                 </p>
 
-                <h4 className="text-[2rem] font-semibold">Women Technique</h4>
+                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">Women Technique</h4>
 
-                <p className="text-[1.5rem] text-muted-foreground">
+                <p className="mt-2 text-[1.4rem] text-muted-foreground">
                   Beg/Int level
                 </p>
               </div>
 
               <div className="border-t border-border pt-5">
-                <p className="text-[1.3rem] uppercase tracking-widest text-muted-foreground">
+                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
                   17:00 – 18:00
                 </p>
 
-                <h4 className="text-[2rem] font-semibold">Tango Barre</h4>
+                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">Tango Barre</h4>
 
-                <p className="text-[1.5rem] text-muted-foreground">
+                <p className="mt-2 text-[1.4rem] text-muted-foreground">
                   Beginner level
                 </p>
               </div>
 
               <div className="border-t border-border pt-5">
-                <p className="text-[1.3rem] uppercase tracking-widest text-muted-foreground">
+                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
                   18:00 – 19:30
                 </p>
 
-                <h4 className="text-[2rem] font-semibold">
+                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
                   Tango Barre Choreography
                 </h4>
 
-                <p className="text-[1.5rem] text-muted-foreground">
+                <p className="mt-2 text-[1.4rem] text-muted-foreground">
                   Advance level
                 </p>
               </div>
@@ -211,68 +209,68 @@ const Classes = () => {
           </div>
 
           {/* Thursday */}
-          <div className="rounded-[2rem] border border-border p-8 bg-card">
-            <h3 className="text-[2.8rem] font-semibold mb-8 text-center">
+          <div className="rounded-[2rem] border border-border p-10 bg-card">
+            <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
               Thursday
             </h3>
 
             <div className="space-y-6">
               <div className="border-t border-border pt-5">
-                <p className="text-[1.3rem] uppercase tracking-widest text-muted-foreground">
+                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
                   18:00 – 19:00
                 </p>
 
-                <h4 className="text-[2rem] font-semibold">Neotango</h4>
+                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">Neotango</h4>
 
-                <p className="text-[1.5rem] text-muted-foreground">Beginners</p>
+                <p className="mt-2 text-[1.4rem] text-muted-foreground">Beginners</p>
               </div>
 
               <div className="border-t border-border pt-5">
-                <p className="text-[1.3rem] uppercase tracking-widest text-muted-foreground">
+                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
                   19:00 – 20:00
                 </p>
 
-                <h4 className="text-[2rem] font-semibold">Neotango</h4>
+                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">Neotango</h4>
 
-                <p className="text-[1.5rem] text-muted-foreground">Improvers</p>
+                <p className="mt-2 text-[1.4rem] text-muted-foreground">Improvers</p>
               </div>
             </div>
           </div>
 
           {/* Sunday */}
-          <div className="rounded-[2rem] border border-border p-8 bg-card">
-            <h3 className="text-[2.8rem] font-semibold mb-8 text-center">
+          <div className="rounded-[2rem] border border-border p-10 bg-card">
+            <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
               Sunday
             </h3>
 
             <div className="space-y-6">
               <div className="border-t border-border pt-5">
-                <p className="text-[1.3rem] uppercase tracking-widest text-muted-foreground">
+                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
                   14:00 – 15:30
                 </p>
 
-                <h4 className="text-[2rem] font-semibold">Tango Barre</h4>
+                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">Tango Barre</h4>
 
-                <p className="text-[1.5rem] text-muted-foreground">Advance</p>
+                <p className="mt-2 text-[1.4rem] text-muted-foreground">Advance</p>
               </div>
 
               <div className="border-t border-border pt-5">
-                <p className="text-[1.3rem] uppercase tracking-widest text-muted-foreground">
+                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
                   16:00 – 17:00
                 </p>
 
-                <h4 className="text-[2rem] font-semibold">Tango Argentino</h4>
+                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">Tango Argentino</h4>
 
-                <p className="text-[1.5rem] text-muted-foreground">Begginer</p>
+                <p className="mt-2 text-[1.4rem] text-muted-foreground">Begginer</p>
               </div>
               <div className="border-t border-border pt-5">
-                <p className="text-[1.3rem] uppercase tracking-widest text-muted-foreground">
+                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
                   17:00 – 18:00
                 </p>
 
-                <h4 className="text-[2rem] font-semibold">Tango Argentino</h4>
+                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">Tango Argentino</h4>
 
-                <p className="text-[1.5rem] text-muted-foreground">Int/adv</p>
+                <p className="mt-2 text-[1.4rem] text-muted-foreground">Int/adv</p>
               </div>
             </div>
           </div>
@@ -295,7 +293,6 @@ const Classes = () => {
       <Section>
         <h2
           className={sectionTitle}
-          style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}
         >
           Pricing
         </h2>
@@ -347,14 +344,14 @@ const Classes = () => {
           "
               />
 
-              <p className="relative z-10 text-[1.4rem] uppercase tracking-[0.15rem] text-muted-foreground">
+              <p className="relative z-10 text-[1.4rem] uppercase tracking-[0.2rem] text-muted-foreground">
                 {plan.name}
               </p>
 
               <p
                 className="
             relative z-10
-            text-[3.6rem]
+            text-[4rem]
             font-semibold
             leading-none
             transition-transform duration-300
@@ -364,7 +361,7 @@ const Classes = () => {
                 {plan.price}
               </p>
 
-              <p className="relative z-10 text-[1.5rem] text-muted-foreground">
+              <p className="relative z-10 text-[1.8rem] text-muted-foreground">
                 {plan.note}
               </p>
             </div>
@@ -386,15 +383,11 @@ const Classes = () => {
         <div>
           <h2
             className={sectionTitle}
-            style={{
-              letterSpacing: "0.2rem",
-              fontSize: "1.4rem",
-            }}
           >
             Our Teaching Method
           </h2>
 
-          <div className="space-y-6 text-[1.8rem] leading-[1.8] text-muted-foreground">
+          <div className="max-w-[80rem] space-y-8 text-[1.8rem] leading-[1.9] text-muted-foreground">
             <p>
               Our teaching philosophy is built around the authentic principles
               of Argentine Tango as it is danced socially in Buenos Aires.
@@ -437,15 +430,11 @@ const Classes = () => {
           <div className="max-w-[90rem] mb-14">
             <h2
               className={sectionTitle}
-              style={{
-                letterSpacing: "0.2rem",
-                fontSize: "1.4rem",
-              }}
             >
               Meet Our Teachers
             </h2>
 
-            <p className="mt-6 text-[1.8rem] leading-[1.8] text-muted-foreground">
+            <p className="mt-8 max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
               Learn from experienced teachers who combine authentic Argentine
               Tango traditions with years of international teaching,
               performances and social dancing.
@@ -468,23 +457,23 @@ const Classes = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
                 <div className="absolute bottom-0 p-8 text-white">
-                  <h3 className="font-serif text-[3rem]">Alejandro Herlan</h3>
+                  <h3 className="font-serif text-[3.2rem] leading-[1.2]">Alejandro Herlan</h3>
 
-                  <p className="mt-2 text-[1.5rem] text-white/80">
+                  <p className="mt-3 text-[1.4rem] uppercase tracking-[0.15rem] text-white/70">
                     Argentine Tango Teacher
                   </p>
                 </div>
               </div>
 
               <div className="p-8">
-                <p className="text-[1.6rem] leading-[1.8] text-muted-foreground">
+                <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
                   Born in Buenos Aires, Alejandro has taught Argentine Tango in
                   more than sixteen countries, combining authentic tradition
                   with modern teaching methods and decades of international
                   experience.
                 </p>
 
-                <div className="mt-8 inline-flex items-center gap-2 text-[1.4rem] font-medium">
+                <div className="mt-8 inline-flex items-center gap-2 text-[1.4rem] uppercase tracking-[0.15rem] font-medium">
                   Learn More
                   <span className="transition-transform duration-300 group-hover:translate-x-1">
                     →
@@ -508,24 +497,24 @@ const Classes = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
                 <div className="absolute bottom-0 p-8 text-white">
-                  <h3 className="font-serif text-[3rem]">
+                  <h3 className="font-serif text-[3.2rem] leading-[1.2]">
                     Anna Koroleva De Herlan
                   </h3>
 
-                  <p className="mt-2 text-[1.5rem] text-white/80">
+                  <p className="mt-3 text-[1.4rem] uppercase tracking-[0.15rem] text-white/70">
                     Argentine Tango Teacher
                   </p>
                 </div>
               </div>
 
               <div className="p-8">
-                <p className="text-[1.6rem] leading-[1.8] text-muted-foreground">
+                <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
                   Anna combines elegance, creativity and warmth, creating a
                   welcoming learning environment where students of every level
                   can grow with confidence.
                 </p>
 
-                <div className="mt-8 inline-flex items-center gap-2 text-[1.4rem] font-medium">
+                <div className="mt-8 inline-flex items-center gap-2 text-[1.4rem] uppercase tracking-[0.15rem] font-medium">
                   Learn More
                   <span className="transition-transform duration-300 group-hover:translate-x-1">
                     →
@@ -541,36 +530,30 @@ const Classes = () => {
         <AppearOnScroll>
           <div>
             <h2
-              className="text-[hsl(var(--editorial-text))] w-full mb-12 pb-4 border-b border-border text-left"
-              style={{
-                letterSpacing: "0.2rem",
-                textTransform: "uppercase",
-                fontSize: "1.4rem",
-                fontWeight: 600,
-              }}
+              className={sectionTitle}
             >
               What You'll Learn ⭐⭐⭐⭐⭐
             </h2>
 
             <div className="mt-10 grid gap-6 md:grid-cols-3">
-              <div className="rounded-xl border p-6">
-                <h3 className="text-xl font-semibold">BEGINNER</h3>
-                <p className="mt-3 text-muted-foreground">
+              <div className="rounded-[var(--radius)] border p-8">
+                <h3 className="text-[3.2rem] font-semibold leading-[1.2]">BEGINNER</h3>
+                <p className="mt-8 max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
                   ✓ Walking ✓ Embrace ✓ Posture ✓ Rhythm ✓ Connection
                 </p>
               </div>
 
-              <div className="rounded-xl border p-6">
-                <h3 className="text-xl font-semibold">INTERMEDIATE</h3>
-                <p className="mt-3 text-muted-foreground">
+              <div className="rounded-[var(--radius)] border p-8">
+                <h3 className="text-[3.2rem] font-semibold leading-[1.2]">INTERMEDIATE</h3>
+                <p className="mt-8 max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
                   ✓ Musicality ✓ Navigation ✓ Turns ✓ Social Dancing ✓
                   Confidence
                 </p>
               </div>
 
-              <div className="rounded-xl border p-6">
-                <h3 className="text-xl font-semibold">ADVANCED</h3>
-                <p className="mt-3 text-muted-foreground">
+              <div className="rounded-[var(--radius)] border p-8">
+                <h3 className="text-[3.2rem] font-semibold leading-[1.2]">ADVANCED</h3>
+                <p className="mt-8 max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
                   ✓ Interpretation ✓ Dynamics ✓ Advanced Vocabulary ✓ Floorcraft
                   ✓ Personal Style
                 </p>
@@ -583,16 +566,16 @@ const Classes = () => {
       <Section>
         <div className="space-y-20">
           <div className="grid md:grid-cols-[8rem_1fr] gap-8 items-start">
-            <div className="font-serif text-[6rem] leading-none text-primary/30">
+            <div className="font-serif text-[5.6rem] leading-none text-primary/30">
               01
             </div>
 
             <div>
-              <h3 className="font-serif text-[3.2rem] mb-4">
+              <h3 className="font-serif text-[3.2rem] leading-[1.25] mb-6">
                 Take Your First Steps
               </h3>
 
-              <p>
+              <p className="max-w-[70rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
                 Every dancer starts somewhere. Your first classes introduce the
                 embrace, walking, posture and the basic principles of Argentine
                 Tango in a relaxed and supportive environment where you can
@@ -604,16 +587,16 @@ const Classes = () => {
           <div className="border-t border-border" />
 
           <div className="grid md:grid-cols-[8rem_1fr] gap-8 items-start">
-            <div className="font-serif text-[6rem] leading-none text-primary/30">
+            <div className="font-serif text-[5.6rem] leading-none text-primary/30">
               02
             </div>
 
             <div>
-              <h3 className="font-serif text-[3.2rem] mb-4">
+              <h3 className="font-serif text-[3.2rem] leading-[1.25] mb-6">
                 Build Confidence
               </h3>
 
-              <p>
+              <p className="max-w-[70rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
                 As your technique develops, you'll gain confidence through
                 regular classes, musicality exercises and social dancing skills.
                 Every week builds naturally on the previous one, allowing you to
@@ -625,16 +608,16 @@ const Classes = () => {
           <div className="border-t border-border" />
 
           <div className="grid md:grid-cols-[8rem_1fr] gap-8 items-start">
-            <div className="font-serif text-[6rem] leading-none text-primary/30">
+            <div className="font-serif text-[5.6rem] leading-none text-primary/30">
               03
             </div>
 
             <div>
-              <h3 className="font-serif text-[3.2rem] mb-4">
+              <h3 className="font-serif text-[3.2rem] leading-[1.25] mb-6">
                 Join the Community
               </h3>
 
-              <p>
+              <p className="max-w-[70rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
                 Practice your new skills at milongas, workshops and social
                 events where dancers of every level share the same dance floor.
                 These experiences help transform what you learn in class into
@@ -646,14 +629,14 @@ const Classes = () => {
           <div className="border-t border-border" />
 
           <div className="grid md:grid-cols-[8rem_1fr] gap-8 items-start">
-            <div className="font-serif text-[6rem] leading-none text-primary/30">
+            <div className="font-serif text-[5.6rem] leading-none text-primary/30">
               04
             </div>
 
             <div>
-              <h3 className="font-serif text-[3.2rem] mb-4">Keep Growing</h3>
+              <h3 className="font-serif text-[3.2rem] leading-[1.25] mb-6">Keep Growing</h3>
 
-              <p>
+              <p className="max-w-[70rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
                 Argentine Tango is a lifelong journey. Weekly classes, private
                 lessons, international workshops and festivals provide endless
                 opportunities to refine your technique, deepen your musicality
@@ -667,11 +650,11 @@ const Classes = () => {
       <Section className="py-32">
         <div className="max-w-[120rem] mx-auto">
           <div className="max-w-[90rem] mx-auto text-center mb-28">
-            <h2 className="font-serif text-[5rem] md:text-[7rem] leading-[1.05] tracking-tight">
+            <h2 className="font-serif text-[5.6rem] md:text-[7rem] leading-[1.05] tracking-tight">
               More than a dance school.
             </h2>
 
-            <p className="mt-8 text-[2rem] leading-[1.8] text-muted-foreground max-w-[70rem] mx-auto">
+            <p className="mt-10 text-[1.8rem] leading-[1.9] text-muted-foreground max-w-[70rem] mx-auto">
               Tango Club Helsinki combines authentic Argentine Tango with an
               international community, world-class teachers and a welcoming
               atmosphere where dancers continue learning long after the class
@@ -682,11 +665,11 @@ const Classes = () => {
           <div className="grid gap-24">
             <div className="grid md:grid-cols-2 gap-16 items-center">
               <div>
-                <p className="uppercase tracking-[0.3rem] text-sm text-muted-foreground mb-4">
+                <p className="uppercase tracking-[0.3rem] text-[1.4rem] text-muted-foreground mb-6">
                   Authenticity
                 </p>
 
-                <h3 className="font-serif text-[4rem] leading-tight">
+                <h3 className="font-serif text-[4rem] leading-[1.2]">
                   Learn from teachers connected to the birthplace of Argentine
                   Tango.
                 </h3>
@@ -701,11 +684,11 @@ const Classes = () => {
 
             <div className="grid md:grid-cols-2 gap-16 items-center">
               <div>
-                <p className="uppercase tracking-[0.3rem] text-sm text-muted-foreground mb-4">
+                <p className="uppercase tracking-[0.3rem] text-[1.4rem] text-muted-foreground mb-6">
                   Community
                 </p>
 
-                <h3 className="font-serif text-[4rem] leading-tight">
+                <h3 className="font-serif text-[4rem] leading-[1.2]">
                   A welcoming international community.
                 </h3>
               </div>
@@ -719,11 +702,11 @@ const Classes = () => {
 
             <div className="grid md:grid-cols-2 gap-16 items-center">
               <div>
-                <p className="uppercase tracking-[0.3rem] text-sm text-muted-foreground mb-4">
+                <p className="uppercase tracking-[0.3rem] text-[1.4rem] text-muted-foreground mb-6">
                   Experience
                 </p>
 
-                <h3 className="font-serif text-[4rem] leading-tight">
+                <h3 className="font-serif text-[4rem] leading-[1.2]">
                   Learn. Dance. Grow.
                 </h3>
               </div>
@@ -743,11 +726,11 @@ const Classes = () => {
         <AppearOnScroll className="w-full max-w-[120rem] mx-auto">
           <>
             <div className="max-w-[90rem] mx-auto text-center mb-16">
-              <h2 className="font-serif text-[5rem] md:text-[7rem] leading-[1.05] tracking-tight">
+              <h2 className="font-serif text-[5.6rem] md:text-[7rem] leading-[1.05] tracking-tight">
                 What Our Students Say
               </h2>
 
-              <p className="mt-8 text-[2rem] leading-[1.8] text-muted-foreground max-w-[70rem] mx-auto">
+              <p className="mt-10 text-[1.8rem] leading-[1.9] text-muted-foreground max-w-[70rem] mx-auto">
                 Every review below comes directly from our Google Business
                 Profile. Discover why students from Finland and around the world
                 choose Tango Club Helsinki.
@@ -791,22 +774,22 @@ const Classes = () => {
                         size={30}
                       />
 
-                      <p className="flex-1 text-[1.7rem] leading-[1.8]">
+                      <p className="flex-1 text-[1.8rem] leading-[1.9]">
                         "{t.quote}"
                       </p>
 
                       <div className="mt-10 flex items-center justify-between border-t border-border pt-6">
                         <div>
-                          <div className="text-[1.6rem] font-semibold">
+                          <div className="text-[1.8rem] font-semibold">
                             {t.author}
                           </div>
 
-                          <div className="text-[1.3rem] text-muted-foreground">
+                          <div className="mt-1 text-[1.4rem] text-muted-foreground">
                             {t.source}
                           </div>
                         </div>
 
-                        <div className="flex items-center gap-2 text-[1.3rem] font-medium text-primary">
+                        <div className="flex items-center gap-2 text-[1.4rem] font-medium text-primary">
                           Read Review
                           <span className="transition-transform duration-300 group-hover:translate-x-1">
                             →

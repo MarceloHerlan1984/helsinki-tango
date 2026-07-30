@@ -135,12 +135,12 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
-    font-size: 1.6rem;
+    font-size: 1.8rem;
     -webkit-font-smoothing: antialiased;
     -moz-font-smoothing: antialiased;
     -o-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    line-height: 2;
+    line-height: 1.85;
   }
   html {
     font-size: 62.5%;
