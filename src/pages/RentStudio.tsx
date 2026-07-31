@@ -98,13 +98,9 @@ function RentStudio() {
 
             {/* CTA */}
             <div className="flex flex-wrap gap-4 mt-10">
-              <RentStudioDialog
-                trigger={
-                  <button className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 font-medium transition hover:opacity-90">
-                    Book the Studio
-                  </button>
-                }
-              />
+              <button className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 font-medium transition hover:opacity-90">
+                Book the Studio
+              </button>
 
               <button
                 onClick={() => setActiveTab("Pricing")}
