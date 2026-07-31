@@ -1,8 +1,13 @@
 import type { Config } from "tailwindcss";
-
+import tailwindcssAnimate from "tailwindcss-animate";
 export default {
   darkMode: ["class"],
-  content: ["./pages/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}", "./src/**/*.{ts,tsx}"],
+  content: [
+    "./pages/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
+    "./app/**/*.{ts,tsx}",
+    "./src/**/*.{ts,tsx}",
+  ],
   prefix: "",
   theme: {
     container: {
@@ -14,8 +19,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        'sans': ['Satoshi', 'system-ui', 'sans-serif'],
-        'serif': ['Playfair Display', 'Georgia', 'serif'],
+        sans: ["Satoshi", "system-ui", "sans-serif"],
+        serif: ["Playfair Display", "Georgia", "serif"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -87,32 +92,32 @@ export default {
         "fade-in": {
           "0%": {
             opacity: "0",
-            transform: "translateY(10px)"
+            transform: "translateY(10px)",
           },
           "100%": {
             opacity: "1",
-            transform: "translateY(0)"
-          }
+            transform: "translateY(0)",
+          },
         },
         "scale-in": {
           "0%": {
             transform: "scale(0.98)",
-            opacity: "0"
+            opacity: "0",
           },
           "100%": {
             transform: "scale(1)",
-            opacity: "1"
-          }
+            opacity: "1",
+          },
         },
-        "fadeInUp": {
+        fadeInUp: {
           from: {
             transform: "translate3d(0, 4rem, 0)",
-            opacity: "0"
+            opacity: "0",
           },
           to: {
             transform: "translate3d(0, 0, 0)",
-            opacity: "1"
-          }
+            opacity: "1",
+          },
         },
       },
       animation: {
@@ -120,9 +125,9 @@ export default {
         "accordion-up": "accordion-up 0.2s ease-out",
         "fade-in": "fade-in 0.4s ease-out",
         "scale-in": "scale-in 0.3s ease-out",
-        "fadeInUp": "fadeInUp 0.3s ease-out",
+        fadeInUp: "fadeInUp 0.3s ease-out",
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [tailwindcssAnimate],
 } satisfies Config;

@@ -6,6 +6,18 @@ import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import { ReceiptCent } from "lucide-react";
 import React, { useState } from "react";
+import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
+import { studioFeatures } from "@/data/rentStudio";
+import StudioGallery from "@/components/StudioGallery";
+import { studioGallery } from "@/data/rentStudio";
+import LocationSection from "@/components/LocationSection";
+import { faqs } from "@/data/rentStudio";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const rentJsonLd = {
   "@context": "https://schema.org",
@@ -59,7 +71,7 @@ function RentStudio() {
     <>
       <SEO
         title="Dance Studio Rental in Helsinki — 84 m² Studio | Tango Club Helsinki"
-        description="A bright and fully equipped 84 m² dance studio with a professional wooden floor, mirrors, programmable LED lighting and a welcoming atmosphere. Perfect for dance classes, rehearsals, yoga, workshops, photography, filming and private events."
+        description="84 m² dance studio for rent in Helsinki with wooden floor, mirrors and LED lighting. Ideal for dance classes, rehearsals, yoga, workshops and filming."
         path="/rent"
         jsonLd={rentJsonLd}
       />
@@ -68,268 +80,748 @@ function RentStudio() {
       <section className="relative h-[75vh] min-h-[650px] overflow-hidden w-full">
         <img
           src="/heroRent.jpg"
-          alt="84 m² dance studio for rent at Tango Club Helsinki with wooden floor and mirrors"
+          alt="84 m² dance studio for rent at Tango Club Helsinki"
           className="absolute inset-0 w-full h-full object-cover"
           loading="eager"
         />
 
         {/* Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-black/10" />
-
-        <div className="relative h-full max-w-7xl mx-auto px-8 flex items-end pb-24">
-          <div className="max-w-3xl text-white">
-            <p className="uppercase tracking-[0.4em] text-xs font-light mb-5 text-gray-200">
-              TANGO CLUB HELSINKI
-            </p>
-
-            <h1 className="text-6xl md:text-8xl lg:text-9xl font-semibold tracking-tight leading-none">
+        <div className="relative h-full max-w-7xl mx-auto px-8 flex items-start">
+          <div className="max-w-2xl text-white pt-16">
+            <h1 className="font-semibold tracking-tight leading-[0.92] text-[4.5rem] md:text-[6.5rem] lg:text-[7.5rem]">
               Dance Studio
               <br />
-              Rental in Helsinki
+              Rental in
+              <br />
+              Helsinki
             </h1>
 
-            <p className="mt-8 text-lg md:text-xl text-gray-200 leading-8 max-w-2xl">
+            <p className="mt-6 text-[1.6rem] md:text-[1.8rem] text-white/85 leading-[1.6] max-w-xl">
               A bright and fully equipped 84 m² dance studio in Helsinki with a
-              professional wooden floor, large mirrors, programmable LED
-              lighting and a welcoming atmosphere. Available for hourly and
-              recurring rentals, it's perfect for dance classes, rehearsals,
-              yoga, workshops, photography, filming and private events.
+              professional wooden floor, large mirrors and programmable LED
+              lighting.
             </p>
 
-            {/* CTA */}
-            <div className="flex flex-wrap gap-4 mt-10">
+            <div className="mt-7">
               <BookingModal
                 service={BOOKING_SERVICES.studio}
                 trigger={
-                  <button className="w-full sm:w-auto mt-5 inline-flex justify-center items-center text-[1.5rem] font-medium px-6 h-[48px] rounded-full border border-border text-foreground hover:bg-foreground hover:text-background transition-colors">
+                  <button className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white text-black text-[1.5rem] font-medium hover:bg-white/90 transition-colors">
                     Rent Studio
                   </button>
                 }
               />
             </div>
+          </div>
+        </div>
+      </section>
+      {/* THe Space */}
 
-            {/* Features */}
-            <div className="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-sm md:text-base text-gray-200">
-              <span>✓ 84 m² Studio</span>
-              <span>✓ Wooden Dance Floor</span>
-              <span>✓ Large Mirrors</span>
-              <span>✓ LED Lighting</span>
-              <span>✓ Private Shower</span>
-              <span>✓ 10 min from Pasila Station</span>
+      <Section>
+        <div className="max-w-7xl mx-auto px-8">
+          <div className="max-w-3xl">
+            <p className="uppercase tracking-[0.35em] text-[1.4rem] text-muted-foreground mb-6">
+              THE SPACE
+            </p>
+
+            <h2 className="font-serif text-[4.5rem] md:text-[7rem] leading-[1.05] tracking-tight">
+              A flexible space
+              <br />
+              for your work.
+            </h2>
+
+            <p className="mt-10 text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground max-w-3xl">
+              Whether you are teaching, rehearsing, creating or bringing people
+              together, the studio offers a comfortable and professional
+              environment for movement-based activities and creative work in
+              Helsinki.
+            </p>
+          </div>
+
+          <div className="mt-24 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-20">
+            <div>
+              <h3 className="text-[2.4rem] font-medium">Dance Classes</h3>
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                A dedicated space for dance teachers and instructors to run
+                regular classes, courses and small-group sessions.
+              </p>
             </div>
 
-            {/* Trust line */}
-            <p className="mt-6 text-sm uppercase tracking-[0.2em] text-gray-300">
-              Hourly rentals • Weekly bookings • Individuals • Instructors •
-              Organizations
+            <div>
+              <h3 className="text-[2.4rem] font-medium">Rehearsals</h3>
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                A spacious environment for individual practice, choreography and
+                group rehearsals.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-[2.4rem] font-medium">Workshops</h3>
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Suitable for workshops, masterclasses and other movement-focused
+                sessions.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-[2.4rem] font-medium">Yoga & Movement</h3>
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                A calm and open setting for yoga, Pilates and other movement
+                practices.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-[2.4rem] font-medium">
+                Photography & Filming
+              </h3>
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                The open floor, mirrors and programmable lighting can also work
+                well for photography and video productions.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-[2.4rem] font-medium">Private Events</h3>
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                A flexible venue for private gatherings, creative sessions and
+                selected events.
+              </p>
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      {/* THe STUDIO */}
+
+      <StickyFeatureShowcase
+        eyebrow="THE STUDIO"
+        heading={
+          <>
+            Everything you need
+            <br />
+            to create.
+          </>
+        }
+        intro="An open 84 m² studio designed to give dancers, teachers and creative professionals the space and flexibility they need to work comfortably."
+        features={studioFeatures}
+      />
+
+      <section className="py-32 md:py-40">
+        <div className="max-w-7xl mx-auto px-8">
+          <div className="max-w-3xl mb-20">
+            <p className="uppercase tracking-[0.35em] text-[1.4rem] text-muted-foreground mb-6">
+              SPACE & CAPACITY
+            </p>
+
+            <h2 className="font-serif text-[4.5rem] md:text-[6.5rem] leading-[1.05] tracking-tight">
+              How many people
+              <br />
+              can you fit?
+            </h2>
+
+            <p className="mt-10 text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground">
+              The 84 m² studio can accommodate different group sizes depending
+              on the type of activity and the amount of movement required.
+            </p>
+          </div>
+
+          <div className="border-y border-border">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 py-6 border-b border-border text-[1.3rem] uppercase tracking-[0.15em] text-muted-foreground">
+              <div>Activity</div>
+              <div>Space / person</div>
+              <div>Approx. capacity</div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 py-8 border-b border-border">
+              <div className="text-[1.8rem] font-medium">
+                Twerk / Commercial / Hip Hop
+              </div>
+
+              <div className="text-[1.7rem] text-muted-foreground">
+                3.5–4.5 m² / person
+              </div>
+
+              <div className="text-[1.8rem] font-medium">16–24 people</div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 py-8 border-b border-border">
+              <div className="text-[1.8rem] font-medium">Couple dance</div>
+
+              <div className="text-[1.7rem] text-muted-foreground">
+                7–9 m² / pair
+              </div>
+
+              <div className="text-[1.8rem] font-medium">
+                8–11 pairs
+                <span className="block text-[1.5rem] text-muted-foreground mt-1">
+                  16–22 people
+                </span>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 py-8 border-b border-border">
+              <div className="text-[1.8rem] font-medium">
+                Latin solo / Show / Lyrical
+              </div>
+
+              <div className="text-[1.7rem] text-muted-foreground">
+                4–5 m² / person
+              </div>
+
+              <div className="text-[1.8rem] font-medium">18–24 people</div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 py-8">
+              <div className="text-[1.8rem] font-medium">
+                Intense workout / HIIT dance
+              </div>
+
+              <div className="text-[1.7rem] text-muted-foreground">
+                2–2.5 m² / person
+              </div>
+
+              <div className="text-[1.8rem] font-medium">15–30 people</div>
+            </div>
+          </div>
+
+          <div className="mt-16 text-center">
+            <p className="text-[1.8rem] md:text-[2rem] font-medium">
+              Planning a larger class, workshop or event?
+            </p>
+
+            <p className="mt-3 text-[1.7rem] text-muted-foreground">
+              Contact us and we'll help you determine whether the space is
+              suitable for your group.
             </p>
           </div>
         </div>
       </section>
+      <StudioGallery
+        eyebrow="GALLERY"
+        heading={
+          <>
+            See the space
+            <br />
+            in action.
+          </>
+        }
+        intro="From focused training sessions to workshops and private events, the studio adapts to different ways of working, moving and creating."
+        images={studioGallery}
+        galleryLink={{
+          label: "View More Photos",
+          href: "/gallery",
+        }}
+      />
 
-      {/* Navigation */}
+      {/* Pricing */}
+      <section className="py-32 md:py-40">
+        <div className="max-w-7xl mx-auto px-8">
+          {/* Heading */}
+          <div className="max-w-3xl mb-20">
+            <p className="uppercase tracking-[0.35em] text-[1.4rem] text-muted-foreground mb-6">
+              PRICING
+            </p>
 
-      <Section className="py-20">
-        {/* Navigation */}
+            <h2 className="font-serif text-[4.5rem] md:text-[6.5rem] leading-[1.05] tracking-tight">
+              Simple,
+              <br />
+              transparent rates.
+            </h2>
 
-        <div className="border-y border-border py-8 mb-20">
-          <div className="flex flex-wrap justify-center gap-12">
-            {tabs.map((tab) => (
-              <button
-                key={tab}
-                onClick={() => setActiveTab(tab)}
-                className={`uppercase tracking-[0.25em] text-lg transition duration-300 pb-3 border-b-2 ${
-                  activeTab === tab
-                    ? "border-primary text-foreground"
-                    : "border-transparent text-muted-foreground hover:text-foreground"
-                }`}
-              >
-                {tab}
-              </button>
-            ))}
+            <p className="mt-10 text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground max-w-3xl">
+              Flexible studio rental for individuals, private lessons, dance
+              teachers and groups. Weekday rates are kept simple, with custom
+              pricing available for weekends and private events.
+            </p>
+          </div>
+
+          {/* Pricing cards */}
+          <div className="grid md:grid-cols-3 gap-6">
+            {/* Group rental */}
+            <div className="border border-border rounded-[var(--radius)] p-8 md:p-10 flex flex-col">
+              <p className="uppercase tracking-[0.2em] text-[1.2rem] text-muted-foreground mb-8">
+                GROUP RENTAL
+              </p>
+
+              <div className="mb-8">
+                <span className="font-serif text-[4.5rem] md:text-[5rem] leading-none">
+                  €20
+                </span>
+
+                <span className="text-[1.6rem] text-muted-foreground ml-2">
+                  / hour
+                </span>
+              </div>
+
+              <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Weekday rental for dance classes, rehearsals, workshops and
+                other group activities.
+              </p>
+            </div>
+
+            {/* Individual / private lesson */}
+            <div className="border border-border rounded-[var(--radius)] p-8 md:p-10 flex flex-col">
+              <p className="uppercase tracking-[0.2em] text-[1.2rem] text-muted-foreground mb-8">
+                INDIVIDUAL / PRIVATE
+              </p>
+
+              <div className="mb-8">
+                <span className="font-serif text-[4.5rem] md:text-[5rem] leading-none">
+                  €10
+                </span>
+
+                <span className="text-[1.6rem] text-muted-foreground ml-2">
+                  / hour
+                </span>
+              </div>
+
+              <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Weekday studio use for individual training or private tango
+                lessons.
+              </p>
+            </div>
+
+            {/* Weekends / private events */}
+            <div className="border border-border rounded-[var(--radius)] p-8 md:p-10 flex flex-col">
+              <p className="uppercase tracking-[0.2em] text-[1.2rem] text-muted-foreground mb-8">
+                WEEKENDS & EVENTS
+              </p>
+
+              <div className="mb-8">
+                <span className="font-serif text-[3.8rem] md:text-[4.2rem] leading-none">
+                  Custom
+                </span>
+
+                <span className="block text-[1.6rem] text-muted-foreground mt-2">
+                  pricing
+                </span>
+              </div>
+
+              <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Weekend bookings, private events and special requests are priced
+                according to the type and duration of the booking.
+              </p>
+            </div>
+          </div>
+
+          {/* CTA */}
+          <div className="mt-16 flex flex-col items-center text-center">
+            <p className="text-[1.8rem] md:text-[2rem] font-medium">
+              Not sure which option is right for you?
+            </p>
+
+            <p className="mt-3 text-[1.7rem] leading-[1.7] text-muted-foreground max-w-2xl">
+              Tell us what you need and we'll get back to you with availability
+              and pricing.
+            </p>
+
+            <BookingModal
+              service={BOOKING_SERVICES.studio}
+              trigger={
+                <button className="mt-8 inline-flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
+                  Request a Booking
+                </button>
+              }
+            />
           </div>
         </div>
+      </section>
 
-        <div className="max-w-5xl mx-auto">
-          {/* Pricing */}
-          {activeTab === "Pricing" && (
-            <div className="animate-fade">
-              <h2 className="text-5xl font-light mb-14 text-foreground">
-                Pricing
-              </h2>
+      {/* Who Can Rent */}
+      <section className="py-32 md:py-40">
+        <div className="max-w-7xl mx-auto px-8">
+          {/* Heading */}
+          <div className="max-w-3xl mb-20">
+            <p className="uppercase tracking-[0.35em] text-[1.4rem] text-muted-foreground mb-6">
+              WHO CAN RENT THE STUDIO
+            </p>
 
-              <div className="border border-border rounded-2xl overflow-hidden">
-                <div className="flex justify-between items-center px-10 py-8 border-b border-border text-xl">
-                  <span className="text-foreground">Commercial Use</span>
-                  <span className="font-semibold text-2xl text-foreground">
-                    €20 / hour
-                  </span>
-                </div>
+            <h2 className="font-serif text-[4.5rem] md:text-[6.5rem] leading-[1.05] tracking-tight">
+              More than
+              <br />a dance studio.
+            </h2>
 
-                <div className="flex justify-between items-center px-10 py-8 text-xl">
-                  <span className="text-foreground">
-                    Individual Training (Before 18:00)
-                  </span>
-                  <span className="font-semibold text-2xl text-foreground">
-                    €10 / hour
-                  </span>
-                </div>
-              </div>
-            </div>
-          )}
+            <p className="mt-10 text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground max-w-3xl">
+              The studio is available for individuals, instructors, creative
+              professionals, organizations and groups looking for a bright,
+              flexible space in Helsinki.
+            </p>
+          </div>
 
-          {/* Reservations */}
-          {activeTab === "Reservations" && (
-            <div className="animate-fade">
-              <h2 className="text-5xl font-light mb-14 text-foreground">
-                Reservations
-              </h2>
-
-              <p className="text-xl leading-10 text-muted-foreground">
-                Reservations are made directly through our online booking
-                system. Choose your preferred date and time, complete your
-                booking and you will receive an instant confirmation.
+          {/* Use cases */}
+          <div className="grid md:grid-cols-2 border-t border-border">
+            {/* Dance teachers */}
+            <div className="py-10 md:pr-12 border-b md:border-r border-border">
+              <p className="text-[1.4rem] uppercase tracking-[0.2em] text-muted-foreground mb-5">
+                01
               </p>
 
-              <p className="text-xl leading-10 text-muted-foreground mt-8">
-                If you need the studio for a workshop, filming session or a
-                long-term rental, feel free to contact us and we'll prepare a
-                personalized offer.
-              </p>
+              <h3 className="font-serif text-[3.2rem] md:text-[4rem] leading-tight">
+                Dance teachers
+              </h3>
 
-              <BookingModal
-                service={BOOKING_SERVICES.studio}
-                trigger={
-                  <button className="w-full sm:w-auto mt-5 inline-flex justify-center items-center text-[1.5rem] font-medium px-6 h-[48px] rounded-full border border-border text-foreground hover:bg-foreground hover:text-background transition-colors">
-                    Rent Studio
-                  </button>
-                }
-              />
-            </div>
-          )}
-
-          {/* Equipment */}
-          {activeTab === "Equipment" && (
-            <div className="animate-fade">
-              <h2 className="text-5xl font-light mb-14 text-foreground">
-                Equipment
-              </h2>
-
-              <p className="text-xl leading-10 text-muted-foreground">
-                The studio offers a professional wooden dance floor that is
-                gentle on your joints and suitable for all dance styles. Indoor
-                sneakers, heels and hard-soled shoes are welcome provided the
-                soles are clean.
-              </p>
-
-              <ul className="list-disc pl-8 mt-10 space-y-5 text-xl leading-9 text-muted-foreground">
-                <li>84 m² open dance studio</li>
-                <li>9 programmable LED lights with multiple colors</li>
-                <li>Large wall mirrors</li>
-                <li>Comfortable lounge area</li>
-                <li>Coffee machine, microwave oven, and refrigerator</li>
-                <li>Private shower</li>
-                <li>Good ventilation</li>
-                <li>Small gym equipment for warm-up</li>
-              </ul>
-            </div>
-          )}
-
-          {/* General */}
-          {activeTab === "General Info" && (
-            <div className="animate-fade">
-              <h2 className="text-5xl font-light mb-14 text-foreground">
-                General Information
-              </h2>
-
-              <p className="text-xl leading-10 text-muted-foreground">
-                Our studio is designed for dance rehearsals, yoga, fitness,
-                workshops, photography, filming, auditions and private events.
-              </p>
-
-              <p className="text-xl leading-10 text-muted-foreground mt-8">
-                We kindly ask all guests to leave the studio in the same
-                condition they found it and to use only clean indoor shoes.
-              </p>
-
-              <p className="text-xl leading-10 text-muted-foreground mt-8">
-                The modern lighting system allows you to create different moods,
-                making the space ideal for both training sessions and content
-                creation.
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Teach your own classes, private lessons or workshops in a
+                professional dance environment.
               </p>
             </div>
-          )}
 
-          {/* Photos */}
-          {activeTab === "Photos" && (
-            <div className="animate-fade">
-              <h2 className="text-5xl font-light mb-14 text-foreground">
-                Studio Gallery
-              </h2>
+            {/* Private lessons */}
+            <div className="py-10 md:pl-12 border-b border-border">
+              <p className="text-[1.4rem] uppercase tracking-[0.2em] text-muted-foreground mb-5">
+                02
+              </p>
 
-              <div className="grid grid-cols-2 lg:grid-cols-3 gap-8">
-                {photos.map((photo, index) => (
-                  <img
-                    key={index}
-                    src={photo}
-                    alt=""
-                    className="rounded-2xl object-cover h-full w-full hover:scale-105 transition duration-300"
-                  />
-                ))}
-              </div>
+              <h3 className="font-serif text-[3.2rem] md:text-[4rem] leading-tight">
+                Private lessons
+              </h3>
+
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                A comfortable and private space for one-to-one training,
+                coaching and dance lessons.
+              </p>
             </div>
-          )}
 
-          {/* Location */}
-          {activeTab === "Location" && (
-            <div className="animate-fade">
-              <h2 className="text-5xl font-light mb-10 text-foreground">
-                Location
-              </h2>
+            {/* Workshops */}
+            <div className="py-10 md:pr-12 border-b md:border-r border-border">
+              <p className="text-[1.4rem] uppercase tracking-[0.2em] text-muted-foreground mb-5">
+                03
+              </p>
 
-              <div className="overflow-hidden rounded-2xl border border-border">
-                <iframe
-                  title="Studio Location"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1983.057422790824!2d24.93877067645453!3d60.196332575045695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x469209857001c24d%3A0x1550b52abe2ef8b1!2sKuortaneenkatu%2013%2C%2000520%20Helsinki!5e0!3m2!1sen!2sfi!4v1782822947500!5m2!1sen!2sfi"
-                  className="w-full h-[320px] md:h-[450px] lg:h-[550px]"
-                  style={{ border: 0 }}
-                  loading="lazy"
-                  allowFullScreen
-                />
-              </div>
+              <h3 className="font-serif text-[3.2rem] md:text-[4rem] leading-tight">
+                Workshops
+              </h3>
 
-              <div className="grid md:grid-cols-2 gap-10 mt-10">
-                <div>
-                  <h3 className="text-2xl font-medium mb-4 text-foreground">
-                    Studio Address
-                  </h3>
-
-                  <p className="text-lg leading-8 text-muted-foreground">
-                    Kuortaneenkatu 13
-                    <br />
-                    2nd Floor
-                    <br />
-                    00520 Helsinki, Finland
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="text-2xl font-medium mb-4 text-foreground">
-                    Getting Here
-                  </h3>
-
-                  <ul className="space-y-3 text-lg leading-8 text-muted-foreground">
-                    <li>• 10–15 minute walk from Pasila Station.</li>
-                    <li>• 15–20 minutes by tram from Helsinki city centre.</li>
-                    <li>• Several tram and bus lines nearby.</li>
-                    <li>• Easy access by public transport.</li>
-                  </ul>
-                </div>
-              </div>
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Host dance workshops, intensive training sessions and small
+                group events.
+              </p>
             </div>
-          )}
+
+            {/* Rehearsals */}
+            <div className="py-10 md:pl-12 border-b border-border">
+              <p className="text-[1.4rem] uppercase tracking-[0.2em] text-muted-foreground mb-5">
+                04
+              </p>
+
+              <h3 className="font-serif text-[3.2rem] md:text-[4rem] leading-tight">
+                Rehearsals
+              </h3>
+
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Use the open floor for choreography, rehearsals, auditions and
+                creative movement projects.
+              </p>
+            </div>
+
+            {/* Photography & filming */}
+            <div className="py-10 md:pr-12 border-b md:border-r border-border">
+              <p className="text-[1.4rem] uppercase tracking-[0.2em] text-muted-foreground mb-5">
+                05
+              </p>
+
+              <h3 className="font-serif text-[3.2rem] md:text-[4rem] leading-tight">
+                Photography & filming
+              </h3>
+
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                A spacious and adaptable setting for photo shoots, video
+                production, dance content and creative projects.
+              </p>
+            </div>
+
+            {/* Corporate events */}
+            <div className="py-10 md:pl-12 border-b border-border">
+              <p className="text-[1.4rem] uppercase tracking-[0.2em] text-muted-foreground mb-5">
+                06
+              </p>
+
+              <h3 className="font-serif text-[3.2rem] md:text-[4rem] leading-tight">
+                Corporate events
+              </h3>
+
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Bring your team together for movement sessions, creative
+                activities, workshops or private events.
+              </p>
+            </div>
+          </div>
+
+          {/* CTA */}
         </div>
-      </Section>
+      </section>
+
+      <LocationSection />
+
+      {/* How It Works */}
+      <section className="py-32 md:py-40">
+        <div className="max-w-7xl mx-auto px-8">
+          {/* Heading */}
+          <div className="max-w-3xl mb-20">
+            <p className="uppercase tracking-[0.35em] text-[1.4rem] text-muted-foreground mb-6">
+              HOW IT WORKS
+            </p>
+
+            <h2 className="font-serif text-[4.5rem] md:text-[6.5rem] leading-[1.05] tracking-tight">
+              Book the space.
+              <br />
+              Keep it simple.
+            </h2>
+
+            <p className="mt-10 text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground max-w-3xl">
+              Tell us what you need, choose your preferred date and time, and
+              we'll get back to you with availability and pricing.
+            </p>
+          </div>
+
+          {/* Steps */}
+          <div className="grid md:grid-cols-3 border-t border-border">
+            {/* Step 1 */}
+            <div className="py-10 md:pr-10 md:border-r border-border">
+              <span className="font-serif text-[3rem] text-muted-foreground">
+                01
+              </span>
+
+              <h3 className="mt-8 text-[2.8rem] md:text-[3.2rem] font-medium">
+                Request
+              </h3>
+
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Fill in our booking form with your preferred date, time and type
+                of activity.
+              </p>
+            </div>
+
+            {/* Step 2 */}
+            <div className="py-10 md:px-10 md:border-r border-border">
+              <span className="font-serif text-[3rem] text-muted-foreground">
+                02
+              </span>
+
+              <h3 className="mt-8 text-[2.8rem] md:text-[3.2rem] font-medium">
+                Confirm
+              </h3>
+
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                We'll check the studio's availability and get back to you with
+                the details and pricing.
+              </p>
+            </div>
+
+            {/* Step 3 */}
+            <div className="py-10 md:pl-10">
+              <span className="font-serif text-[3rem] text-muted-foreground">
+                03
+              </span>
+
+              <h3 className="mt-8 text-[2.8rem] md:text-[3.2rem] font-medium">
+                Use the studio
+              </h3>
+
+              <p className="mt-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                Once your booking is confirmed, you're ready to use the space
+                for your class, lesson, rehearsal or event.
+              </p>
+            </div>
+          </div>
+
+          {/* CTA */}
+          <div className="mt-16">
+            <BookingModal
+              service={BOOKING_SERVICES.studio}
+              trigger={
+                <button className="flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
+                  Request a Booking
+                </button>
+              }
+            />
+          </div>
+        </div>
+      </section>
+      {/* Rental Conditions */}
+      <section className="py-32 md:py-40 border-t border-border">
+        <div className="max-w-7xl mx-auto px-8">
+          {/* Heading */}
+          <div className="max-w-4xl mb-20">
+            <p className="uppercase tracking-[0.35em] text-[1.4rem] text-muted-foreground mb-6">
+              RENTAL CONDITIONS
+            </p>
+
+            <h2 className="font-serif text-[4.5rem] md:text-[6.5rem] leading-[1.05] tracking-tight">
+              Simple rules.
+              <br />
+              Shared space.
+            </h2>
+          </div>
+
+          {/* Content */}
+          <div className="max-w-5xl border-t border-border">
+            {/* Booking */}
+            <div className="grid md:grid-cols-[220px_1fr] gap-8 md:gap-16 py-10 border-b border-border">
+              <h3 className="text-[1.6rem] uppercase tracking-[0.2em] font-medium">
+                Booking
+              </h3>
+
+              <div className="space-y-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                <p>
+                  Booking requests are made through our online booking form.
+                </p>
+
+                <p>Availability is confirmed before the rental is finalized.</p>
+
+                <p>
+                  For recurring bookings, workshops or longer-term rentals,
+                  please contact us directly.
+                </p>
+              </div>
+            </div>
+
+            {/* Cancellation */}
+            <div className="grid md:grid-cols-[220px_1fr] gap-8 md:gap-16 py-10 border-b border-border">
+              <h3 className="text-[1.6rem] uppercase tracking-[0.2em] font-medium">
+                Cancellation
+              </h3>
+
+              <div className="space-y-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                <p>
+                  Bookings can be cancelled free of charge up to 24 hours before
+                  the scheduled rental.
+                </p>
+
+                <p>
+                  Cancellations made less than 24 hours before the booking,
+                  including same-day cancellations, are charged in full.
+                </p>
+              </div>
+            </div>
+
+            {/* Studio rules */}
+            <div className="grid md:grid-cols-[220px_1fr] gap-8 md:gap-16 py-10 border-b border-border">
+              <h3 className="text-[1.6rem] uppercase tracking-[0.2em] font-medium">
+                Studio rules
+              </h3>
+
+              <div className="space-y-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                <p>
+                  Only clean indoor shoes or socks are allowed on the dance
+                  floor.
+                </p>
+
+                <p>
+                  Renters are responsible for leaving the studio clean and in
+                  good condition.
+                </p>
+
+                <p>
+                  Renters are responsible for any damage caused during their
+                  rental.
+                </p>
+
+                <p>
+                  Personal belongings, equipment or props should not be left in
+                  the studio after the rental.
+                </p>
+
+                <p>Smoking, open flames and incense are not permitted.</p>
+
+                <p>
+                  The studio may only be used during the booked rental period.
+                </p>
+              </div>
+            </div>
+
+            {/* After use */}
+            <div className="grid md:grid-cols-[220px_1fr] gap-8 md:gap-16 py-10 border-b border-border">
+              <h3 className="text-[1.6rem] uppercase tracking-[0.2em] font-medium">
+                After use
+              </h3>
+
+              <div className="space-y-5 text-[1.7rem] leading-[1.8] text-muted-foreground">
+                <p>
+                  Please leave the studio in the same condition in which you
+                  found it.
+                </p>
+
+                <p>
+                  Dispose of any rubbish and return equipment to its original
+                  place.
+                </p>
+
+                <p>
+                  Make sure lights and other equipment are switched off when
+                  leaving.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="min-h-screen bg-background">
+        {/* Hero Section */}
+        <Section>
+          <div className="text-center w-full max-w-[80rem] mx-auto">
+            <h2 className="text-[4rem] md:text-[5.6rem] font-semibold tracking-[-0.01em] leading-[1.1] mb-10">
+              Questions About Renting the Studio?
+            </h2>
+
+            <p className="text-[1.8rem] text-muted-foreground leading-[1.9] max-w-[70rem] mx-auto">
+              Find answers to the most common questions about renting our 84 m²
+              dance studio in Helsinki, including pricing, capacity, bookings,
+              equipment, cancellations and studio rules.
+            </p>
+          </div>
+        </Section>
+
+        {/* FAQ Accordion */}
+        <Section>
+          <div className="max-w-[80rem] w-full mx-auto">
+            <Accordion type="single" collapsible className="w-full">
+              {faqs.map((faq, index) => (
+                <AccordionItem
+                  key={index}
+                  value={`item-${index}`}
+                  className="border-b border-border"
+                >
+                  <AccordionTrigger className="text-[1.8rem] font-medium text-left hover:no-underline py-8 w-full">
+                    {faq.question}
+                  </AccordionTrigger>
+
+                  <AccordionContent className="text-[1.8rem] leading-[1.9] text-muted-foreground pb-8 w-full">
+                    {faq.answer}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
+        </Section>
+
+        {/* Still Have Questions */}
+        <Section>
+          <div className="text-center max-w-[70rem] mx-auto border-t border-border pt-[4rem]">
+            <h3 className="text-[3.2rem] font-semibold leading-[1.2] mb-8">
+              Still have questions?
+            </h3>
+
+            <p className="text-[1.8rem] leading-[1.9] text-muted-foreground mb-12">
+              Not sure if the studio is suitable for your activity or need a
+              different arrangement? Send us a message and we'll be happy to
+              help.
+            </p>
+
+            <BookingModal
+              service={BOOKING_SERVICES.studio}
+              trigger={
+                <button className="inline-block px-8 py-3 text-[1.6rem] font-medium bg-foreground text-background rounded-lg hover:opacity-90 transition-opacity">
+                  Request a Booking
+                </button>
+              }
+            />
+          </div>
+        </Section>
+      </div>
+
       <Footer />
     </>
   );
