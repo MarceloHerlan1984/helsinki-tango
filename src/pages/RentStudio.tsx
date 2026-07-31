@@ -1,6 +1,7 @@
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import RentStudioDialog from "@/components/RentStudioDialog";
+import BookingModal from "@/components/BookingModal";
+import { BOOKING_SERVICES } from "@/config/booking";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import { ReceiptCent } from "lucide-react";
