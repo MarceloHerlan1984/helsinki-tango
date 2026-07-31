@@ -32,5 +32,7 @@ export const buildTallyEmbedUrl = (service?: BookingService) => {
     params.set("service", service);
     params.set("interest", service);
   }
-  return `${TALLY_FORM_URL}?${params.toString()}`;
+  // Tally hidden fields expect spaces as %20 rather than +
+  const query = params.toString().replace(/\+/g, "%20");
+  return `${TALLY_FORM_URL}?${query}`;
 };
