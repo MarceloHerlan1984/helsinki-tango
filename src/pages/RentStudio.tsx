@@ -10,9 +10,9 @@ import React, { useState } from "react";
 const rentJsonLd = {
   "@context": "https://schema.org",
   "@type": "SportsActivityLocation",
-  name: "Tango Club Helsinki — Dance Studio Rental",
+  name: "Helsinki — Dance Studio Rental",
   description:
-    "84 m² dance studio in Helsinki (Kuortaneenkatu 13) for rent. Wooden dance floor, mirrors, LED lighting, shower. Ideal for dance classes, rehearsals, workshops, filming and events.",
+    "A bright and fully equipped 84 m² dance studio with a professional wooden floor, mirrors, programmable LED lighting and a welcoming atmosphere. Perfect for dance classes, rehearsals, yoga, workshops, photography, filming and private events.",
   url: "/rent",
   telephone: "",
   address: {
@@ -59,37 +59,75 @@ function RentStudio() {
     <>
       <SEO
         title="Dance Studio Rental in Helsinki — 84 m² Studio | Tango Club Helsinki"
-        description="Rent our 84 m² dance studio in Helsinki (Kuortaneenkatu 13). Wooden floor, mirrors, LED lighting and shower. Ideal for dance classes, rehearsals, workshops and filming. From €10/hour."
+        description="A bright and fully equipped 84 m² dance studio with a professional wooden floor, mirrors, programmable LED lighting and a welcoming atmosphere. Perfect for dance classes, rehearsals, yoga, workshops, photography, filming and private events."
         path="/rent"
         jsonLd={rentJsonLd}
       />
       <Header />
 
-      <section className="relative h-[60vh] min-h-[520px] overflow-hidden w-full">
+      <section className="relative h-[75vh] min-h-[650px] overflow-hidden w-full">
         <img
           src="/classes/g26.jpg"
-          alt="Dance studio rental Helsinki — 84 m² studio at Kuortaneenkatu 13"
+          alt="84 m² dance studio for rent at Tango Club Helsinki with wooden floor and mirrors"
           className="absolute inset-0 w-full h-full object-cover"
           loading="eager"
         />
 
-        <div className="absolute inset-0 bg-black/35" />
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-black/10" />
 
         <div className="relative h-full max-w-7xl mx-auto px-8 flex items-end pb-24">
-          <div className="max-w-2xl text-white">
+          <div className="max-w-3xl text-white">
             <p className="uppercase tracking-[0.4em] text-xs font-light mb-5 text-gray-200">
-              HELSINKI DANCE STUDIO
+              TANGO CLUB HELSINKI
             </p>
 
-            <h1 className="text-6xl md:text-9xl font-semibold tracking-tight leading-none">
+            <h1 className="text-6xl md:text-8xl lg:text-9xl font-semibold tracking-tight leading-none">
               Dance Studio
               <br />
               Rental in Helsinki
             </h1>
 
-            <p className="text-lg md:text-xl text-gray-200 leading-8 max-w-xl">
-              An 84 m² studio available for dance classes, rehearsals,
-              workshops, private training, content creation and events.
+            <p className="mt-8 text-lg md:text-xl text-gray-200 leading-8 max-w-2xl">
+              A bright and fully equipped 84 m² dance studio in Helsinki with a
+              professional wooden floor, large mirrors, programmable LED
+              lighting and a welcoming atmosphere. Available for hourly and
+              recurring rentals, it's perfect for dance classes, rehearsals,
+              yoga, workshops, photography, filming and private events.
+            </p>
+
+            {/* CTA */}
+            <div className="flex flex-wrap gap-4 mt-10">
+              <RentStudioDialog
+                trigger={
+                  <button className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 font-medium transition hover:opacity-90">
+                    Book the Studio
+                  </button>
+                }
+              />
+
+              <button
+                onClick={() => setActiveTab("Pricing")}
+                className="inline-flex items-center justify-center rounded-full border border-white/40 px-8 h-12 text-white transition hover:bg-white hover:text-black"
+              >
+                View Pricing
+              </button>
+            </div>
+
+            {/* Features */}
+            <div className="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-sm md:text-base text-gray-200">
+              <span>✓ 84 m² Studio</span>
+              <span>✓ Wooden Dance Floor</span>
+              <span>✓ Large Mirrors</span>
+              <span>✓ LED Lighting</span>
+              <span>✓ Private Shower</span>
+              <span>✓ 10 min from Pasila Station</span>
+            </div>
+
+            {/* Trust line */}
+            <p className="mt-6 text-sm uppercase tracking-[0.2em] text-gray-300">
+              Hourly rentals • Weekly bookings • Individuals • Instructors •
+              Organizations
             </p>
           </div>
         </div>

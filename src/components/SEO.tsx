@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import image from "/public/og-image.jpg";
 
 type SEOProps = {
   title: string;
@@ -23,8 +24,11 @@ export default function SEO({
 }: SEOProps) {
   const url = path.startsWith("http") ? path : `${SITE_URL}${path}`;
 
-  const fullImage =
-    image && !image.startsWith("http") ? `${SITE_URL}${image}` : image;
+  const fullImage = image
+    ? image.startsWith("http")
+      ? image
+      : `${SITE_URL}${image}`
+    : `${SITE_URL}/og/default.png`;
 
   const ldArray = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
@@ -68,7 +72,14 @@ export default function SEO({
         property="og:locale"
         content={pathname.startsWith("/fi") ? "fi_FI" : "en_US"}
       />
-      {fullImage && <meta property="og:image" content={fullImage} />}
+      {fullImage && (
+        <>
+          <meta property="og:image" content={fullImage} />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta property="og:image:type" content="image/jpeg" />
+        </>
+      )}
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
