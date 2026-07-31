@@ -67,7 +67,7 @@ function RentStudio() {
 
       <section className="relative h-[75vh] min-h-[650px] overflow-hidden w-full">
         <img
-          src="/classes/g26.jpg"
+          src="/heroRent.jpg"
           alt="84 m² dance studio for rent at Tango Club Helsinki with wooden floor and mirrors"
           className="absolute inset-0 w-full h-full object-cover"
           loading="eager"
@@ -98,16 +98,14 @@ function RentStudio() {
 
             {/* CTA */}
             <div className="flex flex-wrap gap-4 mt-10">
-              <button className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 font-medium transition hover:opacity-90">
-                Book the Studio
-              </button>
-
-              <button
-                onClick={() => setActiveTab("Pricing")}
-                className="inline-flex items-center justify-center rounded-full border border-white/40 px-8 h-12 text-white transition hover:bg-white hover:text-black"
-              >
-                View Pricing
-              </button>
+              <BookingModal
+                service={BOOKING_SERVICES.studio}
+                trigger={
+                  <button className="w-full sm:w-auto mt-5 inline-flex justify-center items-center text-[1.5rem] font-medium px-6 h-[48px] rounded-full border border-border text-foreground hover:bg-foreground hover:text-background transition-colors">
+                    Rent Studio
+                  </button>
+                }
+              />
             </div>
 
             {/* Features */}

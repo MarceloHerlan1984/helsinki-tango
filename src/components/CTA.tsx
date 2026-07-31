@@ -2,6 +2,8 @@ import React from "react";
 import Section from "./Section";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import BookingModal from "@/components/BookingModal";
+import { BOOKING_SERVICES } from "@/config/booking";
 
 function CTA() {
   return (

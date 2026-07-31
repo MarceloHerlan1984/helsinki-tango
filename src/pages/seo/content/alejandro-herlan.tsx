@@ -295,7 +295,8 @@ const content: SEOLandingContent = {
     },
     secondary: {
       label: "Book Private Lessons",
-      href: "/private-lessons",
+      type: "booking",
+      service: "private",
     },
   },
 };

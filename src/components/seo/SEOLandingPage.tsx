@@ -8,6 +8,7 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
 import { ExternalLink } from "lucide-react";
 import ImagePlaceholder from "@/components/ImagePlaceholder";
+import { BOOKING_SERVICES } from "@/config/booking";
 import {
   Carousel,
   CarouselContent,
@@ -23,6 +24,7 @@ import {
 } from "@/lib/sanity";
 import { Clock, Calendar as CalendarIcon, Star, Quote } from "lucide-react";
 import heroImage from "/classes/g3.jpg";
+import CTAButton from "../CTAButton";
 
 /* ---------------- Types ---------------- */
 
@@ -43,9 +45,12 @@ export type AchievementItem = {
 };
 export type CTA = {
   label: string;
-  href: string;
+  href?: string;
   external?: boolean;
+  type?: "link" | "booking";
+  service?: keyof typeof BOOKING_SERVICES;
 };
+
 export type CollaborationItem = {
   name: string;
   role?: string;
@@ -1321,40 +1326,5 @@ function CTASection({
         </div>
       </AppearOnScroll>
     </Section>
-  );
-}
-
-function CTAButton({
-  cta,
-  variant,
-  fullWidth,
-}: {
-  cta: CTA;
-  variant: "primary" | "secondary";
-  fullWidth?: boolean;
-}) {
-  const base = fullWidth ? "w-full " : "";
-  const cls =
-    base +
-    (variant === "primary"
-      ? "inline-flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity"
-      : "inline-flex items-center justify-center px-8 py-4 rounded-full border border-border text-[1.5rem] font-medium hover:bg-muted/40 transition-colors");
-
-  if (cta.external) {
-    return (
-      <a
-        href={cta.href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={cls}
-      >
-        {cta.label}
-      </a>
-    );
-  }
-  return (
-    <Link to={cta.href} className={cls}>
-      {cta.label}
-    </Link>
   );
 }
