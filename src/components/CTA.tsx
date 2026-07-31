@@ -37,17 +37,10 @@ function CTA() {
 
           <div className="mt-14 flex flex-col sm:flex-row gap-5">
             <Link
-              to="/registration"
+              to="https://forms.gle/RXhw8EQu8okhKJcu8"
               className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full bg-background text-foreground hover:opacity-90 transition-opacity"
             >
               Book Your First Class
-            </Link>
-
-            <Link
-              to="/classes"
-              className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full bg-background text-foreground hover:opacity-90 transition-opacity"
-            >
-              View Weekly Schedule
             </Link>
           </div>
         </div>
