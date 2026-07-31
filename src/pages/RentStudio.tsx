@@ -1,6 +1,7 @@
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import RentStudioDialog from "@/components/RentStudioDialog";
+import BookingModal from "@/components/BookingModal";
+import { BOOKING_SERVICES } from "@/config/booking";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import { ReceiptCent } from "lucide-react";
@@ -164,7 +165,8 @@ function RentStudio() {
                 personalized offer.
               </p>
 
-              <RentStudioDialog
+              <BookingModal
+                service={BOOKING_SERVICES.studio}
                 trigger={
                   <button className="w-full sm:w-auto mt-5 inline-flex justify-center items-center text-[1.5rem] font-medium px-6 h-[48px] rounded-full border border-border text-foreground hover:bg-foreground hover:text-background transition-colors">
                     Rent Studio
