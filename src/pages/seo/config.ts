@@ -132,12 +132,10 @@ export const seoLandingPages: SEOLandingMeta[] = [
   {
     slug: "alejandro-herlan",
     title: "Alejandro Herlan",
-    subtitle:
-      "Argentine Tango Teacher, Performer & Founder of Tango Club Helsinki",
-    seoTitle:
-      "Alejandro Herlan | Argentine Tango Teacher in Helsinki | Tango Club Helsinki",
+    subtitle: "Argentine Tango Teacher, Performer & Founder of Tango Club Helsinki",
+    seoTitle: "Alejandro Herlan | Tango Teacher in Helsinki | Tango Club Helsinki",
     metaDescription:
-      "Meet Alejandro Herlan, an Argentine Tango teacher from Buenos Aires and founder of Tango Club Helsinki. Discover his international career, weekly tango classes, private lessons, festivals and workshops in Helsinki.",
+      "Meet Alejandro Herlan, Argentine Tango teacher from Buenos Aires and founder of Tango Club Helsinki. Private lessons, classes and workshops.",
   },
 ];
 
