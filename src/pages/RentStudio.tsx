@@ -70,14 +70,13 @@ function RentStudio() {
   return (
     <>
       <SEO
-        title="Dance Studio Rental in Helsinki — 84 m² Studio | Tango Club Helsinki"
+        title="Dance Studio For Rent Helsinki — 84m² | Tango Club Helsinki"
         description="84 m² dance studio for rent in Helsinki with wooden floor, mirrors and LED lighting. Ideal for dance classes, rehearsals, yoga, workshops and filming."
         path="/rent"
         jsonLd={rentJsonLd}
       />
       <Header />
-
-      <section className="relative h-[75vh] min-h-[650px] overflow-hidden w-full">
+      <section className="relative h-[70vh] min-h-[520px] md:h-[75vh] md:min-h-[650px] overflow-hidden w-full">
         <img
           src="/heroRent.jpg"
           alt="84 m² dance studio for rent at Tango Club Helsinki"
@@ -85,28 +84,31 @@ function RentStudio() {
           loading="eager"
         />
 
-        {/* Overlay */}
-        <div className="relative h-full max-w-7xl mx-auto px-8 flex items-start">
-          <div className="max-w-2xl text-white pt-16">
-            <h1 className="font-semibold tracking-tight leading-[0.92] text-[4.5rem] md:text-[6.5rem] lg:text-[7.5rem]">
+        {/* Dark gradient for better readability */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 to-transparent" />
+
+        <div className="relative h-full max-w-7xl mx-auto px-6 md:px-8 flex items-center">
+          <div className="max-w-2xl text-white pt-10 md:pt-16">
+            <h1 className="font-semibold tracking-tight leading-[0.9] text-[6.15rem]    max-w-[300px] md:max-w-none">
               Dance Studio
               <br />
-              Rental in
+              For Rent
               <br />
               Helsinki
             </h1>
 
-            <p className="mt-6 text-[1.6rem] md:text-[1.8rem] text-white/85 leading-[1.6] max-w-xl">
-              A bright and fully equipped 84 m² dance studio in Helsinki with a
-              professional wooden floor, large mirrors and programmable LED
-              lighting.
+            <p className="mt-5 md:mt-6 text-[1.05rem] sm:text-[2.15rem] md:text-[1.6rem] text-white/90 leading-7 md:leading-[1.6] max-w-[320px] md:max-w-xl">
+              Looking for a dance studio in Helsinki? Rent our bright 84 m²
+              studio with a professional wooden floor, large mirrors,
+              programmable LED lighting. Perfect for dance classes, workshops,
+              rehearsals, yoga, pilates and private events.
             </p>
 
-            <div className="mt-7">
+            <div className="mt-6 md:mt-7">
               <BookingModal
                 service={BOOKING_SERVICES.studio}
                 trigger={
-                  <button className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white text-black text-[1.5rem] font-medium hover:bg-white/90 transition-colors">
+                  <button className="inline-flex items-center justify-center px-7 py-3 md:px-8 md:py-4 rounded-full bg-white text-black text-[1.1rem] md:text-[1.5rem] font-medium hover:bg-white/90 transition-colors">
                     Rent Studio
                   </button>
                 }

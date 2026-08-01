@@ -6,6 +6,7 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
 import { useToast } from "@/hooks/use-toast";
 import studioPhoto from "@/assets/tango club.jpg";
+import BookingButton from "@/components/BookingButton";
 
 const Contact = () => {
   const { toast } = useToast();
@@ -62,25 +63,26 @@ const Contact = () => {
               </p>
 
               <h1 className="text-[3.6rem] md:text-[5.4rem] font-semibold leading-[1.15] tracking-[-0.01em] mb-10">
-                We'd love
+                Contact
                 <br />
-                to hear
+                Tango Club
                 <br />
-                from you.
+                Helsinki
               </h1>
-
               <p className="text-2xl text-muted-foreground leading-9 max-w-xl mb-12">
-                Whether you're looking for tango classes, private lessons,
-                collaborations or simply have a question, don't hesitate to get
-                in touch.
+                Looking for <strong>Argentine tango classes in Helsinki</strong>
+                , private lessons, workshops, milongas or dance studio rental?
+                Get in touch with Tango Club Helsinki and we'll help you choose
+                the best option for your experience and schedule.
               </p>
 
-              <a
-                href="mailto:tangoclubhelsinki@gmail.com"
-                className="inline-flex items-center justify-center rounded-full bg-foreground text-background px-10 h-14 text-2xl font-medium hover:opacity-90 transition"
+              <BookingButton
+                title="Contact Tango Club Helsinki"
+                description="Send us your question and we'll get back to you as soon as possible."
+                className="bg-foreground text-background border-foreground hover:bg-foreground/90 hover:text-background"
               >
-                Send us an email
-              </a>
+                Contact Us
+              </BookingButton>
             </div>
             <div className="inline-flex items-center justify-center  gap-8 mt-12 text-xl">
               <a

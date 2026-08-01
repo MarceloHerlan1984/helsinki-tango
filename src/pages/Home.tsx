@@ -356,29 +356,6 @@ const Home = () => {
             </p>
           </div>
         </div>
-        <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
-          <Link
-            to="/classes"
-            className="
-      inline-flex items-center justify-center
-      w-full sm:w-auto
-      text-[1.6rem]
-      font-medium
-      px-8 md:px-12
-      h-[56px]
-      rounded-full
-      border border-foreground
-      text-foreground
-      hover:bg-foreground
-      hover:text-background
-      transition-colors
-    "
-          >
-            Book Tango Lesson
-          </Link>
-
-          <InviteFriend />
-        </div>
       </Section>
 
       <Section className="mt-10">

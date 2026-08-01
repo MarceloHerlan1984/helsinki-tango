@@ -22,7 +22,7 @@ export const studioFeatures: StickyFeature[] = [
     title: "Large Wall Mirrors",
     description:
       "Large wall mirrors provide clear visibility for training, teaching, choreography and rehearsals.",
-    image: "/heroRent2.jpg",
+    image: "/classes/g17.jpg",
     imageAlt: "Large mirrors inside the Tango Club Helsinki dance studio",
   },
   {
