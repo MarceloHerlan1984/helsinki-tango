@@ -15,14 +15,7 @@ const SANITY_API_VERSION = process.env.VITE_SANITY_API_VERSION || "2024-01-01";
 interface SitemapEntry {
   path: string;
   lastmod?: string;
-  changefreq?:
-    | "always"
-    | "hourly"
-    | "daily"
-    | "weekly"
-    | "monthly"
-    | "yearly"
-    | "never";
+  changefreq?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
   priority?: string;
 }
 
@@ -35,10 +28,10 @@ const staticEntries: SitemapEntry[] = [
   { path: "/rent", changefreq: "monthly", priority: "0.9" },
   { path: "/services", changefreq: "monthly", priority: "0.8" },
   {
-  path: "/alejandro-herlan",
-  changefreq: "monthly",
-  priority: "0.9",
-}
+    path: "/alejandro-herlan",
+    changefreq: "monthly",
+    priority: "0.9",
+  },
   { path: "/about", changefreq: "monthly", priority: "0.6" },
   { path: "/gallery", changefreq: "monthly", priority: "0.5" },
   { path: "/videos", changefreq: "monthly", priority: "0.5" },
@@ -75,9 +68,9 @@ async function fetchEventEntries(): Promise<SitemapEntry[]> {
       apiVersion: SANITY_API_VERSION,
       useCdn: true,
     });
-    const events = await client.fetch<
-      Array<{ _id: string; _updatedAt?: string; slug?: { current?: string } }>
-    >(`*[_type == "event" && defined(slug.current)]{ _id, _updatedAt, slug }`);
+    const events = await client.fetch<Array<{ _id: string; _updatedAt?: string; slug?: { current?: string } }>>(
+      `*[_type == "event" && defined(slug.current)]{ _id, _updatedAt, slug }`,
+    );
     return events.map((e) => ({
       path: `/events/${e.slug?.current ?? e._id}`,
       lastmod: e._updatedAt ? e._updatedAt.slice(0, 10) : undefined,
@@ -99,9 +92,7 @@ async function fetchMilongaEntries(): Promise<SitemapEntry[]> {
       apiVersion: SANITY_API_VERSION,
       useCdn: true,
     });
-    const milongas = await client.fetch<
-      Array<{ _id: string; _updatedAt?: string; slug?: { current?: string } }>
-    >(
+    const milongas = await client.fetch<Array<{ _id: string; _updatedAt?: string; slug?: { current?: string } }>>(
       `*[_type == "milonga" && published == true && defined(slug.current)]{ _id, _updatedAt, slug }`,
     );
     return milongas
@@ -142,10 +133,7 @@ function generateSitemap(entries: SitemapEntry[]) {
 }
 
 (async () => {
-  const [eventEntries, milongaEntries] = await Promise.all([
-    fetchEventEntries(),
-    fetchMilongaEntries(),
-  ]);
+  const [eventEntries, milongaEntries] = await Promise.all([fetchEventEntries(), fetchMilongaEntries()]);
   const all = [...staticEntries, ...eventEntries, ...milongaEntries];
   writeFileSync(resolve("public/sitemap.xml"), generateSitemap(all));
   console.log(
