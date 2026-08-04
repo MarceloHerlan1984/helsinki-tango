@@ -130,7 +130,7 @@ export default function BeginnerEvents({
                     Register Now
                   </EditorialLink>
                 ) : (
-                  <EditorialLink to={`/events/${event._id}`}>
+                  <EditorialLink to={`/events/${event.slug?.current ?? event._id}`}>
                     View Details
                   </EditorialLink>
                 )}
