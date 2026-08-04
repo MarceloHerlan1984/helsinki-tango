@@ -101,6 +101,7 @@ function statusLabel(s?: SanityEvent["status"]) {
 }
 
 const EventDetail = () => {
+  // Route param may be a slug (preferred) or a legacy Sanity/Supabase id.
   const { id } = useParams<{ id: string }>();
   const { toast } = useToast();
   const [event, setEvent] = useState<EventRow | null>(null);
@@ -127,8 +128,8 @@ const EventDetail = () => {
       if (sanityEnabled && sanityClient) {
         try {
           const s = await sanityClient.fetch<SanityEvent | null>(
-            eventByIdQuery,
-            { id },
+            eventBySlugOrIdQuery,
+            { key: id },
           );
           if (s) {
             const start = new Date(s.startDate);
