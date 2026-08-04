@@ -13,7 +13,7 @@ import {
   sanityClient,
   sanityEnabled,
   urlFor,
-  eventByIdQuery,
+  eventBySlugOrIdQuery,
   type SanityEvent,
   type SanityPerson,
   type PortableTextBlocks,
