@@ -2,23 +2,26 @@ import { ReactNode } from "react";
 import { Link } from "react-router-dom";
 
 interface Props {
-  to: string;
+  /** Internal route. Ignored when `href` is provided. */
+  to?: string;
+  /** External URL — renders an anchor opening in a new tab. */
+  href?: string;
   children: ReactNode;
+  className?: string;
 }
 
-export default function EditorialLink({ to, children }: Props) {
-  return (
-    <Link
-      to={to}
-      className="
-      inline-flex
-      items-center
-      gap-3
-      font-medium
-      text-[1.7rem]
-      group/link
-      "
-    >
+const baseClasses = `
+  inline-flex
+  items-center
+  gap-3
+  font-medium
+  text-[1.7rem]
+  group/link
+`;
+
+export default function EditorialLink({ to, href, children, className }: Props) {
+  const inner = (
+    <>
       {children}
 
       <span
@@ -30,6 +33,25 @@ export default function EditorialLink({ to, children }: Props) {
       >
         →
       </span>
+    </>
+  );
+
+  if (href) {
+    return (
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={`${baseClasses} ${className ?? ""}`}
+      >
+        {inner}
+      </a>
+    );
+  }
+
+  return (
+    <Link to={to ?? "#"} className={`${baseClasses} ${className ?? ""}`}>
+      {inner}
     </Link>
   );
 }
