@@ -37,7 +37,7 @@ function fromSanity(e: SanityEvent): EventCard {
   const start = new Date(e.startDate);
   return {
     id: e._id,
-    href: `/events/${e._id}`,
+    href: `/events/${e.slug?.current ?? e._id}`,
     title: e.title,
     description: e.shortDescription ?? e.description ?? null,
     date: e.startDate,

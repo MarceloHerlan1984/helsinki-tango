@@ -112,6 +112,9 @@ export const eventsQuery = `*[_type == "event"] | order(startDate asc) { ${event
 
 export const eventByIdQuery = `*[_type == "event" && _id == $id][0]{ ${eventProjection} }`;
 
+/** Resolve an event by slug first, falling back to document id (legacy links). */
+export const eventBySlugOrIdQuery = `*[_type == "event" && (slug.current == $key || _id == $key)][0]{ ${eventProjection} }`;
+
 export const eventsByCategoryQuery = `*[_type == "event" && $category in categories] | order(startDate asc) { ${eventProjection} }`;
 
 /** Upcoming events filtered by level (defaults to "beginner" via $level param). */
