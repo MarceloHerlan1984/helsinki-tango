@@ -40,6 +40,37 @@ export const eventType = defineType({
       initialValue: "upcoming",
     }),
     defineField({
+      name: "level",
+      title: "Level",
+      type: "string",
+      group: "main",
+      options: {
+        list: [
+          { title: "Beginner", value: "beginner" },
+          { title: "Intermediate", value: "intermediate" },
+          { title: "Advanced", value: "advanced" },
+          { title: "All levels", value: "all" },
+        ],
+        layout: "radio",
+      },
+      initialValue: "all",
+    }),
+    defineField({
+      name: "eventType",
+      title: "Event type",
+      type: "string",
+      group: "main",
+      options: {
+        list: [
+          { title: "Try Out", value: "try-out" },
+          { title: "Course", value: "course" },
+          { title: "Workshop", value: "workshop" },
+          { title: "Intensive", value: "intensive" },
+          { title: "Milonga", value: "milonga" },
+        ],
+      },
+    }),
+    defineField({
       name: "categories",
       title: "Categories / Tags",
       type: "array",

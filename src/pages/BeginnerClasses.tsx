@@ -28,6 +28,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import PhotGallery from "@/components/PhotGallery";
+import BeginnerEvents from "@/components/BeginnerEvents";
 
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
@@ -82,6 +83,7 @@ function BeginnerClasses() {
           workshops. No previous experience needed and no partner required.
         </p>
       </Section>
+      <BeginnerEvents />
       <Section>
         <h2 className={sectionTitle}>Beginner Classes & Workshops</h2>
 

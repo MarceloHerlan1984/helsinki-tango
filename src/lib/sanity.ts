@@ -68,6 +68,32 @@ export type SanityEvent = {
   websiteUrl?: string;
   status?: "upcoming" | "sold_out" | "finished" | "past";
   categories?: string[];
+  level?: EventLevel;
+  eventType?: EventType;
+};
+
+export type EventLevel = "beginner" | "intermediate" | "advanced" | "all";
+
+export type EventType =
+  | "try-out"
+  | "course"
+  | "workshop"
+  | "intensive"
+  | "milonga";
+
+export const EVENT_TYPE_LABELS: Record<EventType, string> = {
+  "try-out": "Try Out",
+  course: "Course",
+  workshop: "Workshop",
+  intensive: "Intensive",
+  milonga: "Milonga",
+};
+
+export const EVENT_LEVEL_LABELS: Record<EventLevel, string> = {
+  beginner: "Beginner",
+  intermediate: "Intermediate",
+  advanced: "Advanced",
+  all: "All levels",
 };
 
 const eventProjection = `
@@ -79,7 +105,7 @@ const eventProjection = `
   startDate, endDate,
   venue, address, mapsUrl, location,
   price, registrationUrl, facebookUrl, websiteUrl,
-  status, categories
+  status, categories, level, eventType
 `;
 
 export const eventsQuery = `*[_type == "event"] | order(startDate asc) { ${eventProjection} }`;
@@ -87,6 +113,16 @@ export const eventsQuery = `*[_type == "event"] | order(startDate asc) { ${event
 export const eventByIdQuery = `*[_type == "event" && _id == $id][0]{ ${eventProjection} }`;
 
 export const eventsByCategoryQuery = `*[_type == "event" && $category in categories] | order(startDate asc) { ${eventProjection} }`;
+
+/** Upcoming events filtered by level (defaults to "beginner" via $level param). */
+export const eventsByLevelQuery = `*[
+  _type == "event" &&
+  level == $level &&
+  status == "upcoming" &&
+  startDate >= now()
+] | order(startDate asc) { ${eventProjection} }`;
+
+export const beginnerEventsQuery = eventsByLevelQuery;
 
 export type SanityMilonga = {
   _id: string;
