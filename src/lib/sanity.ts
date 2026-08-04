@@ -68,6 +68,32 @@ export type SanityEvent = {
   websiteUrl?: string;
   status?: "upcoming" | "sold_out" | "finished" | "past";
   categories?: string[];
+  level?: EventLevel;
+  eventType?: EventType;
+};
+
+export type EventLevel = "beginner" | "intermediate" | "advanced" | "all";
+
+export type EventType =
+  | "try-out"
+  | "course"
+  | "workshop"
+  | "intensive"
+  | "milonga";
+
+export const EVENT_TYPE_LABELS: Record<EventType, string> = {
+  "try-out": "Try Out",
+  course: "Course",
+  workshop: "Workshop",
+  intensive: "Intensive",
+  milonga: "Milonga",
+};
+
+export const EVENT_LEVEL_LABELS: Record<EventLevel, string> = {
+  beginner: "Beginner",
+  intermediate: "Intermediate",
+  advanced: "Advanced",
+  all: "All levels",
 };
 
 const eventProjection = `
