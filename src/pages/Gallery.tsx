@@ -16,10 +16,17 @@ const images = [
   "/classes/g9.jpg",
   "/classes/g10.jpg",
   "/classes/g11.jpg",
-  "/classes/g12.jpg",
-
-  "/classes/g15.jpg",
-  "/classes/g16.jpg",
+  "/milongas/milonga1.jpg",
+  "/milongas/milonga2.jpg",
+  "/milongas/milonga3.jpg",
+  "/milongas/milonga4.jpg",
+  "/neolongas/g12.jpg",
+  "/neolongas/neolonga1.jpg",
+  "/neolongas/neolonga3.jpg",
+  "/milongas/milonga5.jpg",
+  "/milongas/milonga7.jpg",
+  "/milongas/milonga8.jpg",
+  "/milongas/milonga9.jpg",
   "/classes/g17.jpg",
   "/classes/g18.jpg",
   "/classes/g30.jpeg",
@@ -47,23 +54,37 @@ const Gallery = () => {
         path="/gallery"
       />
       <Header />
-
-      <Section className="pt-20 md:pt-32">
-        <div className="mb-24">
+      <Section className="pt-20 md:pt-30 pb-10">
+        <div className="max-w-[120rem] mx-auto">
           <AppearOnScroll>
-            <p className="text-[1.2rem] tracking-[0.35rem] uppercase text-muted-foreground mb-6">
+            <p className="text-[1.4rem] uppercase tracking-[0.3rem] text-muted-foreground mb-6">
               Gallery
             </p>
           </AppearOnScroll>
 
           <AppearOnScroll delay={100}>
-            <h1 className="text-[4rem] md:text-[7rem] font-semibold tracking-[-0.04em] leading-[0.95] max-w-5xl">
-              Moments from the floor.
+            <h1 className="text-[3.6rem] sm:text-[5rem] md:text-[7rem] font-semibold tracking-[-0.02em] leading-[1.05] mb-10">
+              Argentine Tango
+              <br />
+              Gallery
             </h1>
           </AppearOnScroll>
-        </div>
 
-        <div className="space-y-6">
+          <AppearOnScroll delay={200}>
+            <p className="text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground">
+              Discover the atmosphere of Tango Club Helsinki through moments
+              captured during Argentine Tango classes, Neotango workshops,
+              milongas, performances and international festivals. Every
+              photograph reflects our passion for dance, connection, musicality
+              and the vibrant community that comes together every week in
+              Helsinki.
+            </p>
+          </AppearOnScroll>
+        </div>
+      </Section>
+
+      <Section className="pt-20 md:pt-22">
+        <div className="">
           {/* Hero */}
           <div className="relative overflow-hidden rounded-[32px] aspect-[16/9]">
             <img
@@ -82,7 +103,7 @@ const Gallery = () => {
               >
                 <img
                   src={src}
-                  alt=""
+                  alt="Argentine Tango class at Tango Club Helsinki"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                 />
               </div>
@@ -104,6 +125,60 @@ const Gallery = () => {
               </div>
             ))}
           </div>
+        </div>
+      </Section>
+      <Section className="py-20 md:py-32">
+        <div className="max-w-[120rem] mx-auto">
+          <AppearOnScroll>
+            <p className="text-[1.4rem] uppercase tracking-[0.3rem] text-muted-foreground mb-6">
+              Life at Tango Club Helsinki
+            </p>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={100}>
+            <h2 className="text-[3rem] sm:text-[4rem] md:text-[5.4rem] font-semibold tracking-[-0.02em] leading-[1.1] mb-12">
+              More Than Just Dance Classes
+            </h2>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={200}>
+            <div className="grid lg:grid-cols-2 gap-16 text-[1.8rem] leading-[1.85] text-muted-foreground">
+              <div className="space-y-8">
+                <p>
+                  Tango Club Helsinki is home to a growing community of dancers
+                  who share a passion for Argentine Tango, Neotango and social
+                  dancing. Throughout the year we organise weekly classes,
+                  private lessons, workshops, milongas and international events
+                  that bring together dancers from Finland and around the world.
+                </p>
+
+                <p>
+                  Our gallery captures authentic moments from everyday classes,
+                  beginner courses, performances, Tango Barre training, social
+                  evenings and festivals. Every image reflects the welcoming
+                  atmosphere that has made Tango Club Helsinki one of Finland's
+                  most active Argentine Tango communities.
+                </p>
+              </div>
+
+              <div className="space-y-8">
+                <p>
+                  Located in Helsinki, our 84 m² dance studio provides a
+                  comfortable space for learning, practising and connecting
+                  through dance. Whether you are taking your first tango steps
+                  or have years of experience, you will find an inspiring
+                  environment where technique, musicality and creativity come
+                  together.
+                </p>
+
+                <p>
+                  We invite you to explore these moments and experience the
+                  unique atmosphere of Tango Club Helsinki by joining one of our
+                  classes, workshops or social events.
+                </p>
+              </div>
+            </div>
+          </AppearOnScroll>
         </div>
       </Section>
 

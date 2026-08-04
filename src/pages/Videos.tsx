@@ -6,7 +6,8 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
 import { Play } from "lucide-react";
 import { videos } from "@/data/classes";
-import { motion } from "framer-motion";
+import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 
 const YouTubeThumbnail = ({
   youtubeId,
@@ -45,22 +46,34 @@ const Videos = () => {
         path="/videos"
       />
       <Header />
-
-      <Section className="pt-20 md:pt-28">
-        <div className="w-full text-left mb-16">
+      <Section className="pt-20 md:pt-40 pb-16">
+        <div className="max-w-[120rem] mx-auto">
           <AppearOnScroll>
-            <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-6">
+            <p className="text-[1.4rem] uppercase tracking-[0.3rem] text-muted-foreground mb-6">
               Videos
             </p>
           </AppearOnScroll>
 
           <AppearOnScroll delay={100}>
-            <h1 className="text-[3.6rem] md:text-[5.6rem] font-semibold leading-[1.15] tracking-[-0.01em] max-w-[90rem]">
-              From Tango Club Helsinki
+            <h1 className="text-[3.6rem] sm:text-[5rem] md:text-[7rem] font-semibold tracking-[-0.02em] leading-[1.05] mb-10">
+              Argentine Tango
+              <br />
+              Videos
             </h1>
           </AppearOnScroll>
-        </div>
 
+          <AppearOnScroll delay={200}>
+            <p className="text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground">
+              Watch performances, demonstrations, classes, Neotango sessions,
+              workshops and social dancing from Tango Club Helsinki. Our videos
+              showcase the atmosphere of our community, the beauty of Argentine
+              Tango and the creativity of Neotango in Helsinki.
+            </p>
+          </AppearOnScroll>
+        </div>
+      </Section>
+
+      <Section className="pt-20 md:pt-28">
         <div className="relative overflow-hidden">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {videos.map((v) => (
@@ -116,6 +129,80 @@ const Videos = () => {
           </div>
         </div>
       )}
+      <Section className="py-20 md:py-32">
+        <div className="max-w-[120rem] mx-auto">
+          <AppearOnScroll>
+            <p className="text-[1.4rem] uppercase tracking-[0.3rem] text-muted-foreground mb-6">
+              Learn Through Video
+            </p>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={100}>
+            <h2 className="text-[3rem] sm:text-[4rem] md:text-[5.4rem] font-semibold tracking-[-0.02em] leading-[1.1] mb-12">
+              Discover the Spirit of Argentine Tango
+            </h2>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={200}>
+            <div className="grid lg:grid-cols-2 gap-16 text-[1.8rem] leading-[1.85] text-muted-foreground">
+              <div className="space-y-8">
+                <p>
+                  Our video collection offers a glimpse into the everyday life
+                  of Tango Club Helsinki. From beginner classes and private
+                  lessons to international workshops, performances and social
+                  dancing, each video reflects our passion for Argentine Tango,
+                  Neotango and the vibrant community that brings dancers
+                  together in Helsinki.
+                </p>
+
+                <p>
+                  You'll discover different teaching styles, musical
+                  interpretation, embrace, walking technique and improvisation,
+                  while experiencing the welcoming atmosphere that makes our
+                  school a favourite meeting place for tango dancers of all
+                  levels.
+                </p>
+              </div>
+
+              <div className="space-y-8">
+                <p>
+                  Many of these videos feature guest teachers, international
+                  artists, milongas, festivals and special events organised by
+                  Tango Club Helsinki. They showcase authentic moments both on
+                  and off the dance floor, highlighting the creativity,
+                  connection and joy that define Argentine Tango.
+                </p>
+
+                <p>
+                  If these videos inspire you, we invite you to join one of our
+                  regular classes, workshops, private lessons or social events
+                  and experience the magic of Argentine Tango in Helsinki for
+                  yourself.
+                </p>
+              </div>
+            </div>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={300}>
+            <div className="flex flex-col sm:flex-row justify-center gap-6 mt-20">
+              <Link to="/classes">
+                <Button
+                  size="lg"
+                  className="min-w-[220px] bg-foreground text-background hover:bg-foreground/90"
+                >
+                  Explore Classes
+                </Button>
+              </Link>
+
+              <Link to="/events">
+                <Button size="lg" variant="outline" className="min-w-[220px]">
+                  Upcoming Events
+                </Button>
+              </Link>
+            </div>
+          </AppearOnScroll>
+        </div>
+      </Section>
 
       <Footer />
     </div>

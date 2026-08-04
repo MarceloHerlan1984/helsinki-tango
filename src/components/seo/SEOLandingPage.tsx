@@ -441,7 +441,7 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
 
       <main>
         {/* Hero */}
-        <Section className="pt-32 md:pt-40">
+        <section className="">
           <AppearOnScroll>
             <div className="w-full flex flex-col items-center">
               <nav
@@ -468,26 +468,28 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
               <h1 className="text-[3.6rem] md:text-[5.6rem] lg:text-[6.4rem] font-serif leading-[1.05] tracking-tight text-center max-w-[110rem]">
                 {title}
               </h1>
+
               {subtitle && (
-                <p className="mt-6 text-[1.6rem] md:text-[1.8rem] text-muted-foreground max-w-[70rem] text-center">
+                <p className="mt-8 text-[1.6rem] md:text-[1.8rem] text-muted-foreground max-w-[70rem] text-center">
                   {subtitle}
                 </p>
               )}
 
-              {/* Meta chips */}
-              <div className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-[1.2rem] uppercase tracking-[0.18em] text-muted-foreground">
+              <div className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-[1.2rem] uppercase tracking-[0.18em] text-muted-foreground">
                 {readingMinutes > 0 && (
                   <span className="inline-flex items-center gap-2">
                     <Clock size={14} />
                     {readingMinutes} min read
                   </span>
                 )}
+
                 {lastUpdated && (
                   <span className="inline-flex items-center gap-2">
                     <CalendarIcon size={14} />
                     Updated {formatDate(lastUpdated)}
                   </span>
                 )}
+
                 {author && (
                   <span className="inline-flex items-center gap-2">
                     By {author.name}
@@ -497,7 +499,7 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
             </div>
           </AppearOnScroll>
 
-          <AppearOnScroll className="w-full mt-12">
+          <AppearOnScroll className="w-full ">
             {heroImage ? (
               <img
                 src={heroImage}
@@ -511,96 +513,7 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
               <ImagePlaceholder label={`${title} — hero image`} />
             )}
           </AppearOnScroll>
-        </Section>
-
-        {/* Body + sticky CTA rail */}
-        <Section>
-          <div
-            className={`w-full max-w-[120rem] grid gap-16 ${hasSidebarCTA ? "lg:grid-cols-[minmax(0,1fr)_32rem]" : ""}`}
-          >
-            <div className="min-w-0 flex flex-col gap-16 md:gap-24">
-              {/* Table of Contents */}
-              {sectionsWithIds.length > 2 && (
-                <AppearOnScroll>
-                  <nav
-                    aria-label="Table of contents"
-                    className="border border-border rounded-[var(--radius)] p-6 md:p-8 bg-muted/20"
-                  >
-                    <h2 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground mb-4">
-                      On this page
-                    </h2>
-                    <ol className="flex flex-col gap-2">
-                      {sectionsWithIds.map((s, i) => (
-                        <li key={s.id}>
-                          <a
-                            href={`#${s.id}`}
-                            className="text-[1.5rem] md:text-[1.6rem] hover:text-foreground text-muted-foreground transition-colors"
-                          >
-                            <span className="text-muted-foreground/60 mr-3">
-                              {String(i + 1).padStart(2, "0")}
-                            </span>
-                            {s.heading}
-                          </a>
-                        </li>
-                      ))}
-                    </ol>
-                  </nav>
-                </AppearOnScroll>
-              )}
-
-              {/* Content sections */}
-              {sectionsWithIds.map((s) => (
-                <AppearOnScroll key={s.id}>
-                  <section id={s.id} className="scroll-mt-32">
-                    <h2 className="text-[2.6rem] md:text-[3.6rem] font-serif leading-tight mb-6">
-                      {s.heading}
-                    </h2>
-                    {s.body && (
-                      <div className="text-[1.6rem] md:text-[1.8rem] text-muted-foreground leading-relaxed">
-                        {s.body}
-                      </div>
-                    )}
-                    {s.slot}
-                  </section>
-                </AppearOnScroll>
-              ))}
-            </div>
-
-            {/* Sticky desktop CTA */}
-            {hasSidebarCTA && (
-              <aside className="hidden lg:block">
-                <div className="sticky top-32 border border-border rounded-[var(--radius)] p-8 bg-muted/20">
-                  {cta!.heading && (
-                    <h3 className="text-[2rem] font-serif leading-tight mb-3">
-                      {cta!.heading}
-                    </h3>
-                  )}
-                  {cta!.body && (
-                    <p className="text-[1.4rem] text-muted-foreground mb-6 leading-relaxed">
-                      {cta!.body}
-                    </p>
-                  )}
-                  <div className="flex flex-col gap-3">
-                    {cta!.primary && (
-                      <CTAButton
-                        cta={cta!.primary}
-                        variant="primary"
-                        fullWidth
-                      />
-                    )}
-                    {cta!.secondary && (
-                      <CTAButton
-                        cta={cta!.secondary}
-                        variant="secondary"
-                        fullWidth
-                      />
-                    )}
-                  </div>
-                </div>
-              </aside>
-            )}
-          </div>
-        </Section>
+        </section>
 
         {/* Benefits Grid */}
         {benefits && benefits.length > 0 && (

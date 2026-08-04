@@ -13,14 +13,12 @@ import ThemeToggle from "@/components/ThemeToggle";
 const navLinks = [
   { to: "/", label: "Home" },
   { to: "/classes", label: "Classes" },
-  { to: "/events", label: "Events" },
+  { to: "/private-tango-lesson", label: "Private Lessons" },
   { to: "/milongas", label: "Milongas" },
-  { to: "/about", label: "About Us" },
-  { to: "/gallery", label: "Gallery" },
-  { to: "/videos", label: "Videos" },
+  { to: "/events", label: "Events" },
+  { to: "/services", label: "Services" },
+  { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
-
-  { to: "/rent", label: "Rent Studio" },
 ];
 
 const Header = () => {

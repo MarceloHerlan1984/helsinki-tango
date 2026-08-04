@@ -11,6 +11,8 @@ import teacher3 from "@/assets/ale7.jpg";
 import teacher4 from "@/assets/ale4.jpg";
 import anna from "@/assets/anna noutere 2.jpeg";
 import anna2 from "@/assets/hanna.jpg";
+import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 const About = () => {
   useEffect(() => {
     document.title = "About — Tango Club Helsinki";
@@ -25,7 +27,31 @@ const About = () => {
       />
       <Header />
 
-      <Section className="pt-20 md:pt-40">
+      <Section>
+        <div className="py-40">
+          <AppearOnScroll>
+            <p className="text-[1.3rem] uppercase tracking-[0.3rem] text-muted-foreground mb-5">
+              About Us
+            </p>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={100}>
+            <h1 className="text-[3.6rem] sm:text-[4.8rem] md:text-[6.5rem] font-semibold leading-[1.05] tracking-[-0.02em] mb-8">
+              About Tango Club Helsinki
+            </h1>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={200}>
+            <p className="text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground">
+              Tango Club Helsinki is an international Argentine tango school in
+              Helsinki, Finland. Founded in 2018, we bring together authentic
+              Argentine tango, contemporary Neotango, and an open, welcoming
+              community where dancers of every level can learn, connect, and
+              grow through classes, workshops, milongas, private lessons, and
+              international events.
+            </p>
+          </AppearOnScroll>
+        </div>
         <div className="grid lg:grid-cols-2 gap-10 md:gap-16 items-center">
           <div>
             <AppearOnScroll>
@@ -96,7 +122,7 @@ const About = () => {
         <div className="max-w-[120rem] mx-auto">
           <AppearOnScroll>
             <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-6">
-              Teacher
+              Argentine Tango Teacher
             </p>
           </AppearOnScroll>
 
@@ -111,23 +137,27 @@ const About = () => {
             <AppearOnScroll delay={200}>
               <div className="space-y-8 text-[1.8rem] leading-[1.8] text-muted-foreground">
                 <p>
-                  Originally from Argentina and now based in Helsinki, Alejandro
-                  has spent more than a decade teaching, DJing and building
-                  tango communities across Europe.
+                  Originally from Buenos Aires, Argentina, Alejandro Herlan is
+                  an internationally experienced Argentine Tango teacher, DJ and
+                  event organiser based in Helsinki. He has taught workshops,
+                  festivals and private lessons in 16 countries, sharing the
+                  authentic culture of Argentine Tango with dancers across
+                  Europe.
                 </p>
 
                 <p>
                   His teaching combines the elegance of traditional Argentine
-                  tango with the creativity of modern Neotango. Classes focus on
-                  embrace, walking, body awareness, musicality and genuine
-                  connection between partners.
+                  Tango with the creativity of modern Neotango. Every class
+                  focuses on embrace, walking, musicality, body awareness and
+                  genuine connection, helping dancers build a strong technical
+                  foundation while enjoying the social nature of tango.
                 </p>
 
                 <p>
-                  Alejandro has taught workshops and festivals in cities
-                  including Oslo, Stockholm, Tallinn, Warsaw, Nice and Kiev,
-                  sharing a teaching approach that balances strong technical
-                  foundations with freedom of expression.
+                  Throughout his career, Alejandro has taught in cities
+                  including Oslo, Stockholm, Tallinn, Warsaw, Nice and Kyiv, as
+                  well as performing and DJing at international festivals
+                  alongside some of the most respected names in the tango world.
                 </p>
 
                 <p>
@@ -136,6 +166,12 @@ const About = () => {
                   electronic tango and carefully selected alternative music,
                   always adapting to the energy of the dancers and the
                   atmosphere of the room.
+                </p>
+                <p>
+                  Today he teaches regular classes, workshops, private lessons
+                  and international festivals while helping grow one of
+                  Finland's most active Argentine Tango and Neotango communities
+                  through Tango Club Helsinki.
                 </p>
               </div>
             </AppearOnScroll>
@@ -146,7 +182,7 @@ const About = () => {
                 <div className="aspect-[4/5] overflow-hidden rounded-[28px] bg-muted">
                   <img
                     src={teacher1}
-                    alt=""
+                    alt="Alejandro Herlan teaching Argentine Tango in Helsinki"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -154,7 +190,7 @@ const About = () => {
                 <div className="aspect-square overflow-hidden rounded-[28px] bg-muted mt-16">
                   <img
                     src={teacher2}
-                    alt=""
+                    alt="Alejandro Herlan teaching Argentine Tango in Helsinki"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -162,7 +198,7 @@ const About = () => {
                 <div className="aspect-square overflow-hidden rounded-[28px] bg-muted -mt-10">
                   <img
                     src={teacher3}
-                    alt=""
+                    alt="Alejandro Herlan teaching Argentine Tango in Helsinki"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -170,7 +206,7 @@ const About = () => {
                 <div className="aspect-[4/5] overflow-hidden rounded-[28px] bg-muted">
                   <img
                     src={teacher4}
-                    alt=""
+                    alt="Alejandro Herlan teaching Argentine Tango in Helsinki"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -183,8 +219,8 @@ const About = () => {
       <Section className="pt-20 md:pt-40">
         <div className="max-w-[120rem] mx-auto">
           <AppearOnScroll>
-            <p className="text-[1.3rem] md:text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-4 md:mb-6">
-              Teacher
+            <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-6">
+              Tango Barre Founder Helsinki
             </p>
           </AppearOnScroll>
 
@@ -200,7 +236,7 @@ const About = () => {
               <div className="aspect-[4/5] overflow-hidden rounded-[32px] bg-muted">
                 <img
                   src={anna2}
-                  alt="Anna Koroleva De Herlan"
+                  alt="Anna Koroleva De Herlan teaching Argentine Tango in Helsinki"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -210,41 +246,143 @@ const About = () => {
             <AppearOnScroll delay={200}>
               <div className="space-y-6 text-[1.6rem] md:text-[1.8rem] leading-8 md:leading-[1.8] text-muted-foreground">
                 <p>
-                  Originally from Ukraine and now based in Helsinki, Anna is the
-                  creator and founder of Tango Barre in Finland. She brings
-                  together elegance, technique, aesthetics, and creativity in
-                  every class she teaches.
+                  Originally from Ukraine and now based in Helsinki, Anna
+                  Koroleva De Herlan is the founder of Tango Barre Finland and
+                  an international Argentine Tango teacher, performer and DJ.
+                  Her teaching combines elegance, technique, creativity and body
+                  awareness, helping dancers develop both confidence and
+                  authentic expression.
                 </p>
 
                 <p>
-                  She is especially known for her expertise in adornos, feminine
-                  technique, and femme style, helping dancers move with
-                  confidence, precision, and authenticity.
+                  She is especially recognised for her expertise in adornos,
+                  feminine technique and styling, guiding students to move with
+                  precision, balance and musicality while remaining connected to
+                  their partners.
                 </p>
 
                 <p>
-                  Anna's Tango Barre classes combine the posture, balance,
-                  coordination, and body awareness of Argentine Tango with
-                  strength, flexibility, and functional fitness. No dance
-                  experience is required, making the class accessible to
-                  everyone.
+                  Tango Barre combines the posture, coordination and body
+                  awareness of Argentine Tango with strength, flexibility and
+                  functional fitness. The classes are suitable for both dancers
+                  and complete beginners, with no previous dance experience
+                  required.
                 </p>
 
                 <p>
                   As an international Tango DJ, Anna has performed at festivals
-                  and milongas across Europe. Her carefully crafted music sets
-                  create an inspiring atmosphere, always adapting to the dancers
-                  and the energy of the dance floor.
+                  and milongas across Europe, creating carefully curated musical
+                  journeys that adapt to the dancers and the atmosphere of every
+                  event.
                 </p>
 
                 <p>
-                  As an international Argentine Tango teacher, Anna has taught
-                  workshops and performed at festivals and events in Sweden,
-                  Estonia, France, Turkey, and Argentina.
+                  She has also taught workshops and performed at festivals and
+                  international events in Sweden, Estonia, France, Türkiye and
+                  Argentina, sharing her passion for Argentine Tango with
+                  dancers of all levels.
                 </p>
               </div>
             </AppearOnScroll>
           </div>
+        </div>
+      </Section>
+      <Section className="pt-20 md:pt-40">
+        <div className="">
+          <AppearOnScroll>
+            <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-6">
+              Our Philosophy
+            </p>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={100}>
+            <h2 className="text-[2.8rem] sm:text-[3.6rem] md:text-[5.4rem] font-semibold tracking-[-0.02em] leading-[1.1] mb-12">
+              More Than Just Tango Classes
+            </h2>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={200}>
+            <div className=" space-y-8 text-[1.7rem] md:text-[1.9rem] leading-[1.9] text-muted-foreground">
+              <p>
+                At Tango Club Helsinki, we believe that Argentine Tango is much
+                more than learning figures or memorising steps. It is a social
+                dance built on connection, musicality, communication and the joy
+                of sharing every dance with another person.
+              </p>
+
+              <p>
+                Our classes are designed for dancers of every level, from
+                complete beginners taking their very first steps to experienced
+                dancers who want to refine their technique, improve musical
+                interpretation and discover new ways of expressing themselves
+                through Argentine Tango and Neotango.
+              </p>
+
+              <p>
+                Every lesson combines strong technical foundations with a
+                relaxed, welcoming atmosphere where students are encouraged to
+                learn at their own pace. We believe that confidence grows
+                naturally when people feel comfortable, supported and inspired.
+              </p>
+
+              <p>
+                Alongside weekly classes, Tango Club Helsinki organises
+                workshops, milongas, Neolongas, private lessons and
+                international events that bring together dancers, teachers and
+                DJs from Finland and around the world. Our goal is to create not
+                only better dancers, but a vibrant community where friendships,
+                creativity and a shared passion for Argentine Tango continue to
+                grow.
+              </p>
+            </div>
+          </AppearOnScroll>
+        </div>
+      </Section>
+      <Section className="py-20 md:py-32">
+        <div className=" mx-auto text-center">
+          <AppearOnScroll>
+            <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-6">
+              Join Our Community
+            </p>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={100}>
+            <h2 className="text-[3rem] sm:text-[4rem] md:text-[6rem] font-semibold tracking-[-0.02em] leading-[1.1] mb-10">
+              Experience the Spirit of
+              <br />
+              Argentine Tango in Helsinki
+            </h2>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={200}>
+            <p className=" mx-auto text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground mb-14">
+              Whether you are taking your very first tango steps or looking to
+              deepen your technique, Tango Club Helsinki offers a welcoming
+              community, experienced teachers and inspiring events throughout
+              the year. Join our regular classes, private lessons, workshops and
+              milongas, and discover why dancers from Finland and around the
+              world choose Tango Club Helsinki.
+            </p>
+          </AppearOnScroll>
+
+          <AppearOnScroll delay={300}>
+            <div className="flex flex-col sm:flex-row justify-center gap-6">
+              <Link to="/classes">
+                <Button
+                  size="lg"
+                  className="min-w-[220px] bg-foreground text-background hover:bg-foreground/90"
+                >
+                  Explore Classes
+                </Button>
+              </Link>
+
+              <Link to="/contact">
+                <Button size="lg" variant="outline" className="min-w-[220px]">
+                  Contact Us
+                </Button>
+              </Link>
+            </div>
+          </AppearOnScroll>
         </div>
       </Section>
       <Footer />

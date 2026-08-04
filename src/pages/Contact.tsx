@@ -7,6 +7,7 @@ import SEO from "@/components/SEO";
 import { useToast } from "@/hooks/use-toast";
 import studioPhoto from "@/assets/tango club.jpg";
 import BookingButton from "@/components/BookingButton";
+import LocationSection from "@/components/LocationSection";
 
 const Contact = () => {
   const { toast } = useToast();
@@ -52,24 +53,25 @@ const Contact = () => {
         path="/contact"
       />
       <Header />
-      <Section className="py-20">
-        <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-16 items-center">
-          {/* Left */}
 
-          <div>
+      <Section className="py-20 lg:py-32">
+        <div className="mx-auto ">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            {/* Left */}
             <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
-              <p className="text-sm uppercase tracking-[0.35em] text-muted-foreground mb-5">
+              <p className="mb-5 text-sm uppercase tracking-[0.35em] text-muted-foreground">
                 Contact
               </p>
 
-              <h1 className="text-[3.6rem] md:text-[5.4rem] font-semibold leading-[1.15] tracking-[-0.01em] mb-10">
+              <h1 className="mb-10 text-5xl font-semibold leading-[1.05] tracking-[-0.03em] md:text-7xl xl:text-8xl">
                 Contact
                 <br />
                 Tango Club
                 <br />
                 Helsinki
               </h1>
-              <p className="text-2xl text-muted-foreground leading-9 max-w-xl mb-12">
+
+              <p className="mb-12 max-w-xl lg:max-w-2xl text-lg md:text-xl leading-8 text-muted-foreground">
                 Looking for <strong>Argentine tango classes in Helsinki</strong>
                 , private lessons, workshops, milongas or dance studio rental?
                 Get in touch with Tango Club Helsinki and we'll help you choose
@@ -83,48 +85,56 @@ const Contact = () => {
               >
                 Contact Us
               </BookingButton>
+
+              <div className="mt-12 flex flex-wrap justify-center lg:justify-start gap-8 text-lg">
+                <a
+                  href="https://www.facebook.com/TangoClubHki"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-opacity hover:opacity-60"
+                >
+                  Facebook
+                </a>
+
+                <a
+                  href="https://www.instagram.com/neotangohelsinki"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-opacity hover:opacity-60"
+                >
+                  Instagram
+                </a>
+
+                <a
+                  href="https://www.tiktok.com/@tangoneohelsinki"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-opacity hover:opacity-60"
+                >
+                  TikTok
+                </a>
+              </div>
             </div>
-            <div className="inline-flex items-center justify-center  gap-8 mt-12 text-xl">
-              <a
-                href="https://www.facebook.com/TangoClubHki"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:opacity-60"
-              >
-                Facebook
-              </a>
 
-              <a
-                href="https://www.instagram.com/neotangohelsinki"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:opacity-60"
-              >
-                Instagram
-              </a>
-
-              <a
-                href="https://www.tiktok.com/@tangoneohelsinki"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:opacity-60"
-              >
-                TikTok
-              </a>
+            {/* Right */}
+            {/* Right - Google Map */}
+            <div className=" lg:block">
+              <div className="overflow-hidden rounded-3xl border border-border shadow-xl">
+                <iframe
+                  title="Tango Club Helsinki location"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1983.057422790824!2d24.93877067645453!3d60.196332575045695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8da6bd7faf59d8a7%3A0x94c6c2abdcbafc64!2sTANGO%20CLUB%20HELSINKI!5e0!3m2!1sen!2sfi!4v1785524616742!5m2!1sen!2sfi"
+                  className="h-[350px] w-full"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                />
+              </div>
             </div>
-          </div>
-
-          {/* Right */}
-
-          <div className="flex justify-center lg:justify-end">
-            <img
-              src={studioPhoto}
-              alt="Tango Club Helsinki Studio"
-              className="w-full max-w-[520px] h-[380px] rounded-3xl object-cover shadow-xl"
-            />
           </div>
         </div>
       </Section>
+
       <Footer />
     </>
   );

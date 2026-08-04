@@ -21,10 +21,15 @@ const Footer = () => {
               />
             </Link>
 
-            <p className="text-[1.4rem] leading-[1.8] text-muted-foreground text-center lg:text-left max-w-[28rem]">
-              Kuortaneenkatu 13B, 2nd Floor
+            <p className="text-[1.5rem] leading-[1.8] text-muted-foreground text-center lg:text-left max-w-[30rem]">
+              Argentine Tango classes, private lessons, workshops, milongas and
+              international events in Helsinki, Finland.
+            </p>
+
+            <p className="text-[1.4rem] leading-[1.8] text-muted-foreground text-center lg:text-left">
+              Kuortaneenkatu 13, 2nd Floor
               <br />
-              Helsinki, Finland
+              00520 Helsinki, Finland
             </p>
 
             {/* SOCIAL ICONS */}
@@ -53,7 +58,7 @@ const Footer = () => {
                 href="https://www.youtube.com/@neotangohelsinki"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Youtube"
+                aria-label="YouTube"
                 className="transition-all duration-300 hover:text-red-400 hover:scale-110"
               >
                 <Youtube size={20} />
@@ -79,14 +84,18 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* TANGO */}
+          {/* LEARN */}
           <div className="flex flex-col gap-4 items-center lg:items-start">
             <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
-              Tango
+              Learn
             </h3>
 
             <Link to="/classes" className={linkCls}>
-              Classes
+              Tango Classes
+            </Link>
+
+            <Link to="/private-tango-lesson" className={linkCls}>
+              Private Lessons
             </Link>
 
             <Link to="/milongas" className={linkCls}>
@@ -96,12 +105,28 @@ const Footer = () => {
             <Link to="/events" className={linkCls}>
               Events
             </Link>
+          </div>
+
+          {/* SERVICES */}
+          <div className="flex flex-col gap-4 items-center lg:items-start">
+            <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
+              Services
+            </h3>
+
+            <Link to="/services" className={linkCls}>
+              Wedding Dance
+            </Link>
+
+            <Link to="/services" className={linkCls}>
+              Corporate Events
+            </Link>
+
+            <Link to="/rent" className={linkCls}>
+              Dance Studio Rental
+            </Link>
 
             <Link to="/contact" className={linkCls}>
-              Private Lessons
-            </Link>
-            <Link to="/fi" className={linkCls}>
-              Suomi
+              Contact
             </Link>
           </div>
 
@@ -123,31 +148,16 @@ const Footer = () => {
               Videos
             </Link>
 
-            <Link to="/services" className={linkCls}>
-              Services
-            </Link>
-          </div>
-
-          {/* INFORMATION */}
-          <div className="flex flex-col gap-4 items-center lg:items-start">
-            <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
-              Information
-            </h3>
-
-            <Link to="/contact" className={linkCls}>
-              Contact
-            </Link>
-
-            <Link to="/rent" className={linkCls}>
-              Rent Studio
-            </Link>
-
             <Link to="/privacy" className={linkCls}>
               Privacy Policy
             </Link>
 
             <Link to="/terms" className={linkCls}>
-              Terms
+              Terms & Conditions
+            </Link>
+
+            <Link to="/fi" className={linkCls}>
+              Suomi
             </Link>
           </div>
         </div>
