@@ -189,7 +189,14 @@ const EventDetail = () => {
         }
       }
 
-      // 2) Fallback to Supabase
+      // 2) Fallback to Supabase (only for legacy uuid-based links)
+      const isUuid =
+        /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id);
+      if (!isUuid) {
+        setEvent(null);
+        setLoading(false);
+        return;
+      }
       const [{ data: ev }, { data: count }] = await Promise.all([
         supabase.from("events").select("*").eq("id", id).maybeSingle(),
         supabase.rpc("event_registration_count", { _event_id: id }),
