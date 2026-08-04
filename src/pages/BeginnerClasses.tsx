@@ -82,6 +82,7 @@ function BeginnerClasses() {
           workshops. No previous experience needed and no partner required.
         </p>
       </Section>
+      <BeginnerEvents />
       <Section>
         <h2 className={sectionTitle}>Beginner Classes & Workshops</h2>
 
