@@ -28,6 +28,8 @@ import LearnArgentineTango from "./pages/LearnArgentineTango";
 import SEOLandingRoute from "./pages/seo/SEOLandingRoute";
 import HomeFI from "./pages/FI/HomeFI";
 import PrivateTangoLessons from "./pages/PrivateTangoLessons";
+import Beginners from "./pages/Beginners";
+import BeginnerClasses from "./pages/BeginnerClasses";
 
 const queryClient = new QueryClient();
 
@@ -61,6 +63,8 @@ const App = () => (
             <Route path="/admin" element={<AdminDashboard />} />
             <Route path="/milongas" element={<Milongas />} />
             <Route path="/registration" element={<Registration />} />
+            <Route path="/beginners" element={<Beginners />} />
+            <Route path="/beginner-classes" element={<BeginnerClasses />} />
             <Route
               path="/private-tango-lesson"
               element={<PrivateTangoLessons />}
