@@ -1,6 +1,7 @@
 import AppearOnScroll from "@/components/AppearOnScroll";
 import BookingButton from "@/components/BookingButton";
 import Footer from "@/components/Footer";
+import Header from "@/components/Header";
 import PhotoGallery from "@/components/PhotGallery";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
@@ -10,6 +11,7 @@ import { Link } from "react-router-dom";
 function PrivateTangoLessons() {
   return (
     <div className="min-h-screen bg-background">
+      <Header />
       <SEO
         title="Private Argentine Tango Lessons in Helsinki | Tango Club Helsinki"
         description="Private Argentine Tango lessons in Helsinki beginners. Personalised one-to-one coaching with experienced international teachers."

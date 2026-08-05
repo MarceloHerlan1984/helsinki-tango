@@ -11,13 +11,12 @@ import RentStudioDialog from "@/components/RentStudioDialog";
 import ThemeToggle from "@/components/ThemeToggle";
 
 const navLinks = [
-  { to: "/", label: "Home" },
-  { to: "/classes", label: "Classes" },
+  { to: "/classes", label: "Tango Classes" },
+  { to: "/beginners", label: "Beginners" },
   { to: "/private-tango-lesson", label: "Private Lessons" },
   { to: "/milongas", label: "Milongas" },
-  { to: "/events", label: "Events" },
-  { to: "/services", label: "Services" },
-  { to: "/about", label: "About" },
+  { to: "/events", label: "Tanngo Events" },
+  { to: "/services", label: "More Services" },
   { to: "/contact", label: "Contact" },
 ];
 

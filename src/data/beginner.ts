@@ -4,7 +4,7 @@ export const beginnerOptions = [
     title: "Try Out Class",
     description:
       "Curious about Argentine Tango? Our Try Out Class is the easiest way...",
-    link: "/events",
+    link: "/beginner-classes",
     label: "View Upcoming Try Out Classes",
   },
   {
@@ -27,7 +27,7 @@ export const beginnerOptions = [
     title: "Private Lessons",
     description:
       "Looking for personalised attention or a flexible schedule?...",
-    link: "/private-tango-lessons",
+    link: "/private-tango-lesson",
     label: "Discover Private Lessons",
   },
 ];

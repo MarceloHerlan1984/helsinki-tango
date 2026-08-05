@@ -93,6 +93,9 @@ const Footer = () => {
             <Link to="/classes" className={linkCls}>
               Tango Classes
             </Link>
+            <Link to="/beginner-classes" className={linkCls}>
+              Beginners
+            </Link>
 
             <Link to="/private-tango-lesson" className={linkCls}>
               Private Lessons

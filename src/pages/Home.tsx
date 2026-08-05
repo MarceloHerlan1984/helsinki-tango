@@ -412,16 +412,74 @@ const Home = () => {
       </Section>
 
       <Section>
-        <AppearOnScroll className="w-full mt-4 ">
-          <img
-            src="/classes/g10.jpg"
-            alt="Beginner Argentine Tango class in Helsinki"
-            loading="eager"
-            decoding="async"
-            className="w-full rounded-[var(--radius)] object-cover"
-            style={{ aspectRatio: "16/9" }}
-          />
-        </AppearOnScroll>
+        <h2
+          className={sectionTitle}
+          style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}
+        >
+          Start Argentine Tango Today
+        </h2>
+
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <h3 className="mb-8">
+              Anyone can learn Argentine Tango in Helsinki.
+            </h3>
+
+            <p className="mb-6">
+              You don't need any previous dance experience to get started. Our
+              beginner-friendly tango classes are designed to help you learn
+              step by step with experienced Argentine tango teachers in a
+              relaxed and welcoming atmosphere.
+            </p>
+
+            <p className="mb-6">
+              Argentine Tango improves balance, musicality, posture and
+              connection with your partner while helping you meet new people and
+              become part of Helsinki's international tango community.
+            </p>
+
+            <ul className="space-y-4 mt-10">
+              <li>✓ No partner required</li>
+              <li>✓ Perfect for complete beginners</li>
+              <li>✓ Friendly international community</li>
+              <li>✓ Weekly tango classes all year round</li>
+            </ul>
+
+            <div className="mt-10 flex gap-4 flex-wrap">
+              <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
+                <Link
+                  to="/classes"
+                  className="
+              inline-flex items-center justify-center
+              w-full sm:w-auto
+              text-[1.6rem]
+              font-medium
+              px-8 md:px-12
+              h-[56px]
+              rounded-full
+              border border-foreground
+              text-foreground
+              hover:bg-foreground
+              hover:text-background
+              transition-colors
+            "
+                >
+                  Join a Class
+                </Link>
+
+                <InviteFriend />
+              </div>
+            </div>
+          </div>
+
+          <AppearOnScroll>
+            <img
+              src="/classes/g1.jpg"
+              alt="Beginner Argentine Tango class in Helsinki"
+              className="rounded-[32px] object-cover w-full"
+            />
+          </AppearOnScroll>
+        </div>
       </Section>
       {/* FAQ Section */}
       <Section>

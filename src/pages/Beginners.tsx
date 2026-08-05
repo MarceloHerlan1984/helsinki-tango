@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { BOOKING_SERVICES } from "@/config/booking";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
@@ -28,6 +29,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import PhotGallery from "@/components/PhotGallery";
+import BookingButton from "@/components/BookingButton";
 
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
@@ -912,8 +914,8 @@ export default function () {
               date: "Check Upcoming Dates",
               description:
                 "A relaxed introduction to Argentine Tango. Perfect if you're curious and want to experience your first lesson before enrolling in a course.",
-              price: "From €19",
-              link: "/events",
+              price: "From €15",
+              link: "/beginner-classes",
               button: "View Try Out Classes",
             },
             {
@@ -940,7 +942,7 @@ export default function () {
               description:
                 "Learn at your own pace with one-to-one coaching. Ideal for complete beginners, couples or anyone looking for personalised instruction.",
               price: "Book Anytime",
-              link: "/private-tango-lessons",
+              link: "/private-tango-lesson",
               button: "Book Private Lessons",
             },
           ].map((item) => (
@@ -1104,7 +1106,7 @@ export default function () {
 
             <div className="flex flex-col md:flex-row justify-center gap-6 mb-16">
               <a
-                href="/classes"
+                href="/beginner-classes"
                 className="
             inline-flex
             items-center
@@ -1126,31 +1128,32 @@ export default function () {
                 Join a Beginner Course
               </a>
 
-              <a
-                href="/events"
+              <BookingButton
+                service={BOOKING_SERVICES.tryOut}
+                title="Book a Try Out Class"
+                description="Complete the form below to reserve your place."
                 className="
-            inline-flex
-            items-center
-            justify-center
-            rounded-full
-            border
-            border-border
-            bg-transparent
-            px-10
-            py-5
-            text-[1.7rem]
-            font-medium
-            transition-all
-            duration-300
-            hover:bg-foreground
-            hover:text-background
-            hover:-translate-y-1
-          "
+    inline-flex
+    items-center
+    justify-center
+    rounded-full
+    border
+    border-border
+    bg-transparent
+    px-10
+    py-5
+    text-[1.7rem]
+    font-medium
+    transition-all
+    duration-300
+    hover:bg-foreground
+    hover:text-background
+    hover:-translate-y-1
+  "
               >
                 Book a Try Out Class
-              </a>
+              </BookingButton>
             </div>
-
             <div className="grid md:grid-cols-3 gap-10 border-t border-border pt-12">
               <div>
                 <p className="text-[3.4rem] font-semibold mb-2">25+</p>

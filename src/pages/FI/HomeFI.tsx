@@ -17,6 +17,7 @@ import milonga1 from "/classes/g8.jpg";
 import milonga2 from "/classes/g7.jpg";
 import milonga3 from "/classes/g4.jpg";
 import image from "/og-image.jpg";
+import FooterFI from "./FooterFI";
 
 const homeJsonLd = [
   {
@@ -748,6 +749,7 @@ export default function HomeFI() {
             </div>
           </AppearOnScroll>
         </div>
+        <FooterFI />
       </Section>
     </div>
   );
