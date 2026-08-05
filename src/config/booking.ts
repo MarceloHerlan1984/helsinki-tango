@@ -1,9 +1,12 @@
 /**
- * Centralized Tally booking form configuration.
- * Keep the form id / URL here only — never duplicate it in pages.
+ * Request Booking form
  */
-export const TALLY_FORM_ID = "pbXqDq";
-export const TALLY_FORM_URL = `https://tally.so/r/${TALLY_FORM_ID}`;
+export const REQUEST_BOOKING_FORM_URL = "https://tally.so/r/pbXqDq";
+
+/**
+ * Beginner Registration form
+ */
+export const BEGINNER_FORM_URL = "https://tally.so/r/q4qEb8";
 
 /** Service values must match the option labels in the Tally form. */
 export const BOOKING_SERVICES = {
@@ -12,27 +15,47 @@ export const BOOKING_SERVICES = {
   wedding: "Wedding Dance Choreography",
   corporate: "Corporate Event",
   other: "Other",
+
+  tryOut: "Argentine Tango Try Out",
+  beginnerCourse: "Beginner Course",
+  intensive: "Beginner Intensive",
 } as const;
 
 export type BookingService =
   (typeof BOOKING_SERVICES)[keyof typeof BOOKING_SERVICES];
 
-/**
- * Builds the embeddable Tally URL, passing the service as a URL parameter
- * (Tally prefills matching hidden fields / choice questions).
- */
-export const buildTallyEmbedUrl = (service?: BookingService) => {
+export const buildTallyEmbedUrl = (
+  service?: BookingService,
+  eventTitle?: string,
+  eventDate?: string,
+  eventTime?: string,
+  eventId?: string,
+  price?: string,
+) => {
+  const isBeginnerForm =
+    service === BOOKING_SERVICES.tryOut ||
+    service === BOOKING_SERVICES.beginnerCourse ||
+    service === BOOKING_SERVICES.intensive;
+
+  const baseUrl = isBeginnerForm ? BEGINNER_FORM_URL : REQUEST_BOOKING_FORM_URL;
+
   const params = new URLSearchParams({
     alignLeft: "1",
     hideTitle: "1",
     transparentBackground: "1",
     dynamicHeight: "1",
   });
+
   if (service) {
     params.set("service", service);
     params.set("interest", service);
   }
-  // Tally hidden fields expect spaces as %20 rather than +
-  const query = params.toString().replace(/\+/g, "%20");
-  return `${TALLY_FORM_URL}?${query}`;
+
+  if (eventTitle) params.set("event", eventTitle);
+  if (eventDate) params.set("date", eventDate);
+  if (eventTime) params.set("time", eventTime);
+  if (eventId) params.set("eventId", eventId);
+  if (price) params.set("price", price);
+
+  return `${baseUrl}?${params.toString().replace(/\+/g, "%20")}`;
 };
