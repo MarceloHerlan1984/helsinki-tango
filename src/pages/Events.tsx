@@ -182,11 +182,12 @@ const Events = () => {
 
             const renderCard = (e: EventCard) => (
               <Link key={e.id} to={e.href} className="group">
-                <div className="relative w-full aspect-[1.91/1]  overflow-hidden rounded-[var(--radius)] bg-black mb-6">
+                <div className="relative w-full aspect-[5/3.3]  overflow-hidden rounded-[var(--radius)] bg-black mb-6">
                   {e.image && (
                     <img
-                      src={e.image}
+                      src={`${e.image}`}
                       alt={e.title}
+                      loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                   )}

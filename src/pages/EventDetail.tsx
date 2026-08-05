@@ -201,7 +201,9 @@ const EventDetail = () => {
 
       // 2) Fallback to Supabase (only for legacy uuid-based links)
       const isUuid =
-        /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id);
+        /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(
+          id,
+        );
       if (!isUuid) {
         setEvent(null);
         setLoading(false);
@@ -384,7 +386,7 @@ const EventDetail = () => {
 
         {event.image && (
           <AppearOnScroll delay={200}>
-            <div className="w-full aspect-[1.91/1] overflow-hidden rounded-[var(--radius)] bg-muted">
+            <div className="w-full aspect-[5/3.3] overflow-hidden rounded-[var(--radius)] bg-muted">
               <img
                 src={event.image}
                 alt={event.title}
@@ -653,8 +655,8 @@ const EventDetail = () => {
                 >
                   <img
                     src={g.src}
-                    alt=""
-                    className="w-full h-full object-cover"
+                    alt={g.src}
+                    className="w-full h-full object-cover "
                   />
                 </div>
               ))}
