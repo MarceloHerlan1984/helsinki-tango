@@ -9,6 +9,7 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import RichText from "@/components/RichText";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
+import { BOOKING_SERVICES } from "@/config/booking";
 import {
   sanityClient,
   sanityEnabled,
@@ -19,6 +20,7 @@ import {
   type PortableTextBlocks,
 } from "@/lib/sanity";
 import EventActions from "@/components/EventActions";
+import BookingButton from "@/components/BookingButton";
 
 type EventRow = {
   id: string;
@@ -141,7 +143,11 @@ const EventDetail = () => {
               time: format(start, "HH:mm"),
               location: s.location ?? s.venue ?? null,
               image: s.coverImage
-                ? urlFor(s.coverImage).width(1600).fit("max").auto("format").url()
+                ? urlFor(s.coverImage)
+                    .width(1600)
+                    .fit("max")
+                    .auto("format")
+                    .url()
                 : null,
               price: null,
               early_bird_price: null,
@@ -165,7 +171,11 @@ const EventDetail = () => {
                   try {
                     return {
                       key: String(i),
-                      src: urlFor(g).width(1200).fit("max").auto("format").url(),
+                      src: urlFor(g)
+                        .width(1200)
+                        .fit("max")
+                        .auto("format")
+                        .url(),
                     };
                   } catch {
                     return null;
@@ -702,110 +712,25 @@ const EventDetail = () => {
 
       {/* Sign up */}
       <Section>
-        <div className="w-full max-w-[68rem] text-left">
-          <h2 className={sectionHeadingCls}>
-            {registrationUrl ? "Register" : "Sign up"}
-          </h2>
-          {registrationUrl ? (
-            <a
-              href={registrationUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block text-[1.6rem] font-medium h-[56px] leading-[56px] px-10 bg-foreground text-background rounded-full hover:opacity-90 transition-all"
-            >
-              {full ? "Sold out" : "Register"}
-            </a>
-          ) : (
-            <form onSubmit={onSubmit} className="space-y-5">
-              <input
-                type="text"
-                name="website"
-                tabIndex={-1}
-                autoComplete="off"
-                value={website}
-                onChange={(e) => setWebsite(e.target.value)}
-                aria-hidden="true"
-                style={{
-                  position: "absolute",
-                  left: "-10000px",
-                  width: 1,
-                  height: 1,
-                  opacity: 0,
-                }}
-              />
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <input
-                  className={inputCls}
-                  placeholder="First name *"
-                  value={form.first_name}
-                  onChange={(e) =>
-                    setForm({ ...form, first_name: e.target.value })
-                  }
-                  required
-                />
-                <input
-                  className={inputCls}
-                  placeholder="Last name *"
-                  value={form.last_name}
-                  onChange={(e) =>
-                    setForm({ ...form, last_name: e.target.value })
-                  }
-                  required
-                />
-              </div>
-              <input
-                className={inputCls}
-                type="email"
-                placeholder="Email *"
-                value={form.email}
-                onChange={(e) => setForm({ ...form, email: e.target.value })}
-                required
-              />
-              <input
-                className={inputCls}
-                placeholder="social media (optional)"
-                value={form.instagram}
-                onChange={(e) =>
-                  setForm({ ...form, instagram: e.target.value })
-                }
-              />
-              <textarea
-                className={`${inputCls} h-auto py-3`}
-                rows={4}
-                placeholder="Message (optional)"
-                value={form.message}
-                onChange={(e) => setForm({ ...form, message: e.target.value })}
-              />
+        <div className="w-full max-w-[68rem] rounded-[var(--radius)] border border-border p-8 bg-background">
+          <p className="text-[1.3rem] uppercase tracking-[0.25rem] text-muted-foreground mb-3">
+            Registration
+          </p>
 
-              <label className="flex items-start gap-3 text-[1.4rem] text-muted-foreground">
-                <input
-                  type="checkbox"
-                  checked={agreed}
-                  onChange={(e) => setAgreed(e.target.checked)}
-                  className="mt-1 w-5 h-5"
-                />
-                <span>
-                  I agree to the{" "}
-                  <Link to="/privacy" className="underline">
-                    Privacy Policy
-                  </Link>
-                  .
-                </span>
-              </label>
+          <h2 className="text-[3rem] font-semibold mb-4">{event.title}</h2>
 
-              <button
-                type="submit"
-                disabled={submitting || full}
-                className="w-full md:w-auto text-[1.6rem] font-medium h-[56px] px-10 bg-foreground text-background rounded-full hover:opacity-90 transition-all disabled:opacity-50"
-              >
-                {full
-                  ? "Fully booked"
-                  : submitting
-                    ? "Sending…"
-                    : "Reserve my spot"}
-              </button>
-            </form>
-          )}
+          <BookingButton
+            service={BOOKING_SERVICES.tryOut}
+            eventId={event.id}
+            eventTitle={event.title}
+            eventDate={event.date}
+            eventTime={event.time ?? undefined}
+            price={event.price?.toString()}
+            title="Event Registration"
+            description="Complete the registration form below to reserve your place."
+          >
+            Register Now
+          </BookingButton>
         </div>
       </Section>
 
