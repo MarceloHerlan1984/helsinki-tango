@@ -21,6 +21,8 @@ import {
 } from "@/lib/sanity";
 import EventActions from "@/components/EventActions";
 import BookingButton from "@/components/BookingButton";
+import SEO from "@/components/SEO";
+import image from "/og-image.jpg";
 
 type EventRow = {
   id: string;
@@ -190,7 +192,7 @@ const EventDetail = () => {
               status: s.status,
               endDate: s.endDate ?? null,
             });
-            document.title = `${s.title} — LI Space`;
+
             setLoading(false);
             return;
           }
@@ -215,7 +217,8 @@ const EventDetail = () => {
       ]);
       setEvent(ev as EventRow | null);
       if (typeof count === "number") setRegCount(count);
-      if (ev) document.title = `${(ev as EventRow).title} — LI Space`;
+      if (ev)
+        document.title = `${(ev as EventRow).title} — TANGO CLUB HELISNKI`;
       setLoading(false);
     })();
   }, [id]);
@@ -337,6 +340,53 @@ const EventDetail = () => {
     <div className="min-h-screen bg-background">
       <Header />
 
+      <SEO
+        title={`${event.title} | Tango Club Helsinki`}
+        description={
+          extras?.shortDescription ||
+          event.description ||
+          `Discover ${event.title} in Helsinki.`
+        }
+        image={event.image || undefined}
+        path={`/events/${id}`}
+        type="website"
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "Event",
+          name: event.title,
+          description:
+            extras?.shortDescription ||
+            event.description ||
+            `Discover ${event.title} in Helsinki.`,
+          startDate: new Date(event.date).toISOString(),
+          endDate: extras?.endDate
+            ? new Date(extras.endDate).toISOString()
+            : undefined,
+          eventStatus: "https://schema.org/EventScheduled",
+          eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+
+          location: {
+            "@type": "Place",
+            name: extras?.venue || event.location || "Tango Club Helsinki",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: extras?.address || undefined,
+              addressLocality: "Helsinki",
+              addressCountry: "FI",
+            },
+          },
+
+          organizer: {
+            "@type": "Organization",
+            name: "Tango Club Helsinki",
+            url: "https://www.tangoclubhelsinki.com",
+          },
+
+          image: event.image ? [event.image] : undefined,
+
+          url: `https://www.tangoclubhelsinki.com/events/${id}`,
+        }}
+      />
       {/* Hero */}
       <Section className="pt-20 md:pt-28">
         <div className="w-full text-left mb-12">

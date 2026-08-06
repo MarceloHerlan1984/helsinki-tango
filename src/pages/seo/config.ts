@@ -105,14 +105,7 @@ export const seoLandingPages: SEOLandingMeta[] = [
     metaDescription:
       "Tango Barre classes in Helsinki combine barre technique with tango-specific conditioning to improve posture, balance and musicality.",
   },
-  {
-    slug: "wedding-dance-helsinki",
-    title: "Wedding Dance Lessons in Helsinki",
-    subtitle: "Learn a beautiful first dance — tango or any style.",
-    seoTitle: "Wedding Dance Lessons Helsinki — First Dance Choreography",
-    metaDescription:
-      "Wedding dance lessons and first-dance choreography in Helsinki. Private sessions for couples in Argentine tango and other styles.",
-  },
+
   {
     slug: "corporate-tango-workshops-helsinki",
     title: "Corporate Tango Workshops in Helsinki",
@@ -132,8 +125,10 @@ export const seoLandingPages: SEOLandingMeta[] = [
   {
     slug: "alejandro-herlan",
     title: "Alejandro Herlan",
-    subtitle: "Argentine Tango Teacher, Performer & Founder of Tango Club Helsinki",
-    seoTitle: "Alejandro Herlan | Tango Teacher in Helsinki | Tango Club Helsinki",
+    subtitle:
+      "Argentine Tango Teacher, Performer & Founder of Tango Club Helsinki",
+    seoTitle:
+      "Alejandro Herlan | Tango Teacher in Helsinki | Tango Club Helsinki",
     metaDescription:
       "Meet Alejandro Herlan, Argentine Tango teacher from Buenos Aires and founder of Tango Club Helsinki. Private lessons, classes and workshops.",
   },

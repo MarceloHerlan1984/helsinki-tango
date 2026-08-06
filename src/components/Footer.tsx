@@ -116,7 +116,7 @@ const Footer = () => {
               Services
             </h3>
 
-            <Link to="/services" className={linkCls}>
+            <Link to="/wedding-dance-helsinki" className={linkCls}>
               Wedding Dance
             </Link>
 

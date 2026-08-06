@@ -476,13 +476,6 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
               )}
 
               <div className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-[1.2rem] uppercase tracking-[0.18em] text-muted-foreground">
-                {readingMinutes > 0 && (
-                  <span className="inline-flex items-center gap-2">
-                    <Clock size={14} />
-                    {readingMinutes} min read
-                  </span>
-                )}
-
                 {lastUpdated && (
                   <span className="inline-flex items-center gap-2">
                     <CalendarIcon size={14} />
@@ -498,6 +491,27 @@ export default function SEOLandingPage(props: SEOLandingPageProps) {
               </div>
             </div>
           </AppearOnScroll>
+          {sections.length > 0 && (
+            <section className="container py-24">
+              <div className="mx-auto max-w-[80rem] space-y-20">
+                {sections.map((section) => (
+                  <AppearOnScroll key={section.id ?? section.heading}>
+                    <article id={section.id}>
+                      <h2 className="mb-6 text-[3rem] font-serif">
+                        {section.heading}
+                      </h2>
+
+                      <div className="prose prose-lg max-w-none">
+                        {section.body}
+                      </div>
+
+                      {section.slot}
+                    </article>
+                  </AppearOnScroll>
+                ))}
+              </div>
+            </section>
+          )}
 
           <AppearOnScroll className="w-full ">
             {heroImage ? (

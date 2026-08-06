@@ -6,7 +6,7 @@ import privateTangoLessonsHelsinki from "./private-tango-lessons-helsinki";
 import neotangoHelsinki from "./neotango-helsinki";
 import milongaHelsinki from "./milonga-helsinki";
 import tangoBarreHelsinki from "./tango-barre-helsinki";
-import weddingDanceHelsinki from "./wedding-dance-helsinki";
+
 import corporateTangoWorkshopsHelsinki from "./corporate-tango-workshops-helsinki";
 import tangoFestivalHelsinki from "./tango-festival-helsinki";
 import alejandro from "./alejandro-herlan.tsx";
@@ -19,7 +19,7 @@ export const seoLandingContent: Record<string, SEOLandingContent> = {
   "neotango-helsinki": neotangoHelsinki,
   "milonga-helsinki": milongaHelsinki,
   "tango-barre-helsinki": tangoBarreHelsinki,
-  "wedding-dance-helsinki": weddingDanceHelsinki,
+
   "corporate-tango-workshops-helsinki": corporateTangoWorkshopsHelsinki,
   "tango-festival-helsinki": tangoFestivalHelsinki,
   "alejandro-herlan": alejandro,

@@ -71,6 +71,7 @@ const homeJsonLd = [
     url: "https://www.tangoclubhelsinki.com",
   },
 ];
+
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-4 border-b border-border text-left uppercase font-semibold";
 
