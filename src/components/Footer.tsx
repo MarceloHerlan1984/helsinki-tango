@@ -120,7 +120,7 @@ const Footer = () => {
               Wedding Dance
             </Link>
 
-            <Link to="/services" className={linkCls}>
+            <Link to="/corporate-entertainment-helsinki" className={linkCls}>
               Corporate Events
             </Link>
 

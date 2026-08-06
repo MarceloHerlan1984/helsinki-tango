@@ -13,11 +13,15 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import BookingButton from "@/components/BookingButton";
+import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
+import { defaultCls } from "@/lib/defaultCls";
 
 const services = [
   {
     id: "wedding",
     title: "Wedding Choreography",
+    link: "/wedding-dance-helsinki",
     description:
       "Create an unforgettable first dance with a choreography designed around your music and your story.",
     image: "/classes/g25.jpg",
@@ -25,6 +29,7 @@ const services = [
   {
     id: "corporate",
     title: "Corporate Events",
+    link: "/corporate-entertainment-helsinki",
     description:
       "Interactive tango experiences for companies, conferences and team-building events.",
     image: "/classes/g23.jpg",
@@ -32,6 +37,7 @@ const services = [
   {
     id: "private",
     title: "Private Lessons",
+    link: "/private-tango-lesson",
     description:
       "One-on-one coaching tailored to your goals, whether you're a beginner or an experienced dancer.",
     image: "/classes/g28.jpg",
@@ -39,6 +45,7 @@ const services = [
   {
     id: "group",
     title: "Group Lessons",
+    link: "/classes",
     description:
       "Learn and grow together in a friendly, social environment. Our group classes are designed for all levels, helping you build confidence, improve your technique, and enjoy the experience of dancing with different partners.",
     image: "/classes/g20.jpg",
@@ -169,20 +176,28 @@ export default function Services() {
                   >
                     {service.title}
                   </h2>
-
                   {active === index && (
                     <div className="mt-6 animate-in fade-in duration-500">
-                      <p className="max-w-[42rem] text-[1.7rem] leading-[1.7] text-white/85">
+                      <p className="max-w-[42rem] text-[1.7rem] leading-[1.7] text-white/85 mb-8">
                         {service.description}
                       </p>
 
-                      <BookingButton
-                        title="Book a Tango Service"
-                        description="Tell us what you're looking for and we'll recommend the best option for you."
-                        className="bg-foreground text-background border-foreground hover:bg-foreground/90 hover:text-background"
-                      >
-                        Book Now
-                      </BookingButton>
+                      <div className="flex gap-4">
+                        <BookingButton
+                          title="Book a Tango Service"
+                          description="Tell us what you're looking for and we'll recommend the best option for you."
+                          className="text-[1.6rem] bg-foreground text-background border-foreground hover:bg-foreground/90 hover:text-background"
+                        >
+                          Book Now
+                        </BookingButton>
+
+                        <Link
+                          to={service.link}
+                          className="inline-flex items-center justify-center text-[1.5rem] font-medium px-8 h-[50px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
+                        >
+                          More Info
+                        </Link>
+                      </div>
                     </div>
                   )}
                 </div>
@@ -211,14 +226,22 @@ export default function Services() {
                   <p className="text-[1.7rem] leading-[1.7] text-muted-foreground">
                     {service.description}
                   </p>
+                  <div className="flex flex-col sm:flex-row gap-4">
+                    <BookingButton
+                      title="Book a Tango Service"
+                      description="Tell us what you're looking for and we'll recommend the best option for you."
+                      className="w-full sm:w-auto text-[1.6rem] bg-foreground text-background border-foreground hover:bg-foreground/90 hover:text-background"
+                    >
+                      Book Now
+                    </BookingButton>
 
-                  <RentStudioDialog
-                    trigger={
-                      <button className="w-full sm:w-auto mt-6 inline-flex justify-center items-center text-[1.6rem] font-medium px-6 h-[50px] rounded-full border">
-                        Book now
-                      </button>
-                    }
-                  />
+                    <Link
+                      to={service.link}
+                      className="inline-flex justify-center items-center w-full sm:w-auto text-[1.5rem] font-medium px-8 h-[50px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
+                    >
+                      More Info
+                    </Link>
+                  </div>
                 </div>
               </div>
             ))}

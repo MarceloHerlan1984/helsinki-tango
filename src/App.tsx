@@ -31,6 +31,7 @@ import PrivateTangoLessons from "./pages/PrivateTangoLessons";
 import Beginners from "./pages/Beginners";
 import BeginnerClasses from "./pages/BeginnerClasses";
 import WeddingDance from "./pages/WeddingDance";
+import CorporateEntertainment from "./pages/CorporateEntertainment";
 
 const queryClient = new QueryClient();
 
@@ -67,10 +68,13 @@ const App = () => (
             <Route path="/beginners" element={<Beginners />} />
             <Route path="/beginner-classes" element={<BeginnerClasses />} />
             <Route path="/wedding-dance-helsinki" element={<WeddingDance />} />
-
             <Route
               path="/private-tango-lesson"
               element={<PrivateTangoLessons />}
+            />
+            <Route
+              path="/corporate-entertainment-helsinki"
+              element={<CorporateEntertainment />}
             />
             <Route
               path="/learn-argentine-tango"
