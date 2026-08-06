@@ -142,6 +142,9 @@ const Footer = () => {
             <Link to="/about" className={linkCls}>
               About Tango Club Helsinki
             </Link>
+            <Link to="/our-story" className={linkCls}>
+              Our History
+            </Link>
 
             <Link to="/gallery" className={linkCls}>
               Gallery
