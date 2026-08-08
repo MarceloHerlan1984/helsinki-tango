@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
+import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import { supabase } from "@/integrations/supabase/client";
@@ -86,6 +87,7 @@ const AdminLogin = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO title="Admin Login" description="Administration login for Tango Club Helsinki." path="/admin/login" noIndex />
       <Header />
       <Section className="pt-20 md:pt-28">
         <div className="w-full max-w-[48rem] text-left">

@@ -1,6 +1,7 @@
 import { useEffect, useState, useCallback, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
+import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import { supabase } from "@/integrations/supabase/client";
@@ -287,6 +288,7 @@ const AdminDashboard = () => {
   if (isAdmin === null) {
     return (
       <div className="min-h-screen bg-background">
+        <SEO title="Admin Dashboard" description="Administration dashboard for Tango Club Helsinki." path="/admin" noIndex />
         <Header />
         <Section className="pt-20"><p className="text-[1.6rem] text-muted-foreground w-full text-left">Loading…</p></Section>
       </div>
@@ -296,6 +298,7 @@ const AdminDashboard = () => {
   if (!isAdmin) {
     return (
       <div className="min-h-screen bg-background">
+        <SEO title="Admin Dashboard" description="Administration dashboard for Tango Club Helsinki." path="/admin" noIndex />
         <Header />
         <Section className="pt-20">
           <div className="w-full text-left max-w-[60rem]">
@@ -328,6 +331,7 @@ const AdminDashboard = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO title="Admin Dashboard" description="Administration dashboard for Tango Club Helsinki." path="/admin" noIndex />
       <Header />
 
       <Section className="pt-20 md:pt-28">
