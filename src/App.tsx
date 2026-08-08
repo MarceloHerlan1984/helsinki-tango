@@ -93,8 +93,6 @@ const App = () => (
               "private-tango-lessons-helsinki",
               "neotango-helsinki",
               "milonga-helsinki",
-              "tango-barre-helsinki",
-              "wedding-dance-helsinki",
               "corporate-tango-workshops-helsinki",
               "tango-festival-helsinki",
               "alejandro-herlan",
