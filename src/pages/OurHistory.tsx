@@ -11,7 +11,7 @@ function OurHistory() {
         <SEO
           title="About Tango Club Helsinki | Argentine Tango School in Helsinki"
           description="Discover Tango Club Helsinki, an Argentine tango school in Helsinki offering world-class teachers, classes, events and a welcoming community."
-          path="/about-tango-club-helsinki"
+          path="/our-story"
         />
 
         <Header />
