@@ -59,7 +59,7 @@ function CorporateEntertainment() {
               url: "https://www.tangoclubhelsinki.com/corporate-entertainment-helsinki",
             },
 
-            image: "https://www.tangoclubhelsinki.com/ogimage.png",
+            image: "https://www.tangoclubhelsinki.com/og-image.jpg",
           },
           {
             "@context": "https://schema.org",

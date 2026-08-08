@@ -24,7 +24,7 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": "https://www.tangoclubhelsinki.com/neotango-helsinki#service",
+    "@id": "https://www.tangoclubhelsinki.com/neotango#service",
 
     name: "Neotango Classes in Helsinki",
 
@@ -54,16 +54,16 @@ const jsonLd = [
       "@type": "Offer",
       availability: "https://schema.org/InStock",
       priceCurrency: "EUR",
-      url: "https://www.tangoclubhelsinki.com/neotango-helsinki",
+      url: "https://www.tangoclubhelsinki.com/neotango",
     },
 
-    image: "https://www.tangoclubhelsinki.com/ogimage.png",
+    image: "https://www.tangoclubhelsinki.com/og-image.jpg",
   },
 
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://www.tangoclubhelsinki.com/neotango-helsinki#breadcrumb",
+    "@id": "https://www.tangoclubhelsinki.com/neotango#breadcrumb",
 
     itemListElement: [
       {
@@ -76,7 +76,7 @@ const jsonLd = [
         "@type": "ListItem",
         position: 2,
         name: "Neotango",
-        item: "https://www.tangoclubhelsinki.com/neotango-helsinki",
+        item: "https://www.tangoclubhelsinki.com/neotango",
       },
     ],
   },
@@ -87,7 +87,7 @@ function Neotango() {
       <SEO
         title="Neotango Helsinki | Modern Argentine Tango Classes & Events"
         description="Discover Neotango in Helsinki. Learn modern Argentine tango with electronic music, creative movement, classes, workshops and social events."
-        path="/neotango-helsinki"
+        path="/neotango"
         jsonLd={jsonLd}
       />
       <Header />

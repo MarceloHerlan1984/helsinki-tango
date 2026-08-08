@@ -26,7 +26,7 @@ const homeJsonLd = [
     url: "https://www.tangoclubhelsinki.com",
     description:
       "Argentine tango school in Helsinki offering beginner and advanced tango classes, milongas, workshops, festivals and private lessons.",
-    image: "https://www.tangoclubhelsinki.com/ogimage.png",
+    image: "https://www.tangoclubhelsinki.com/og-image.jpg",
     email: "tangoclubhelsinki@gmail.com",
     address: {
       "@type": "PostalAddress",

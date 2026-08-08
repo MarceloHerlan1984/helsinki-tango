@@ -20,13 +20,13 @@ function WeddingDance() {
       <SEO
         title="Wedding Dance Lessons Helsinki | First Dance Choreography for Couples"
         description="Wedding dance lessons in Helsinki for couples. Learn your first dance with custom choreography. No experience needed. Book private lessons."
-        path="/wedding-dance-lessons-helsinki"
+        path="/wedding-dance-helsinki"
         jsonLd={[
           {
             "@context": "https://schema.org",
             "@type": "Service",
             "@id":
-              "https://www.tangoclubhelsinki.com/wedding-dance-lessons-helsinki#service",
+              "https://www.tangoclubhelsinki.com/wedding-dance-helsinki#service",
 
             name: "Wedding Dance Lessons in Helsinki",
 
@@ -35,7 +35,7 @@ function WeddingDance() {
             description:
               "Private wedding dance lessons in Helsinki for couples preparing their first dance. Personalized choreography for any song and any dance style. No previous dance experience required.",
 
-            url: "https://www.tangoclubhelsinki.com/wedding-dance-lessons-helsinki",
+            url: "https://www.tangoclubhelsinki.com/wedding-dance-helsinki",
 
             areaServed: {
               "@type": "City",
@@ -53,16 +53,16 @@ function WeddingDance() {
               "@type": "Offer",
               availability: "https://schema.org/InStock",
               priceCurrency: "EUR",
-              url: "https://www.tangoclubhelsinki.com/wedding-dance-lessons-helsinki",
+              url: "https://www.tangoclubhelsinki.com/wedding-dance-helsinki",
             },
 
-            image: "https://www.tangoclubhelsinki.com/ogimage.png",
+            image: "https://www.tangoclubhelsinki.com/og-image.jpg",
           },
           {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "@id":
-              "https://www.tangoclubhelsinki.com/wedding-dance-lessons-helsinki#breadcrumb",
+              "https://www.tangoclubhelsinki.com/wedding-dance-helsinki#breadcrumb",
 
             itemListElement: [
               {
@@ -75,7 +75,7 @@ function WeddingDance() {
                 "@type": "ListItem",
                 position: 2,
                 name: "Wedding Dance Lessons",
-                item: "https://www.tangoclubhelsinki.com/wedding-dance-lessons-helsinki",
+                item: "https://www.tangoclubhelsinki.com/wedding-dance-helsinki",
               },
             ],
           },

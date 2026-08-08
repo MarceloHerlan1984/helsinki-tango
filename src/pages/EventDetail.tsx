@@ -53,6 +53,7 @@ type SanityExtras = {
   mapsUrl?: string | null;
   facebookUrl?: string | null;
   websiteUrl?: string | null;
+  slug?: string | null;
   status?: SanityEvent["status"];
   endDate?: string | null;
 };
@@ -160,6 +161,7 @@ const EventDetail = () => {
             setRegistrationUrl(s.registrationUrl ?? null);
             setPriceLabel(s.price ?? null);
             setExtras({
+              slug: s.slug?.current ?? null,
               shortDescription: s.shortDescription ?? null,
               about: s.about,
               highlights: s.highlights,
@@ -336,6 +338,9 @@ const EventDetail = () => {
 
   const statusText = statusLabel(extras.status);
 
+  // Canonical always points at the slug URL, never a legacy Sanity/Supabase id.
+  const canonicalPath = `/events/${extras.slug ?? id}`;
+
   return (
     <div className="min-h-screen bg-background">
       <Header />
@@ -348,7 +353,7 @@ const EventDetail = () => {
           `Discover ${event.title} in Helsinki.`
         }
         image={event.image || undefined}
-        path={`/events/${id}`}
+        path={canonicalPath}
         type="website"
         jsonLd={{
           "@context": "https://schema.org",
@@ -384,7 +389,7 @@ const EventDetail = () => {
 
           image: event.image ? [event.image] : undefined,
 
-          url: `https://www.tangoclubhelsinki.com/events/${id}`,
+          url: `https://www.tangoclubhelsinki.com${canonicalPath}`,
         }}
       />
       {/* Hero */}

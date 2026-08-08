@@ -59,7 +59,7 @@ const jsonLd = [
       url: "https://www.tangoclubhelsinki.com/tango-barre-helsinki",
     },
 
-    image: "https://www.tangoclubhelsinki.com/ogimage.png",
+    image: "https://www.tangoclubhelsinki.com/og-image.jpg",
   },
 
   {
