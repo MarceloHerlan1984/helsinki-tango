@@ -2,11 +2,19 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
+import SEO from "@/components/SEO";
 
 export default function Registration() {
   return (
     <>
+      <SEO
+        title="Registration — Tango Club Helsinki"
+        description="Register for classes at Tango Club Helsinki."
+        path="/registration"
+        noIndex
+      />
       <Header />
+
 
       <Section className="py-20">
         <div className="mx-auto">
