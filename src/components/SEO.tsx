@@ -32,6 +32,10 @@ export default function SEO({
 
   const ldArray = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
+  // Only the English and Finnish homepages have true language equivalents.
+  const normalizedPath = path.replace(/\/+$/, "") || "/";
+  const hasAlternates = normalizedPath === "/" || normalizedPath === "/fi";
+
   const { pathname } = useLocation();
 
   useEffect(() => {
@@ -47,23 +51,16 @@ export default function SEO({
 
       <link rel="canonical" href={url} />
 
-      <link
-        rel="alternate"
-        hrefLang="en"
-        href="https://www.tangoclubhelsinki.com/"
-      />
+      {hasAlternates && (
+        <link rel="alternate" hrefLang="en" href={`${SITE_URL}/`} />
+      )}
+      {hasAlternates && (
+        <link rel="alternate" hrefLang="fi" href={`${SITE_URL}/fi`} />
+      )}
+      {hasAlternates && (
+        <link rel="alternate" hrefLang="x-default" href={`${SITE_URL}/`} />
+      )}
 
-      <link
-        rel="alternate"
-        hrefLang="fi"
-        href="https://www.tangoclubhelsinki.com/fi"
-      />
-
-      <link
-        rel="alternate"
-        hrefLang="x-default"
-        href="https://www.tangoclubhelsinki.com/"
-      />
 
       {/* Open Graph */}
       <meta property="og:title" content={title} />
