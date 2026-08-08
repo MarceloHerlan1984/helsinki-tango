@@ -1,11 +1,19 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { ArticleContent } from "@/components/ArticleComponents";
 
 const Privacy = () => {
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title="Privacy Policy — Tango Club Helsinki"
+        description="Privacy policy of Tango Club Helsinki."
+        path="/privacy"
+        noIndex
+      />
       <Header />
+
 
       <div className="box-content max-w-[80rem] px-6 md:px-[calc(18vw-10rem)] mx-auto mt-[4rem] mb-[8rem]">
         <header className="mb-[4rem] text-center">
