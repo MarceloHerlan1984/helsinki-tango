@@ -88,7 +88,12 @@ export default function SEO({
       <meta name="twitter:image" content={fullImage} />
 
       {/* Robots */}
-      <meta name="robots" content="index,follow,max-image-preview:large" />
+      <meta
+        name="robots"
+        content={
+          noIndex ? "noindex,nofollow" : "index,follow,max-image-preview:large"
+        }
+      />
 
       {/* Structured Data */}
       {ldArray.map((ld, i) => (
