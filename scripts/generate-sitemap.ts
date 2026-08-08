@@ -19,6 +19,10 @@ interface SitemapEntry {
   priority?: string;
 }
 
+// Only canonical, indexable, public pages belong here.
+// Excluded on purpose: /registration, /privacy, /terms, /admin*, 404
+// (noindex), /beginner-classes (canonical -> /beginners), and the SEO
+// landing slugs that have no content module yet (thin pages).
 const staticEntries: SitemapEntry[] = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
   { path: "/fi", changefreq: "weekly", priority: "1.0" },
@@ -33,25 +37,24 @@ const staticEntries: SitemapEntry[] = [
     priority: "0.9",
   },
   { path: "/about", changefreq: "monthly", priority: "0.6" },
+  { path: "/our-story", changefreq: "monthly", priority: "0.6" },
   { path: "/gallery", changefreq: "monthly", priority: "0.5" },
   { path: "/videos", changefreq: "monthly", priority: "0.5" },
   { path: "/contact", changefreq: "yearly", priority: "0.5" },
-  { path: "/registration", changefreq: "monthly", priority: "0.6" },
   { path: "/learn-argentine-tango", changefreq: "monthly", priority: "0.9" },
-  { path: "/privacy", changefreq: "yearly", priority: "0.2" },
-  { path: "/terms", changefreq: "yearly", priority: "0.2" },
-  // SEO landing pages
+  { path: "/beginners", changefreq: "monthly", priority: "0.8" },
+  { path: "/neotango", changefreq: "monthly", priority: "0.8" },
+  { path: "/private-tango-lesson", changefreq: "monthly", priority: "0.8" },
+  {
+    path: "/corporate-entertainment-helsinki",
+    changefreq: "monthly",
+    priority: "0.8",
+  },
+  // SEO landing pages (only those with real, publish-ready content)
   ...[
     "argentine-tango-helsinki",
-    "tango-classes-helsinki",
-    "beginner-tango-helsinki",
-    "private-tango-lessons-helsinki",
-    "neotango-helsinki",
-    "milonga-helsinki",
     "tango-barre-helsinki",
     "wedding-dance-helsinki",
-    "corporate-tango-workshops-helsinki",
-    "tango-festival-helsinki",
   ].map((slug) => ({
     path: `/${slug}`,
     changefreq: "monthly" as const,
