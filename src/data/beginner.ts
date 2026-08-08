@@ -110,3 +110,69 @@ export const beginnerFaq = [
       "Yes. Our Try Out Classes are the perfect way to experience Argentine Tango, meet the teachers and discover whether it's the right dance for you before committing to a full course.",
   },
 ];
+
+export const neotangoFaqs = [
+  {
+    question: "Do I need previous tango experience?",
+    answer:
+      "No. Our beginner Neotango classes are designed for complete beginners. If you already dance Argentine tango, you can also join our intermediate classes to explore more advanced concepts.",
+  },
+  {
+    question: "Do I need to bring a partner?",
+    answer:
+      "No partner is required. Many students join on their own, and we rotate partners during class whenever appropriate.",
+  },
+  {
+    question: "What music is danced at a Neolonga?",
+    answer:
+      "Neolongas feature electronic tango, alternative tango, ambient, trip-hop, world music and carefully selected contemporary music while maintaining the connection and improvisation of Argentine tango.",
+  },
+  {
+    question: "Can traditional tango dancers learn Neotango?",
+    answer:
+      "Absolutely. Many experienced Argentine tango dancers join Neotango to expand their musicality, creativity and improvisation while building on their existing tango skills.",
+  },
+  {
+    question: "Where are the classes held?",
+    answer:
+      "All weekly Neotango classes take place at Tango Club Helsinki, Kuortaneenkatu 13, Helsinki.",
+  },
+  {
+    question: "Can I attend Aurora Neotango Festival as a beginner?",
+    answer:
+      "Yes. Aurora Neotango Festival includes workshops for complete beginners as well as intermediate and advanced dancers, making it the perfect place to discover Neotango or deepen your existing skills.",
+  },
+];
+
+export const tangoBarreFaqs = [
+  {
+    question: "Do I need any dance experience?",
+    answer:
+      "Not at all. Tango Barre welcomes complete beginners as well as experienced dancers. Every exercise can be adapted to your level, allowing you to progress at your own pace.",
+  },
+  {
+    question: "Am I too old to start Tango Barre?",
+    answer:
+      "Absolutely not. Women of all ages are welcome. Tango Barre focuses on elegant movement, confidence and body awareness rather than athletic performance, making it suitable for every stage of life.",
+  },
+  {
+    question: "Do I need a partner?",
+    answer:
+      "No. Tango Barre is an individual class, so you don't need to bring a dance partner.",
+  },
+  {
+    question: "What should I wear?",
+    answer:
+      "Wear comfortable clothes that allow you to move freely. Dance shoes are welcome, but comfortable trainers or soft-soled shoes are perfectly fine for your first class.",
+  },
+  {
+    question: "Is Tango Barre only for tango dancers?",
+    answer:
+      "Not at all. Many students join without any tango experience. Tango Barre is also popular with tango dancers who want to improve posture, elegance, balance and musicality.",
+  },
+  {
+    question: "Can I try one class before joining?",
+    answer:
+      "Yes. You're welcome to book a Try Out Class and discover whether Tango Barre is the right fit for you before committing to regular classes.",
+  },
+];

@@ -131,14 +131,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.tangoclubhelsinki.com/events/neotango-intensive-course-5-hours</loc>
+    <lastmod>2026-08-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tangoclubhelsinki.com/events/aurora-neotango-fesival</loc>
     <lastmod>2026-07-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/events/helsinki-tango-encuentro</loc>
-    <lastmod>2026-07-28</lastmod>
+    <loc>https://www.tangoclubhelsinki.com/events/helsinki-tango-encuentro-4th-edition</loc>
+    <lastmod>2026-08-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

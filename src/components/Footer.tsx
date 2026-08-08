@@ -101,12 +101,16 @@ const Footer = () => {
               Private Lessons
             </Link>
 
-            <Link to="/milongas" className={linkCls}>
-              Milongas
+            <Link to="/neotango" className={linkCls}>
+              Neotango
+            </Link>
+
+            <Link to="/tango-barre-helsinki" className={linkCls}>
+              Tango Barre
             </Link>
 
             <Link to="/events" className={linkCls}>
-              Events
+              Workshops
             </Link>
           </div>
 
@@ -126,6 +130,9 @@ const Footer = () => {
 
             <Link to="/rent" className={linkCls}>
               Dance Studio Rental
+            </Link>
+            <Link to="/milongas" className={linkCls}>
+              Milongas
             </Link>
 
             <Link to="/contact" className={linkCls}>

@@ -11,7 +11,6 @@ import BookingButton from "@/components/BookingButton";
 interface FAQItem {
   question: string;
   answer: string;
-  action?: React.ReactNode;
 }
 
 interface FAQSectionProps {
