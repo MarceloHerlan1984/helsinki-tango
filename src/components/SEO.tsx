@@ -9,6 +9,7 @@ type SEOProps = {
   image?: string;
   type?: "website" | "article";
   jsonLd?: Record<string, any> | Record<string, any>[];
+  noIndex?: boolean;
 };
 
 const SITE_URL = "https://www.tangoclubhelsinki.com";
@@ -21,6 +22,7 @@ export default function SEO({
   image,
   type = "website",
   jsonLd,
+  noIndex = false,
 }: SEOProps) {
   const url = path.startsWith("http") ? path : `${SITE_URL}${path}`;
 
