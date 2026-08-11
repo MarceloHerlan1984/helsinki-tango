@@ -35,6 +35,7 @@ import CorporateEntertainment from "./pages/CorporateEntertainment";
 import OurHistory from "./pages/OurHistory";
 import Neotango from "./pages/Neotango";
 import TangoBarre from "./pages/TangoBarre";
+import StudionVuokraus from "./pages/FI/StudionVuokraus";
 
 const queryClient = new QueryClient();
 
@@ -71,6 +72,7 @@ const App = () => (
             <Route path="/beginners" element={<Beginners />} />
             <Route path="/beginner-classes" element={<BeginnerClasses />} />
             <Route path="/wedding-dance-helsinki" element={<WeddingDance />} />
+            <Route path="/fi/studion-vuokraus" element={<StudionVuokraus />} />
             <Route
               path="/private-tango-lesson"
               element={<PrivateTangoLessons />}
@@ -90,11 +92,7 @@ const App = () => (
               "argentine-tango-helsinki",
               "tango-classes-helsinki",
               "beginner-tango-helsinki",
-              "private-tango-lessons-helsinki",
-              "neotango-helsinki",
-              "milonga-helsinki",
-              "corporate-tango-workshops-helsinki",
-              "tango-festival-helsinki",
+
               "alejandro-herlan",
             ].map((slug) => (
               <Route

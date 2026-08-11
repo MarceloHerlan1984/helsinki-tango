@@ -1,0 +1,120 @@
+import type { StickyFeature } from "@/components/StickyFeatureShowcase";
+
+export const studioFeatures: StickyFeature[] = [
+  {
+    number: "01",
+    title: "84 m² avoin studio",
+    description:
+      "Tilava avoin lattiatila tanssitunneille, harjoitteluun, workshopeihin ja muihin liikuntaan ja tanssiin liittyviin toimintoihin.",
+    image: "/classes/g18.jpg",
+    imageAlt: "84 m² tanssistudio Tango Club Helsingissä",
+  },
+  {
+    number: "02",
+    title: "Ammattitason puulattia",
+    description:
+      "Ammattitason puulattia, joka tarjoaa miellyttävän alustan liikkumiseen ja säännölliseen tanssiharjoitteluun.",
+    image: "/heroRent2.jpg",
+    imageAlt: "Ammattitason puulattia Tango Club Helsingin tanssistudiossa",
+  },
+  {
+    number: "03",
+    title: "Suuret seinäpeilit",
+    description:
+      "Suuret seinäpeilit tarjoavat hyvän näkyvyyden harjoitteluun, opettamiseen, koreografioiden työstämiseen ja ryhmäharjoituksiin.",
+    image: "/classes/g17.jpg",
+    imageAlt: "Suuret peilit Tango Club Helsingin tanssistudiossa",
+  },
+  {
+    number: "04",
+    title: "Ohjelmoitava LED-valaistus",
+    description:
+      "Yhdeksän ohjelmoitavaa LED-valoa mahdollistavat erilaiset tunnelmat tanssitunneille, harjoituksiin ja luoviin projekteihin.",
+    image: "/classes/g14.jpg",
+    imageAlt: "Ohjelmoitava LED-valaistus Tango Club Helsingin studiossa",
+  },
+  {
+    number: "05",
+    title: "Oleskelutila & virvokkeet",
+    description:
+      "Studion käyttäjien käytössä on viihtyisä oleskelutila, jossa on kahvinkeitin, mikroaaltouuni ja jääkaappi.",
+    image: "/classes/g9.jpg",
+    imageAlt: "Oleskelutila Tango Club Helsingin tanssistudiossa",
+  },
+];
+
+export const faqs = [
+  {
+    question: "Kuinka paljon studion vuokraus maksaa?",
+    answer:
+      "Arkisin ryhmävuokrauksen hinta on 20 € tunnilta. Yksilöharjoittelun ja yksityistuntien hinta on 10 € tunnilta. Viikonloppuvarauksilla ja yksityistilaisuuksilla on eri hinnat. Ota yhteyttä ja pyydä tarjous.",
+  },
+  {
+    question: "Kuinka monta henkilöä studioon mahtuu?",
+    answer:
+      "Studio on kooltaan 84 m² ja siihen mahtuu eri kokoisia ryhmiä toiminnasta riippuen. Esimerkiksi paritanssi vaatii enemmän tilaa henkilöä kohden kuin soolotanssi tai muu liikunta. Jos suunnittelet tiettyä tuntia tai tapahtumaa, ota yhteyttä, niin autamme arvioimaan sopivan osallistujamäärän.",
+  },
+  {
+    question: "Voinko vuokrata studion viikoittaista tuntia varten?",
+    answer:
+      "Kyllä. Studio on käytettävissä myös säännöllisiin viikoittaisiin varauksiin. Kerro meille toivomasi päivä, kellonaika ja toiminnan tyyppi, niin tarkistamme saatavuuden ja voimme sopia järjestelyistä.",
+  },
+  {
+    question: "Voinko vuokrata studion yksityistunteja varten?",
+    answer:
+      "Kyllä. Yksilöharjoittelua ja yksityistunteja voi varata studion vapaiden vuokrausaikojen puitteissa. Yksilöharjoittelun hinta arkisin on 10 € tunnilta.",
+  },
+  {
+    question: "Voinko käyttää studiota valokuvaukseen tai videokuvaukseen?",
+    answer:
+      "Kyllä. Studiota voi käyttää valokuvaukseen, videokuvaukseen ja sisällöntuotantoon. Ohjelmoitava LED-valaistus, suuret peilit ja avoin 84 m² lattiatila sopivat monenlaisiin luoviin projekteihin. Ota yhteyttä, jos suunnittelet yksityistilaisuutta tai erityistuotantoa.",
+  },
+  {
+    question: "Voinko vuokrata studion viikonloppuisin?",
+    answer:
+      "Kyllä, viikonloppuvuokrauksia voi olla saatavilla aikataulun mukaan. Viikonloppuvarauksilla ja yksityistilaisuuksilla on eri hinnat. Ota yhteyttä ja pyydä saatavuus sekä tarjous.",
+  },
+  {
+    question: "Voinko peruuttaa varaukseni?",
+    answer:
+      "Kyllä. Varauksen voi peruuttaa maksutta viimeistään 24 tuntia ennen varattua aikaa. Alle 24 tuntia ennen varausta tehdyt peruutukset, mukaan lukien saman päivän peruutukset, veloitetaan kokonaisuudessaan.",
+  },
+  {
+    question: "Mitä varusteita studiossa on?",
+    answer:
+      "Studiossa on ammattitason puulattia, suuret seinäpeilit, ohjelmoitava LED-valaistus, viihtyisä oleskelutila, kahvinkeitin, mikroaaltouuni, jääkaappi, yksityinen suihku, hyvä ilmanvaihto sekä pieni määrä kuntosalivälineitä lämmittelyä varten.",
+  },
+  {
+    question: "Millaisia tanssikenkiä voin käyttää?",
+    answer:
+      "Tanssilattialla saa käyttää vain puhtaita sisäkenkiä tai sukkia. Ulkokenkien tai lattiaa naarmuttavien tai jälkiä jättävien jalkineiden käyttö ei ole sallittua.",
+  },
+  {
+    question: "Miten voin pyytää varausta?",
+    answer:
+      "Käytä tällä sivulla olevaa varauspyyntöpainiketta ja täytä lomakkeeseen toivomasi päivämäärä, kellonaika ja toiminnan tyyppi. Tarkistamme saatavuuden ja palaamme asiaan yksityiskohdista.",
+  },
+];
+
+export const studioGallery = [
+  {
+    src: "/heroRent.jpg",
+    alt: "Tanssistudio vuokralle Tango Club Helsingissä",
+  },
+  {
+    src: "/classes/g22.jpg",
+    alt: "Tanssitunti Tango Club Helsingin studiossa",
+  },
+  {
+    src: "/classes/g8.jpg",
+    alt: "Paritanssia Tango Club Helsingin tanssistudiossa",
+  },
+  {
+    src: "/classes/g11.jpg",
+    alt: "Tanssiharjoittelu Tango Club Helsingissä",
+  },
+  {
+    src: "/classes/g17.jpg",
+    alt: "Tanssijoita Tango Club Helsingin studiossa",
+  },
+];

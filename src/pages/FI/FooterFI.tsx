@@ -6,38 +6,31 @@ const linkCls =
 function FooterFI() {
   return (
     <footer className="border-t border-border mt-24">
-      <div className="max-w-[138rem] mx-auto px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1fr] gap-16 lg:gap-20 items-start">
+      <div className="max-w-[138rem] mx-auto px-6 py-14">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* BRAND */}
-          <div className="flex flex-col items-center lg:items-start">
-            <Link to="/">
+          <div className="flex flex-col gap-6 items-center lg:items-start">
+            <Link to="/fi">
               <img
                 src="/footerimage.png"
-                alt="Tango Club Helsinki"
-                className="w-52 h-auto"
+                alt="Tango Club Helsinki – argentiinalaisen tangon koulu Helsingissä"
+                className="w-60 h-auto"
               />
             </Link>
 
-            <div className="mt-8 text-center lg:text-left">
-              <h3 className="text-[2rem] font-semibold mb-4">
-                Tango Club Helsinki
-              </h3>
+            <p className="text-[1.5rem] leading-[1.8] text-muted-foreground text-center lg:text-left max-w-[30rem]">
+              Argentiinalaisen tangon tunteja, yksityistunteja, workshopeja,
+              milongoja ja kansainvälisiä tango-tapahtumia Helsingissä.
+            </p>
 
-              <p className="text-[1.5rem] leading-[1.9] text-muted-foreground">
-                Kuortaneenkatu 13B, 2nd Floor
-                <br />
-                00520 Helsinki, Finland
-              </p>
+            <p className="text-[1.4rem] leading-[1.8] text-muted-foreground text-center lg:text-left">
+              Kuortaneenkatu 13, 2. krs
+              <br />
+              00520 Helsinki, Suomi
+            </p>
 
-              <a
-                href="mailto:tangoclubhelsinki@gmail.com"
-                className="block mt-4 text-[1.5rem] text-muted-foreground hover:text-foreground transition-colors"
-              >
-                tangoclubhelsinki@gmail.com
-              </a>
-            </div>
-
-            <div className="flex items-center gap-5 mt-8">
+            {/* SOCIAL ICONS */}
+            <div className="flex items-center justify-center lg:justify-start gap-6">
               <a
                 href="https://www.instagram.com/neotangohelsinki/"
                 target="_blank"
@@ -80,7 +73,7 @@ function FooterFI() {
 
               <a
                 href="mailto:tangoclubhelsinki@gmail.com"
-                aria-label="Email"
+                aria-label="Sähköposti"
                 className="transition-all duration-300 hover:text-cyan-400 hover:scale-110"
               >
                 <Mail size={20} />
@@ -88,83 +81,102 @@ function FooterFI() {
             </div>
           </div>
 
-          {/* KURSSIT */}
-          <div className="flex flex-col items-center lg:items-start">
-            <h3 className="text-[1.2rem] uppercase tracking-[0.25em] text-muted-foreground mb-6">
-              Kurssit
+          {/* OPPI */}
+          <div className="flex flex-col gap-4 items-center lg:items-start">
+            <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
+              OPPI
             </h3>
 
-            <div className="flex flex-col space-y-5">
-              <Link to="/fi/tangokurssit" className={linkCls}>
-                Tangokurssit
-              </Link>
+            <Link to="/classes" className={linkCls}>
+              Tangotunnit
+            </Link>
 
-              <Link to="/fi/milongat" className={linkCls}>
-                Milongat
-              </Link>
+            <Link to="/beginner-classes" className={linkCls}>
+              Alkeistunnit
+            </Link>
 
-              <Link to="/fi/tapahtumat" className={linkCls}>
-                Tapahtumat
-              </Link>
+            <Link to="/private-tango-lesson" className={linkCls}>
+              Yksityistunnit
+            </Link>
 
-              <Link to="/fi/yksityistunnit" className={linkCls}>
-                Yksityistunnit
-              </Link>
-            </div>
+            <Link to="/neotango" className={linkCls}>
+              Neotango
+            </Link>
+
+            <Link to="/tango-barre-helsinki" className={linkCls}>
+              Tango Barre
+            </Link>
+
+            <Link to="/events" className={linkCls}>
+              Workshopit
+            </Link>
+          </div>
+
+          {/* PALVELUT */}
+          <div className="flex flex-col gap-4 items-center lg:items-start">
+            <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
+              PALVELUT
+            </h3>
+
+            <Link to="/wedding-dance-helsinki" className={linkCls}>
+              Häätanssi
+            </Link>
+
+            <Link to="/corporate-entertainment-helsinki" className={linkCls}>
+              Yritystilaisuudet
+            </Link>
+
+            <Link to="/rent" className={linkCls}>
+              Tanssistudion vuokraus
+            </Link>
+
+            <Link to="/milongas" className={linkCls}>
+              Milongat
+            </Link>
+
+            <Link to="/contact" className={linkCls}>
+              Yhteystiedot
+            </Link>
           </div>
 
           {/* TUTUSTU */}
-          <div className="flex flex-col items-center lg:items-start">
-            <h3 className="text-[1.2rem] uppercase tracking-[0.25em] text-muted-foreground mb-6">
-              Tutustu
+          <div className="flex flex-col gap-4 items-center lg:items-start">
+            <h3 className="text-[1.2rem] uppercase tracking-[0.2em] text-muted-foreground">
+              TUTUSTU
             </h3>
 
-            <div className="flex flex-col space-y-5">
-              <Link to="/fi/meista" className={linkCls}>
-                Meistä
-              </Link>
+            <Link to="/about" className={linkCls}>
+              Tango Club Helsinki
+            </Link>
 
-              <Link to="/fi/galleria" className={linkCls}>
-                Galleria
-              </Link>
+            <Link to="/our-story" className={linkCls}>
+              Historiamme
+            </Link>
 
-              <Link to="/fi/videot" className={linkCls}>
-                Videot
-              </Link>
+            <Link to="/gallery" className={linkCls}>
+              Galleria
+            </Link>
 
-              <Link to="/fi/palvelut" className={linkCls}>
-                Palvelut
-              </Link>
-            </div>
-          </div>
+            <Link to="/videos" className={linkCls}>
+              Videot
+            </Link>
 
-          {/* TIEDOT */}
-          <div className="flex flex-col items-center lg:items-start">
-            <h3 className="text-[1.2rem] uppercase tracking-[0.25em] text-muted-foreground mb-6">
-              Tiedot
-            </h3>
+            <Link to="/privacy" className={linkCls}>
+              Tietosuojaseloste
+            </Link>
 
-            <div className="flex flex-col space-y-5">
-              <Link to="/fi/yhteystiedot" className={linkCls}>
-                Yhteystiedot
-              </Link>
+            <Link to="/terms" className={linkCls}>
+              Käyttöehdot
+            </Link>
 
-              <Link to="/fi/studion-vuokraus" className={linkCls}>
-                Studion vuokraus
-              </Link>
-
-              <Link to="/fi/tietosuojakaytanto" className={linkCls}>
-                Tietosuojakäytäntö
-              </Link>
-
-              <Link to="/fi/kayttoehdot" className={linkCls}>
-                Käyttöehdot
-              </Link>
-            </div>
+            <Link to="/" className={linkCls}>
+              English
+            </Link>
           </div>
         </div>
 
-        <div className="border-t border-border mt-16 pt-8 text-center">
+        {/* COPYRIGHT */}
+        <div className="border-t border-border mt-12 pt-6 text-center">
           <p className="text-[1.3rem] text-muted-foreground">
             © {new Date().getFullYear()} Tango Club Helsinki. Kaikki oikeudet
             pidätetään.

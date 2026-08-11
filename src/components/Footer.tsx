@@ -153,6 +153,10 @@ const Footer = () => {
               Our History
             </Link>
 
+            <Link to="/alejandro-herlan" className={linkCls}>
+              Alejandro Herlan
+            </Link>
+
             <Link to="/gallery" className={linkCls}>
               Gallery
             </Link>

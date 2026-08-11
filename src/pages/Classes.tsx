@@ -111,27 +111,6 @@ const Classes = () => {
         </AppearOnScroll>
       </Section>
 
-      <Section>
-        <h2 className={sectionTitle}>Why Learn Argentine Tango?</h2>
-        <p className="max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
-          Argentine Tango is much more than a dance. Born in the neighborhoods
-          of Buenos Aires, it is a unique form of communication built on
-          connection, musicality and improvisation. Rather than memorising long
-          choreographies, tango teaches you to listen, adapt and move naturally
-          with another person, making every dance different and every embrace a
-          new conversation.
-        </p>
-        <br />
-        <p className="max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
-          Learning Argentine Tango also provides benefits that go far beyond the
-          dance floor. It improves coordination, confidence and concentration
-          while encouraging mindfulness and genuine human connection. Many
-          people join simply looking for a new hobby, but soon discover an
-          international community where friendships are formed through music,
-          movement and shared experiences.
-        </p>
-      </Section>
-
       {/* Calendar */}
       {/* Weekly Schedule */}
 
@@ -391,6 +370,27 @@ const Classes = () => {
             </Link>
           </div>
         </AppearOnScroll>
+      </Section>
+
+      <Section>
+        <h2 className={sectionTitle}>Why Learn Argentine Tango?</h2>
+        <p className="max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
+          Argentine Tango is much more than a dance. Born in the neighborhoods
+          of Buenos Aires, it is a unique form of communication built on
+          connection, musicality and improvisation. Rather than memorising long
+          choreographies, tango teaches you to listen, adapt and move naturally
+          with another person, making every dance different and every embrace a
+          new conversation.
+        </p>
+        <br />
+        <p className="max-w-[80rem] text-[1.8rem] leading-[1.9] text-muted-foreground">
+          Learning Argentine Tango also provides benefits that go far beyond the
+          dance floor. It improves coordination, confidence and concentration
+          while encouraging mindfulness and genuine human connection. Many
+          people join simply looking for a new hobby, but soon discover an
+          international community where friendships are formed through music,
+          movement and shared experiences.
+        </p>
       </Section>
 
       <Section className="pt-20">
