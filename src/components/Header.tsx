@@ -15,7 +15,7 @@ const navLinks = [
   { to: "/beginners", label: "Beginners" },
   { to: "/private-tango-lesson", label: "Private Lessons" },
   { to: "/milongas", label: "Milongas" },
-  { to: "/events", label: "Workshops" },
+  { to: "/events", label: "Events" },
   { to: "/neotango", label: "Neotango" },
   { to: "/tango-barre-helsinki", label: "Tango Barre" },
   { to: "/services", label: "More Services" },

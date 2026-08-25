@@ -110,7 +110,7 @@ const Footer = () => {
             </Link>
 
             <Link to="/events" className={linkCls}>
-              Workshops
+              Events
             </Link>
           </div>
 
