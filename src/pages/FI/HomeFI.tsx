@@ -16,6 +16,8 @@ import milonga3 from "/classes/g4.jpg";
 import image from "/og-image.jpg";
 import FooterFI from "./FooterFI";
 import Img from "@/components/Img";
+import LazyVideo from "@/components/LazyVideo";
+
 
 const homeJsonLd = [
   {
