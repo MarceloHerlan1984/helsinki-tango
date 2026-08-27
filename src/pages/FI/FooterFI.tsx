@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Youtube, Music2, Mail } from "lucide-react";
+import Img from "@/components/Img";
 const linkCls =
   "text-[1.4rem] inline-block [transition:background-position_600ms_cubic-bezier(0.45,0,0.55,1)] bg-current [background-image:linear-gradient(90deg,rgba(203,48,223,0.5)_0%,rgba(254,44,85,0.5)_46%,hsl(var(--foreground))_54%,hsl(var(--foreground))_100%)] bg-[length:220%_100%] bg-[position:100%_0] bg-clip-text text-transparent hover:bg-[position:0%_0]";
 
@@ -11,10 +12,12 @@ function FooterFI() {
           {/* BRAND */}
           <div className="flex flex-col gap-6 items-center lg:items-start">
             <Link to="/fi">
-              <img
+              <Img
+                loading="lazy"
                 src="/footerimage.png"
                 alt="Tango Club Helsinki – argentiinalaisen tangon koulu Helsingissä"
                 className="w-60 h-auto"
+                sizes="150px"
               />
             </Link>
 
@@ -87,27 +90,27 @@ function FooterFI() {
               OPPI
             </h3>
 
-            <Link to="/classes" className={linkCls}>
+            <Link to="/fi/tunnit" className={linkCls}>
               Tangotunnit
             </Link>
 
-            <Link to="/beginner-classes" className={linkCls}>
+            <Link to="/fi/alkeiskurssit" className={linkCls}>
               Alkeistunnit
             </Link>
 
-            <Link to="/private-tango-lesson" className={linkCls}>
+            <Link to="/fi/yksityistunnit" className={linkCls}>
               Yksityistunnit
             </Link>
 
-            <Link to="/neotango" className={linkCls}>
+            <Link to="/fi/neotango" className={linkCls}>
               Neotango
             </Link>
 
-            <Link to="/tango-barre-helsinki" className={linkCls}>
+            <Link to="/fi/tango-barre" className={linkCls}>
               Tango Barre
             </Link>
 
-            <Link to="/events" className={linkCls}>
+            <Link to="/fi/tapahtumat" className={linkCls}>
               Workshopit
             </Link>
           </div>
@@ -118,23 +121,23 @@ function FooterFI() {
               PALVELUT
             </h3>
 
-            <Link to="/wedding-dance-helsinki" className={linkCls}>
+            <Link to="/fi/haatanssi" className={linkCls}>
               Häätanssi
             </Link>
 
-            <Link to="/corporate-entertainment-helsinki" className={linkCls}>
+            <Link to="/fi/yritystilaisuudet" className={linkCls}>
               Yritystilaisuudet
             </Link>
 
-            <Link to="/rent" className={linkCls}>
+            <Link to="/fi/studion-vuokraus" className={linkCls}>
               Tanssistudion vuokraus
             </Link>
 
-            <Link to="/milongas" className={linkCls}>
+            <Link to="/fi/milongat" className={linkCls}>
               Milongat
             </Link>
 
-            <Link to="/contact" className={linkCls}>
+            <Link to="/fi/yhteystiedot" className={linkCls}>
               Yhteystiedot
             </Link>
           </div>
@@ -145,27 +148,27 @@ function FooterFI() {
               TUTUSTU
             </h3>
 
-            <Link to="/about" className={linkCls}>
+            <Link to="/fi/tietoa-meista" className={linkCls}>
               Tango Club Helsinki
             </Link>
 
-            <Link to="/our-story" className={linkCls}>
+            <Link to="/fi/historiamme" className={linkCls}>
               Historiamme
             </Link>
 
-            <Link to="/gallery" className={linkCls}>
+            <Link to="/fi/galleria" className={linkCls}>
               Galleria
             </Link>
 
-            <Link to="/videos" className={linkCls}>
+            <Link to="/fi/videot" className={linkCls}>
               Videot
             </Link>
 
-            <Link to="/privacy" className={linkCls}>
+            <Link to="/fi/tietosuojaseloste" className={linkCls}>
               Tietosuojaseloste
             </Link>
 
-            <Link to="/terms" className={linkCls}>
+            <Link to="/fi/kayttoehdot" className={linkCls}>
               Käyttöehdot
             </Link>
 

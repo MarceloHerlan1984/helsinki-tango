@@ -159,6 +159,37 @@ All colors MUST be HSL.
     @apply border-border;
   }
 
+  /*
+   * El finés forma palabras compuestas larguísimas ("Opetusmenetelmämme" mide
+   * 389px a 36px de fuente). Sin esto, un titular así no puede partirse y
+   * desborda el viewport en móvil, arrastrando scroll horizontal a toda la
+   * página. En inglés no pasa porque los titulares llevan espacios.
+   */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    overflow-wrap: break-word;
+  }
+
+  /*
+   * En finés hace falta `anywhere`, no `break-word`: sólo `anywhere` reduce el
+   * ancho mínimo intrínseco del elemento. Estos titulares son flex items y se
+   * dimensionan por min-content, así que con `break-word` seguirían midiendo lo
+   * que mide la palabra entera. Va junto a `hyphens: auto` para que el corte
+   * salga con guion y siga las reglas silábicas del finés (SEO.tsx pone lang="fi").
+   * Acotado a :lang(fi) para no alterar el layout del sitio en inglés.
+   */
+  :lang(fi) h1,
+  :lang(fi) h2,
+  :lang(fi) h3,
+  :lang(fi) h4 {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+
   body {
     @apply bg-background text-foreground;
     font-size: 1.8rem;

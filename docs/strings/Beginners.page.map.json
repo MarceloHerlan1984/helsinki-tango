@@ -1,0 +1,1554 @@
+{
+  "source": "src/pages/Beginners.tsx",
+  "count": 210,
+  "warnings": [
+    "Beginners.tsx:87:21 frase partida — los items 9 y 10 son una sola oración",
+    "Beginners.tsx:88:21 frase partida — los items 10 y 11 son una sola oración",
+    "Beginners.tsx:89:21 frase partida — los items 11 y 12 son una sola oración",
+    "Beginners.tsx:416:48 frase partida — los items 57 y 58 son una sola oración",
+    "Beginners.tsx:416:64 frase partida — los items 58 y 59 son una sola oración",
+    "Beginners.tsx:1083:15 frase partida — los items 200 y 201 son una sola oración"
+  ],
+  "entries": [
+    {
+      "n": 1,
+      "kind": "prop",
+      "key": "name",
+      "start": 1000,
+      "end": 1044,
+      "raw": "Beginner Argentine Tango Classes in Helsinki"
+    },
+    {
+      "n": 2,
+      "kind": "prop",
+      "key": "description",
+      "start": 1067,
+      "end": 1253,
+      "raw": "Beginner Argentine Tango classes in Helsinki for complete beginners. Learn the fundamentals of tango through try out classes, structured courses, intensive workshops and private lessons."
+    },
+    {
+      "n": 3,
+      "kind": "prop",
+      "key": "name",
+      "start": 1310,
+      "end": 1329,
+      "raw": "Tango Club Helsinki"
+    },
+    {
+      "n": 4,
+      "kind": "attr",
+      "key": "title",
+      "start": 1694,
+      "end": 1748,
+      "raw": "Argentine Tango for Beginners in Helsinki | Tango Club"
+    },
+    {
+      "n": 5,
+      "kind": "attr",
+      "key": "description",
+      "start": 1771,
+      "end": 1917,
+      "raw": "Start Argentine Tango in Helsinki with beginner courses, Try Out classes, monthly intensives and private lessons. No partner or experience needed."
+    },
+    {
+      "n": 6,
+      "kind": "text",
+      "start": 2262,
+      "end": 2300,
+      "raw": "Argentine Tango · Beginners · Helsinki"
+    },
+    {
+      "n": 7,
+      "kind": "text",
+      "start": 2512,
+      "end": 2558,
+      "raw": "Learn Argentine Tango from Scratch in Helsinki"
+    },
+    {
+      "n": 8,
+      "kind": "text",
+      "start": 2736,
+      "end": 3155,
+      "raw": "Thinking about trying Argentine Tango for the first time? You're\n              in the right place. At Tango Club Helsinki, we make learning easy,\n              welcoming and enjoyable for complete beginners. Whether you're\n              looking for a new hobby, a creative challenge or a way to meet new\n              people, our beginner programs will guide you step by step from\n              your very first embrace."
+    },
+    {
+      "n": 9,
+      "kind": "text",
+      "start": 3354,
+      "end": 3375,
+      "raw": "✓ No partner required"
+    },
+    {
+      "n": 10,
+      "kind": "text",
+      "start": 3403,
+      "end": 3427,
+      "raw": "✓ No previous experience"
+    },
+    {
+      "n": 11,
+      "kind": "text",
+      "start": 3455,
+      "end": 3475,
+      "raw": "✓ Classes in English"
+    },
+    {
+      "n": 12,
+      "kind": "text",
+      "start": 3503,
+      "end": 3537,
+      "raw": "✓ Friendly international community"
+    },
+    {
+      "n": 13,
+      "kind": "attr",
+      "key": "alt",
+      "start": 3782,
+      "end": 3839,
+      "raw": "Beginners learning Argentine Tango at Tango Club Helsinki"
+    },
+    {
+      "n": 14,
+      "kind": "text",
+      "start": 4121,
+      "end": 4150,
+      "raw": "Everyone Starts as a Beginner"
+    },
+    {
+      "n": 15,
+      "kind": "text",
+      "start": 4255,
+      "end": 4654,
+      "raw": "Walking into your first Argentine Tango class can feel exciting, but\n          also a little intimidating. Many people believe they need rhythm,\n          previous dance experience or even a partner before they can start. In\n          reality, none of those things are necessary. Every experienced tango\n          dancer once stood exactly where you are now, taking their very first\n          steps."
+    },
+    {
+      "n": 16,
+      "kind": "text",
+      "start": 4783,
+      "end": 5218,
+      "raw": "At Tango Club Helsinki, our beginner classes are designed specifically\n          for people who have never danced Argentine Tango before. We teach at a\n          relaxed pace, focusing on the foundations that make tango feel natural\n          and enjoyable. Instead of memorising complicated figures, you'll learn\n          how to walk with confidence, connect with another person and\n          understand the music one step at a time."
+    },
+    {
+      "n": 17,
+      "kind": "text",
+      "start": 5347,
+      "end": 5780,
+      "raw": "There is no pressure to perform and no expectation that you'll get\n          everything right immediately. Learning tango is a journey, and every\n          class is an opportunity to discover something new while enjoying the\n          process. Many of our students arrive simply looking for a new hobby\n          and leave having found a welcoming international community where\n          learning, music and friendship come together."
+    },
+    {
+      "n": 18,
+      "kind": "text",
+      "start": 5864,
+      "end": 5902,
+      "raw": "What Makes Argentine Tango So Special?"
+    },
+    {
+      "n": 19,
+      "kind": "text",
+      "start": 6007,
+      "end": 6348,
+      "raw": "Argentine Tango is unlike any other dance. Rather than following fixed\n          choreographies, every dance is created in the moment through\n          improvisation, musicality and connection. Each embrace becomes a\n          silent conversation where two people interpret the music together,\n          making every tango completely unique."
+    },
+    {
+      "n": 20,
+      "kind": "text",
+      "start": 6477,
+      "end": 6826,
+      "raw": "Born in Buenos Aires more than a century ago, Argentine Tango has\n          evolved into a worldwide social dance enjoyed by people of all ages\n          and backgrounds. Today, millions of dancers meet every week in tango\n          clubs, festivals and milongas across the globe, sharing music, culture\n          and human connection through dance."
+    },
+    {
+      "n": 21,
+      "kind": "text",
+      "start": 6955,
+      "end": 7365,
+      "raw": "One of the most beautiful aspects of Argentine Tango is that it\n          doesn't require athletic ability or previous dance experience. The\n          focus is not on performing impressive movements, but on developing\n          balance, posture, communication and the ability to listen—to your\n          partner and to the music. As your confidence grows, so does your\n          freedom to improvise naturally."
+    },
+    {
+      "n": 22,
+      "kind": "text",
+      "start": 7494,
+      "end": 7880,
+      "raw": "Every lesson builds practical skills that stay with you for years. You\n          learn to move comfortably with another person, understand the\n          structure of tango music and enjoy social dancing in a relaxed\n          atmosphere. For many people, tango becomes much more than a hobby—it\n          becomes a lifelong passion and a gateway to an international\n          community."
+    },
+    {
+      "n": 23,
+      "kind": "attr",
+      "key": "alt",
+      "start": 8043,
+      "end": 8100,
+      "raw": "Beginners learning Argentine Tango at Tango Club Helsinki"
+    },
+    {
+      "n": 24,
+      "kind": "text",
+      "start": 8393,
+      "end": 8439,
+      "raw": "Why Thousands of People Choose Argentine Tango"
+    },
+    {
+      "n": 25,
+      "kind": "text",
+      "start": 8619,
+      "end": 8643,
+      "raw": "Genuine Human Connection"
+    },
+    {
+      "n": 26,
+      "kind": "text",
+      "start": 8754,
+      "end": 8865,
+      "raw": "Tango is danced together, creating a unique connection through\n              movement, trust and communication."
+    },
+    {
+      "n": 27,
+      "kind": "text",
+      "start": 8991,
+      "end": 9016,
+      "raw": "A Complete Mental Workout"
+    },
+    {
+      "n": 28,
+      "kind": "text",
+      "start": 9127,
+      "end": 9236,
+      "raw": "Improve concentration, memory and coordination while learning\n              something creative and enjoyable."
+    },
+    {
+      "n": 29,
+      "kind": "text",
+      "start": 9362,
+      "end": 9388,
+      "raw": "An International Community"
+    },
+    {
+      "n": 30,
+      "kind": "text",
+      "start": 9499,
+      "end": 9625,
+      "raw": "Tango connects people all over the world. Dance in Helsinki today\n              and in Buenos Aires, Berlin or Tokyo tomorrow."
+    },
+    {
+      "n": 31,
+      "kind": "text",
+      "start": 9736,
+      "end": 9751,
+      "raw": "Beautiful Music"
+    },
+    {
+      "n": 32,
+      "kind": "text",
+      "start": 9849,
+      "end": 9970,
+      "raw": "Discover the timeless orchestras of the Golden Age alongside\n              modern interpretations and contemporary tango."
+    },
+    {
+      "n": 33,
+      "kind": "text",
+      "start": 10096,
+      "end": 10117,
+      "raw": "Suitable for Everyone"
+    },
+    {
+      "n": 34,
+      "kind": "text",
+      "start": 10228,
+      "end": 10346,
+      "raw": "No matter your age or previous experience, Argentine Tango can be\n              learned step by step at your own pace."
+    },
+    {
+      "n": 35,
+      "kind": "text",
+      "start": 10457,
+      "end": 10473,
+      "raw": "A Skill for Life"
+    },
+    {
+      "n": 36,
+      "kind": "text",
+      "start": 10571,
+      "end": 10710,
+      "raw": "Unlike many hobbies, tango is something you can continue enjoying\n              for decades while constantly discovering new possibilities."
+    },
+    {
+      "n": 37,
+      "kind": "text",
+      "start": 10830,
+      "end": 10859,
+      "raw": "Find the Perfect Way to Start"
+    },
+    {
+      "n": 38,
+      "kind": "text",
+      "start": 10970,
+      "end": 11336,
+      "raw": "Everyone begins their tango journey differently. Some people prefer\n          trying a single class before committing to a course, while others\n          enjoy learning intensively over a weekend or receiving individual\n          guidance through private lessons. Whatever your learning style, you'll\n          find a beginner-friendly option at Tango Club Helsinki."
+    },
+    {
+      "n": 39,
+      "kind": "text",
+      "start": 12075,
+      "end": 12120,
+      "raw": "What Should You Expect from Your First Class?"
+    },
+    {
+      "n": 40,
+      "kind": "text",
+      "start": 12240,
+      "end": 12592,
+      "raw": "Starting something new can feel intimidating, but your first Argentine\n          Tango class is designed to be relaxed, welcoming and enjoyable. There\n          is no pressure to perform, no choreography to memorise and no\n          expectation that you'll already know how to dance. We simply help you\n          discover the fundamentals step by step."
+    },
+    {
+      "n": 41,
+      "kind": "prop",
+      "key": "title",
+      "start": 12735,
+      "end": 12752,
+      "raw": "Meet Your Teacher"
+    },
+    {
+      "n": 42,
+      "kind": "prop",
+      "key": "description",
+      "start": 12799,
+      "end": 12910,
+      "raw": "We'll welcome you to the studio, introduce the class and explain how everything works before the lesson begins."
+    },
+    {
+      "n": 43,
+      "kind": "prop",
+      "key": "title",
+      "start": 12990,
+      "end": 13012,
+      "raw": "Learn the Fundamentals"
+    },
+    {
+      "n": 44,
+      "kind": "prop",
+      "key": "description",
+      "start": 13059,
+      "end": 13163,
+      "raw": "You'll discover posture, balance, walking and the embrace, the essential foundations of Argentine Tango."
+    },
+    {
+      "n": 45,
+      "kind": "prop",
+      "key": "title",
+      "start": 13243,
+      "end": 13264,
+      "raw": "Dance with Confidence"
+    },
+    {
+      "n": 46,
+      "kind": "prop",
+      "key": "description",
+      "start": 13311,
+      "end": 13418,
+      "raw": "Throughout the lesson you'll practise simple exercises designed to help you feel comfortable and connected."
+    },
+    {
+      "n": 47,
+      "kind": "prop",
+      "key": "title",
+      "start": 13498,
+      "end": 13518,
+      "raw": "Enjoy the Experience"
+    },
+    {
+      "n": 48,
+      "kind": "prop",
+      "key": "description",
+      "start": 13565,
+      "end": 13683,
+      "raw": "By the end of your first class you'll already understand why millions of people around the world love Argentine Tango."
+    },
+    {
+      "n": 49,
+      "kind": "text",
+      "start": 13889,
+      "end": 13893,
+      "raw": "Step"
+    },
+    {
+      "n": 50,
+      "kind": "attr",
+      "key": "alt",
+      "start": 14348,
+      "end": 14405,
+      "raw": "Beginners learning Argentine Tango at Tango Club Helsinki"
+    },
+    {
+      "n": 51,
+      "kind": "text",
+      "start": 14865,
+      "end": 14899,
+      "raw": "Questions Before Your First Class?"
+    },
+    {
+      "n": 52,
+      "kind": "text",
+      "start": 15026,
+      "end": 15208,
+      "raw": "Find answers to the most common questions about our tango classes,\n            beginner courses, private lessons, milongas, and how to get started\n            at Tango Club Helsinki."
+    },
+    {
+      "n": 53,
+      "kind": "text",
+      "start": 16326,
+      "end": 16347,
+      "raw": "Still have questions?"
+    },
+    {
+      "n": 54,
+      "kind": "text",
+      "start": 16458,
+      "end": 16620,
+      "raw": "We're happy to help! Send us a message by email or reach out on\n            Instagram, Facebook, or TikTok. We'll get back to you as soon as\n            possible."
+    },
+    {
+      "n": 55,
+      "kind": "text",
+      "start": 16853,
+      "end": 16863,
+      "raw": "Contact Us"
+    },
+    {
+      "n": 56,
+      "kind": "text",
+      "start": 16965,
+      "end": 16997,
+      "raw": "Argentine Tango vs Finnish Tango"
+    },
+    {
+      "n": 57,
+      "kind": "text",
+      "start": 17108,
+      "end": 17136,
+      "raw": "Although they share the word"
+    },
+    {
+      "n": 58,
+      "kind": "text",
+      "start": 17145,
+      "end": 17152,
+      "raw": "\"tango\""
+    },
+    {
+      "n": 59,
+      "kind": "text",
+      "start": 17161,
+      "end": 17412,
+      "raw": ", Argentine Tango\n          and Finnish Tango are two distinct dance traditions with different\n          histories, music and styles of movement. Both are beautiful social\n          dances, but they offer very different experiences on the dance floor."
+    },
+    {
+      "n": 60,
+      "kind": "text",
+      "start": 17718,
+      "end": 17725,
+      "raw": "Feature"
+    },
+    {
+      "n": 61,
+      "kind": "text",
+      "start": 17814,
+      "end": 17829,
+      "raw": "Argentine Tango"
+    },
+    {
+      "n": 62,
+      "kind": "text",
+      "start": 17935,
+      "end": 17948,
+      "raw": "Finnish Tango"
+    },
+    {
+      "n": 63,
+      "kind": "text",
+      "start": 18161,
+      "end": 18167,
+      "raw": "Origin"
+    },
+    {
+      "n": 64,
+      "kind": "text",
+      "start": 18250,
+      "end": 18275,
+      "raw": "Buenos Aires & Montevideo"
+    },
+    {
+      "n": 65,
+      "kind": "text",
+      "start": 18356,
+      "end": 18363,
+      "raw": "Finland"
+    },
+    {
+      "n": 66,
+      "kind": "text",
+      "start": 18492,
+      "end": 18497,
+      "raw": "Music"
+    },
+    {
+      "n": 67,
+      "kind": "text",
+      "start": 18580,
+      "end": 18675,
+      "raw": "Traditional tango orchestras, vals and milonga, as well as\n                  modern tango music"
+    },
+    {
+      "n": 68,
+      "kind": "text",
+      "start": 18775,
+      "end": 18826,
+      "raw": "Finnish tango with its own Nordic musical tradition"
+    },
+    {
+      "n": 69,
+      "kind": "text",
+      "start": 18972,
+      "end": 18977,
+      "raw": "Style"
+    },
+    {
+      "n": 70,
+      "kind": "text",
+      "start": 19060,
+      "end": 19084,
+      "raw": "Improvised partner dance"
+    },
+    {
+      "n": 71,
+      "kind": "text",
+      "start": 19184,
+      "end": 19212,
+      "raw": "More structured social dance"
+    },
+    {
+      "n": 72,
+      "kind": "text",
+      "start": 19358,
+      "end": 19365,
+      "raw": "Embrace"
+    },
+    {
+      "n": 73,
+      "kind": "text",
+      "start": 19448,
+      "end": 19492,
+      "raw": "Close or open embrace depending on the dance"
+    },
+    {
+      "n": 74,
+      "kind": "text",
+      "start": 19592,
+      "end": 19637,
+      "raw": "Usually danced in a close ballroom-style hold"
+    },
+    {
+      "n": 75,
+      "kind": "text",
+      "start": 19783,
+      "end": 19791,
+      "raw": "Movement"
+    },
+    {
+      "n": 76,
+      "kind": "text",
+      "start": 19874,
+      "end": 19927,
+      "raw": "Circular, improvised and adaptable to any dance floor"
+    },
+    {
+      "n": 77,
+      "kind": "text",
+      "start": 20027,
+      "end": 20067,
+      "raw": "Smooth, flowing and progressive movement"
+    },
+    {
+      "n": 78,
+      "kind": "text",
+      "start": 20213,
+      "end": 20226,
+      "raw": "Social Events"
+    },
+    {
+      "n": 79,
+      "kind": "text",
+      "start": 20309,
+      "end": 20351,
+      "raw": "Milongas and international tango festivals"
+    },
+    {
+      "n": 80,
+      "kind": "text",
+      "start": 20451,
+      "end": 20505,
+      "raw": "Finnish dance pavilions and traditional dance evenings"
+    },
+    {
+      "n": 81,
+      "kind": "text",
+      "start": 20616,
+      "end": 20621,
+      "raw": "Focus"
+    },
+    {
+      "n": 82,
+      "kind": "text",
+      "start": 20704,
+      "end": 20744,
+      "raw": "Connection, musicality and improvisation"
+    },
+    {
+      "n": 83,
+      "kind": "text",
+      "start": 20844,
+      "end": 20898,
+      "raw": "Elegant movement and traditional Finnish tango culture"
+    },
+    {
+      "n": 84,
+      "kind": "text",
+      "start": 21141,
+      "end": 21536,
+      "raw": "Argentine Tango and Finnish Tango are not competitors—they are two\n            different expressions of the same passion for partner dancing. While\n            Finnish Tango developed its own musical identity in Northern Europe,\n            Argentine Tango continues to evolve around the world as an\n            improvised social dance built on connection, musicality and\n            creativity."
+    },
+    {
+      "n": 85,
+      "kind": "text",
+      "start": 21655,
+      "end": 22016,
+      "raw": "Many of our students already enjoy Finnish Tango before discovering\n            Argentine Tango. Others have never danced before and simply choose\n            the style that speaks to them. Whichever path you take, learning\n            Argentine Tango offers a unique opportunity to explore movement,\n            communication and music in a completely new way."
+    },
+    {
+      "n": 86,
+      "kind": "text",
+      "start": 22117,
+      "end": 22144,
+      "raw": "Argentine Tango vs Neotango"
+    },
+    {
+      "n": 87,
+      "kind": "text",
+      "start": 22255,
+      "end": 22706,
+      "raw": "One of the questions we hear most often is whether students should\n          begin with traditional Argentine Tango or Neotango. The good news is\n          that these two styles are not opposites—they are closely connected.\n          Neotango grew from the foundations of Argentine Tango, using the same\n          principles of balance, connection and partner communication while\n          exploring different music and a more contemporary atmosphere."
+    },
+    {
+      "n": 88,
+      "kind": "text",
+      "start": 23012,
+      "end": 23019,
+      "raw": "Feature"
+    },
+    {
+      "n": 89,
+      "kind": "text",
+      "start": 23108,
+      "end": 23123,
+      "raw": "Argentine Tango"
+    },
+    {
+      "n": 90,
+      "kind": "text",
+      "start": 23210,
+      "end": 23218,
+      "raw": "Neotango"
+    },
+    {
+      "n": 91,
+      "kind": "text",
+      "start": 23414,
+      "end": 23419,
+      "raw": "Music"
+    },
+    {
+      "n": 92,
+      "kind": "text",
+      "start": 23502,
+      "end": 23530,
+      "raw": "Traditional tango orchestras"
+    },
+    {
+      "n": 93,
+      "kind": "text",
+      "start": 23630,
+      "end": 23676,
+      "raw": "Electronic, alternative and contemporary music"
+    },
+    {
+      "n": 94,
+      "kind": "text",
+      "start": 23822,
+      "end": 23835,
+      "raw": "Improvisation"
+    },
+    {
+      "n": 95,
+      "kind": "text",
+      "start": 23918,
+      "end": 23965,
+      "raw": "Strong emphasis on traditional tango vocabulary"
+    },
+    {
+      "n": 96,
+      "kind": "text",
+      "start": 24065,
+      "end": 24112,
+      "raw": "More freedom to experiment and explore movement"
+    },
+    {
+      "n": 97,
+      "kind": "text",
+      "start": 24258,
+      "end": 24268,
+      "raw": "Atmosphere"
+    },
+    {
+      "n": 98,
+      "kind": "text",
+      "start": 24351,
+      "end": 24371,
+      "raw": "Traditional milongas"
+    },
+    {
+      "n": 99,
+      "kind": "text",
+      "start": 24471,
+      "end": 24509,
+      "raw": "Relaxed and contemporary social events"
+    },
+    {
+      "n": 100,
+      "kind": "text",
+      "start": 24655,
+      "end": 24664,
+      "raw": "Technique"
+    },
+    {
+      "n": 101,
+      "kind": "text",
+      "start": 24747,
+      "end": 24790,
+      "raw": "Connection, posture, embrace and musicality"
+    },
+    {
+      "n": 102,
+      "kind": "text",
+      "start": 24890,
+      "end": 24946,
+      "raw": "The same foundations with greater movement possibilities"
+    },
+    {
+      "n": 103,
+      "kind": "text",
+      "start": 25057,
+      "end": 25065,
+      "raw": "Best For"
+    },
+    {
+      "n": 104,
+      "kind": "text",
+      "start": 25148,
+      "end": 25193,
+      "raw": "Lovers of traditional tango culture and music"
+    },
+    {
+      "n": 105,
+      "kind": "text",
+      "start": 25293,
+      "end": 25348,
+      "raw": "Dancers who enjoy modern music and creative exploration"
+    },
+    {
+      "n": 106,
+      "kind": "text",
+      "start": 25591,
+      "end": 25931,
+      "raw": "At Tango Club Helsinki, we believe the strongest Neotango dancers\n            are those who first develop a solid foundation in Argentine Tango.\n            Learning how to walk, embrace, navigate the dance floor and\n            communicate with a partner makes it much easier to enjoy the\n            creative freedom that Neotango offers."
+    },
+    {
+      "n": 107,
+      "kind": "text",
+      "start": 26050,
+      "end": 26414,
+      "raw": "That's why many of our students begin with our beginner Argentine\n            Tango classes and later discover Neotango through dedicated\n            workshops, weekly classes and social events. Rather than choosing\n            one over the other, many dancers enjoy both styles depending on the\n            music, the event and the experience they're looking for."
+    },
+    {
+      "n": 108,
+      "kind": "text",
+      "start": 26515,
+      "end": 26545,
+      "raw": "Argentine Tango vs Tango Barre"
+    },
+    {
+      "n": 109,
+      "kind": "text",
+      "start": 26656,
+      "end": 27082,
+      "raw": "Although they both share a passion for movement, Argentine Tango and\n          Tango Barre have very different purposes. Argentine Tango is a partner\n          dance based on communication, musicality and improvisation, while\n          Tango Barre is a solo fitness class inspired by the posture, balance\n          and body mechanics of tango. Rather than replacing one another, they\n          complement each other perfectly."
+    },
+    {
+      "n": 110,
+      "kind": "text",
+      "start": 27388,
+      "end": 27395,
+      "raw": "Feature"
+    },
+    {
+      "n": 111,
+      "kind": "text",
+      "start": 27484,
+      "end": 27499,
+      "raw": "Argentine Tango"
+    },
+    {
+      "n": 112,
+      "kind": "text",
+      "start": 27586,
+      "end": 27597,
+      "raw": "Tango Barre"
+    },
+    {
+      "n": 113,
+      "kind": "text",
+      "start": 27793,
+      "end": 27800,
+      "raw": "Partner"
+    },
+    {
+      "n": 114,
+      "kind": "text",
+      "start": 27883,
+      "end": 27904,
+      "raw": "Danced with a partner"
+    },
+    {
+      "n": 115,
+      "kind": "text",
+      "start": 28004,
+      "end": 28023,
+      "raw": "Individual training"
+    },
+    {
+      "n": 116,
+      "kind": "text",
+      "start": 28169,
+      "end": 28174,
+      "raw": "Focus"
+    },
+    {
+      "n": 117,
+      "kind": "text",
+      "start": 28257,
+      "end": 28297,
+      "raw": "Connection, improvisation and musicality"
+    },
+    {
+      "n": 118,
+      "kind": "text",
+      "start": 28397,
+      "end": 28439,
+      "raw": "Strength, posture, flexibility and balance"
+    },
+    {
+      "n": 119,
+      "kind": "text",
+      "start": 28585,
+      "end": 28590,
+      "raw": "Music"
+    },
+    {
+      "n": 120,
+      "kind": "text",
+      "start": 28673,
+      "end": 28696,
+      "raw": "Tango, vals and milonga"
+    },
+    {
+      "n": 121,
+      "kind": "text",
+      "start": 28796,
+      "end": 28824,
+      "raw": "A variety of inspiring music"
+    },
+    {
+      "n": 122,
+      "kind": "text",
+      "start": 28970,
+      "end": 28979,
+      "raw": "Main Goal"
+    },
+    {
+      "n": 123,
+      "kind": "text",
+      "start": 29062,
+      "end": 29100,
+      "raw": "Learn to dance confidently with others"
+    },
+    {
+      "n": 124,
+      "kind": "text",
+      "start": 29200,
+      "end": 29248,
+      "raw": "Improve body awareness and physical conditioning"
+    },
+    {
+      "n": 125,
+      "kind": "text",
+      "start": 29359,
+      "end": 29370,
+      "raw": "Perfect For"
+    },
+    {
+      "n": 126,
+      "kind": "text",
+      "start": 29453,
+      "end": 29493,
+      "raw": "Anyone who wants to learn social dancing"
+    },
+    {
+      "n": 127,
+      "kind": "text",
+      "start": 29593,
+      "end": 29652,
+      "raw": "Dancers and non-dancers looking to improve movement quality"
+    },
+    {
+      "n": 128,
+      "kind": "text",
+      "start": 29895,
+      "end": 30176,
+      "raw": "Many beginners discover that combining Argentine Tango with Tango\n            Barre helps them progress more comfortably. Improved posture,\n            stronger legs, better balance and increased body awareness often\n            make learning tango feel more natural and enjoyable."
+    },
+    {
+      "n": 129,
+      "kind": "text",
+      "start": 30295,
+      "end": 30513,
+      "raw": "Whether your goal is to become a better dancer or simply enjoy a\n            unique way of moving, the combination of Argentine Tango and Tango\n            Barre offers both artistic expression and physical well-being."
+    },
+    {
+      "n": 130,
+      "kind": "attr",
+      "key": "alt",
+      "start": 30700,
+      "end": 30757,
+      "raw": "Beginners learning Argentine Tango at Tango Club Helsinki"
+    },
+    {
+      "n": 131,
+      "kind": "text",
+      "start": 31039,
+      "end": 31057,
+      "raw": "Your Tango Journey"
+    },
+    {
+      "n": 132,
+      "kind": "text",
+      "start": 31168,
+      "end": 31388,
+      "raw": "Every dancer starts with a single step. Argentine Tango isn't about\n          becoming perfect overnight—it's about enjoying the journey. Here's\n          what a typical learning path looks like for many of our students."
+    },
+    {
+      "n": 133,
+      "kind": "prop",
+      "key": "title",
+      "start": 31634,
+      "end": 31650,
+      "raw": "Your First Class"
+    },
+    {
+      "n": 134,
+      "kind": "prop",
+      "key": "time",
+      "start": 31674,
+      "end": 31680,
+      "raw": "Week 1"
+    },
+    {
+      "n": 135,
+      "kind": "prop",
+      "key": "description",
+      "start": 31727,
+      "end": 31847,
+      "raw": "Learn your first steps, discover the embrace and experience the unique connection that makes Argentine Tango so special."
+    },
+    {
+      "n": 136,
+      "kind": "prop",
+      "key": "title",
+      "start": 31901,
+      "end": 31920,
+      "raw": "Building Confidence"
+    },
+    {
+      "n": 137,
+      "kind": "prop",
+      "key": "time",
+      "start": 31944,
+      "end": 31951,
+      "raw": "Month 1"
+    },
+    {
+      "n": 138,
+      "kind": "prop",
+      "key": "description",
+      "start": 31998,
+      "end": 32108,
+      "raw": "Feel comfortable walking with a partner, understand the music and begin dancing simple combinations naturally."
+    },
+    {
+      "n": 139,
+      "kind": "prop",
+      "key": "title",
+      "start": 32162,
+      "end": 32180,
+      "raw": "Your First Milonga"
+    },
+    {
+      "n": 140,
+      "kind": "prop",
+      "key": "time",
+      "start": 32204,
+      "end": 32214,
+      "raw": "Months 2–3"
+    },
+    {
+      "n": 141,
+      "kind": "prop",
+      "key": "description",
+      "start": 32261,
+      "end": 32364,
+      "raw": "Join a social dance event, meet other dancers and experience the welcoming tango community in Helsinki."
+    },
+    {
+      "n": 142,
+      "kind": "prop",
+      "key": "title",
+      "start": 32418,
+      "end": 32436,
+      "raw": "Explore New Styles"
+    },
+    {
+      "n": 143,
+      "kind": "prop",
+      "key": "time",
+      "start": 32460,
+      "end": 32470,
+      "raw": "Months 4–6"
+    },
+    {
+      "n": 144,
+      "kind": "prop",
+      "key": "description",
+      "start": 32517,
+      "end": 32630,
+      "raw": "Continue with improver classes, discover vals, milonga and even Neotango while developing your own dancing style."
+    },
+    {
+      "n": 145,
+      "kind": "prop",
+      "key": "title",
+      "start": 32684,
+      "end": 32698,
+      "raw": "Dance Anywhere"
+    },
+    {
+      "n": 146,
+      "kind": "prop",
+      "key": "time",
+      "start": 32722,
+      "end": 32737,
+      "raw": "1 Year & Beyond"
+    },
+    {
+      "n": 147,
+      "kind": "prop",
+      "key": "description",
+      "start": 32784,
+      "end": 32934,
+      "raw": "Travel, attend festivals and enjoy dancing with people from around the world. Argentine Tango becomes a lifelong hobby and an international community."
+    },
+    {
+      "n": 148,
+      "kind": "attr",
+      "key": "alt",
+      "start": 34475,
+      "end": 34528,
+      "raw": "Alejandro Herlan teaching Argentine Tango in Helsinki"
+    },
+    {
+      "n": 149,
+      "kind": "text",
+      "start": 34809,
+      "end": 34826,
+      "raw": "Meet Your Teacher"
+    },
+    {
+      "n": 150,
+      "kind": "text",
+      "start": 34901,
+      "end": 34950,
+      "raw": "Learn from an Experienced Argentine Tango Teacher"
+    },
+    {
+      "n": 151,
+      "kind": "text",
+      "start": 35081,
+      "end": 35463,
+      "raw": "Alejandro Herlan has been teaching Argentine Tango for more than\n              25 years, helping thousands of students discover the joy of social\n              dancing. Originally from Buenos Aires, he has taught workshops,\n              festivals and regular classes in 16 countries, always focusing on\n              connection, musicality and clear, beginner-friendly instruction."
+    },
+    {
+      "n": 152,
+      "kind": "text",
+      "start": 35594,
+      "end": 35808,
+      "raw": "Whether this is your very first dance class or you're returning\n              after many years, you'll learn in a welcoming environment where\n              every student is encouraged to progress at their own pace."
+    },
+    {
+      "n": 153,
+      "kind": "text",
+      "start": 36147,
+      "end": 36161,
+      "raw": "Years Teaching"
+    },
+    {
+      "n": 154,
+      "kind": "text",
+      "start": 36431,
+      "end": 36440,
+      "raw": "Countries"
+    },
+    {
+      "n": 155,
+      "kind": "text",
+      "start": 36695,
+      "end": 36703,
+      "raw": "Students"
+    },
+    {
+      "n": 156,
+      "kind": "text",
+      "start": 36978,
+      "end": 36992,
+      "raw": "Google Reviews"
+    },
+    {
+      "n": 157,
+      "kind": "text",
+      "start": 37109,
+      "end": 37135,
+      "raw": "Learn More About Alejandro"
+    },
+    {
+      "n": 158,
+      "kind": "text",
+      "start": 37267,
+      "end": 37304,
+      "raw": "Upcoming Beginner Classes & Workshops"
+    },
+    {
+      "n": 159,
+      "kind": "text",
+      "start": 37415,
+      "end": 37701,
+      "raw": "Ready to take your first step? Choose the option that best fits your\n          schedule and learning style. Whether you'd like to try a single class,\n          join a structured beginner course or learn through private lessons,\n          we're here to help you start your tango journey."
+    },
+    {
+      "n": 160,
+      "kind": "prop",
+      "key": "title",
+      "start": 37818,
+      "end": 37831,
+      "raw": "Try Out Class"
+    },
+    {
+      "n": 161,
+      "kind": "prop",
+      "key": "description",
+      "start": 37922,
+      "end": 38061,
+      "raw": "A relaxed introduction to Argentine Tango. Perfect if you're curious and want to experience your first lesson before enrolling in a course."
+    },
+    {
+      "n": 162,
+      "kind": "prop",
+      "key": "price",
+      "start": 38086,
+      "end": 38094,
+      "raw": "From €15"
+    },
+    {
+      "n": 163,
+      "kind": "prop",
+      "key": "title",
+      "start": 38235,
+      "end": 38250,
+      "raw": "Beginner Course"
+    },
+    {
+      "n": 164,
+      "kind": "prop",
+      "key": "description",
+      "start": 38344,
+      "end": 38472,
+      "raw": "Our complete beginner program teaches the foundations of Argentine Tango step by step in a welcoming and supportive environment."
+    },
+    {
+      "n": 165,
+      "kind": "prop",
+      "key": "price",
+      "start": 38497,
+      "end": 38505,
+      "raw": "From €69"
+    },
+    {
+      "n": 166,
+      "kind": "prop",
+      "key": "title",
+      "start": 38641,
+      "end": 38658,
+      "raw": "Monthly Intensive"
+    },
+    {
+      "n": 167,
+      "kind": "prop",
+      "key": "description",
+      "start": 38751,
+      "end": 38866,
+      "raw": "A focused workshop designed for beginners who prefer longer learning sessions or want to accelerate their progress."
+    },
+    {
+      "n": 168,
+      "kind": "prop",
+      "key": "price",
+      "start": 38891,
+      "end": 38900,
+      "raw": "See Event"
+    },
+    {
+      "n": 169,
+      "kind": "prop",
+      "key": "title",
+      "start": 39034,
+      "end": 39049,
+      "raw": "Private Lessons"
+    },
+    {
+      "n": 170,
+      "kind": "prop",
+      "key": "description",
+      "start": 39137,
+      "end": 39271,
+      "raw": "Learn at your own pace with one-to-one coaching. Ideal for complete beginners, couples or anyone looking for personalised instruction."
+    },
+    {
+      "n": 171,
+      "kind": "prop",
+      "key": "price",
+      "start": 39296,
+      "end": 39308,
+      "raw": "Book Anytime"
+    },
+    {
+      "n": 172,
+      "kind": "text",
+      "start": 40258,
+      "end": 40289,
+      "raw": "Why Choose Tango Club Helsinki?"
+    },
+    {
+      "n": 173,
+      "kind": "text",
+      "start": 40400,
+      "end": 40726,
+      "raw": "Learning Argentine Tango is about much more than memorising steps. The\n          right learning environment makes all the difference. At Tango Club\n          Helsinki, we focus on creating a welcoming atmosphere where complete\n          beginners feel comfortable, supported and inspired from their very\n          first class."
+    },
+    {
+      "n": 174,
+      "kind": "prop",
+      "key": "title",
+      "start": 40883,
+      "end": 40902,
+      "raw": "Small Group Classes"
+    },
+    {
+      "n": 175,
+      "kind": "prop",
+      "key": "description",
+      "start": 40949,
+      "end": 41065,
+      "raw": "Smaller class sizes allow every student to receive individual attention and personal feedback throughout the lesson."
+    },
+    {
+      "n": 176,
+      "kind": "prop",
+      "key": "title",
+      "start": 41145,
+      "end": 41164,
+      "raw": "No Partner Required"
+    },
+    {
+      "n": 177,
+      "kind": "prop",
+      "key": "description",
+      "start": 41211,
+      "end": 41339,
+      "raw": "Come on your own or with a partner. We rotate partners during many exercises so everyone has the opportunity to learn and dance."
+    },
+    {
+      "n": 178,
+      "kind": "prop",
+      "key": "title",
+      "start": 41419,
+      "end": 41439,
+      "raw": "Experienced Teaching"
+    },
+    {
+      "n": 179,
+      "kind": "prop",
+      "key": "description",
+      "start": 41486,
+      "end": 41594,
+      "raw": "More than 25 years of international teaching experience with a structured and beginner-friendly methodology."
+    },
+    {
+      "n": 180,
+      "kind": "prop",
+      "key": "title",
+      "start": 41674,
+      "end": 41697,
+      "raw": "International Community"
+    },
+    {
+      "n": 181,
+      "kind": "prop",
+      "key": "description",
+      "start": 41744,
+      "end": 41842,
+      "raw": "Meet dancers from Finland and around the world in a friendly, inclusive and welcoming environment."
+    },
+    {
+      "n": 182,
+      "kind": "prop",
+      "key": "title",
+      "start": 41922,
+      "end": 41941,
+      "raw": "Clear Learning Path"
+    },
+    {
+      "n": 183,
+      "kind": "prop",
+      "key": "description",
+      "start": 41988,
+      "end": 42108,
+      "raw": "From your first class to improver courses, workshops, milongas and festivals, you'll always know what your next step is."
+    },
+    {
+      "n": 184,
+      "kind": "prop",
+      "key": "title",
+      "start": 42188,
+      "end": 42211,
+      "raw": "Central Helsinki Studio"
+    },
+    {
+      "n": 185,
+      "kind": "prop",
+      "key": "description",
+      "start": 42258,
+      "end": 42363,
+      "raw": "A dedicated Argentine Tango studio with weekly classes, workshops and social dancing throughout the year."
+    },
+    {
+      "n": 186,
+      "kind": "text",
+      "start": 42867,
+      "end": 42892,
+      "raw": "Experience the Atmosphere"
+    },
+    {
+      "n": 187,
+      "kind": "text",
+      "start": 43003,
+      "end": 43399,
+      "raw": "Every tango journey begins with a first step. Discover the welcoming\n          atmosphere of our beginner classes, workshops and social events\n          through moments shared by our students. From your very first embrace\n          to dancing confidently at a milonga, you'll become part of a friendly\n          international community that supports your progress every step of the\n          way."
+    },
+    {
+      "n": 188,
+      "kind": "attr",
+      "key": "title",
+      "start": 43465,
+      "end": 43492,
+      "raw": "Life at Tango Club Helsinki"
+    },
+    {
+      "n": 189,
+      "kind": "attr",
+      "key": "description",
+      "start": 43515,
+      "end": 43585,
+      "raw": "Beginner classes, workshops, social dancing and unforgettable moments."
+    },
+    {
+      "n": 190,
+      "kind": "prop",
+      "key": "alt",
+      "start": 43678,
+      "end": 43720,
+      "raw": "Beginner Argentine Tango class in Helsinki"
+    },
+    {
+      "n": 191,
+      "kind": "prop",
+      "key": "alt",
+      "start": 43809,
+      "end": 43851,
+      "raw": "Students learning Argentine Tango together"
+    },
+    {
+      "n": 192,
+      "kind": "prop",
+      "key": "alt",
+      "start": 43940,
+      "end": 43981,
+      "raw": "Friendly atmosphere during a tango lesson"
+    },
+    {
+      "n": 193,
+      "kind": "prop",
+      "key": "alt",
+      "start": 44070,
+      "end": 44108,
+      "raw": "Argentine Tango workshop for beginners"
+    },
+    {
+      "n": 194,
+      "kind": "prop",
+      "key": "alt",
+      "start": 44197,
+      "end": 44234,
+      "raw": "Social dancing at Tango Club Helsinki"
+    },
+    {
+      "n": 195,
+      "kind": "prop",
+      "key": "alt",
+      "start": 44323,
+      "end": 44366,
+      "raw": "Couples dancing Argentine Tango in Helsinki"
+    },
+    {
+      "n": 196,
+      "kind": "prop",
+      "key": "alt",
+      "start": 44455,
+      "end": 44496,
+      "raw": "International tango community in Helsinki"
+    },
+    {
+      "n": 197,
+      "kind": "prop",
+      "key": "alt",
+      "start": 44586,
+      "end": 44632,
+      "raw": "Students enjoying their first tango experience"
+    },
+    {
+      "n": 198,
+      "kind": "prop",
+      "key": "alt",
+      "start": 44722,
+      "end": 44768,
+      "raw": "Students enjoying their first tango experience"
+    },
+    {
+      "n": 199,
+      "kind": "text",
+      "start": 45184,
+      "end": 45214,
+      "raw": "Your Tango Journey Starts Here"
+    },
+    {
+      "n": 200,
+      "kind": "text",
+      "start": 45358,
+      "end": 45376,
+      "raw": "Ready to Take Your"
+    },
+    {
+      "n": 201,
+      "kind": "text",
+      "start": 45412,
+      "end": 45429,
+      "raw": "First Tango Step?"
+    },
+    {
+      "n": 202,
+      "kind": "text",
+      "start": 45569,
+      "end": 45844,
+      "raw": "Join hundreds of students who have discovered the beauty of\n              Argentine Tango at Tango Club Helsinki. Whether you choose a Try\n              Out Class, a Beginner Course or Private Lessons, we'll help you\n              feel confident from your very first embrace."
+    },
+    {
+      "n": 203,
+      "kind": "text",
+      "start": 46460,
+      "end": 46482,
+      "raw": "Join a Beginner Course"
+    },
+    {
+      "n": 204,
+      "kind": "attr",
+      "key": "title",
+      "start": 46605,
+      "end": 46625,
+      "raw": "Book a Try Out Class"
+    },
+    {
+      "n": 205,
+      "kind": "attr",
+      "key": "description",
+      "start": 46656,
+      "end": 46702,
+      "raw": "Complete the form below to reserve your place."
+    },
+    {
+      "n": 206,
+      "kind": "text",
+      "start": 47049,
+      "end": 47069,
+      "raw": "Book a Try Out Class"
+    },
+    {
+      "n": 207,
+      "kind": "text",
+      "start": 47385,
+      "end": 47416,
+      "raw": "Years of International Teaching"
+    },
+    {
+      "n": 208,
+      "kind": "text",
+      "start": 47638,
+      "end": 47668,
+      "raw": "Countries Where We Have Taught"
+    },
+    {
+      "n": 209,
+      "kind": "text",
+      "start": 47893,
+      "end": 47927,
+      "raw": "Trusted by Students Across Finland"
+    },
+    {
+      "n": 210,
+      "kind": "text",
+      "start": 48074,
+      "end": 48232,
+      "raw": "✓ No partner required &nbsp;&nbsp;•&nbsp;&nbsp; ✓ Complete\n              beginners welcome &nbsp;&nbsp;•&nbsp;&nbsp; ✓ Classes taught in\n              English"
+    }
+  ]
+}

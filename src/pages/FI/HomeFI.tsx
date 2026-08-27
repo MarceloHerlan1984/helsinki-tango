@@ -1,12 +1,9 @@
-import Header from "@/components/Header";
+import HeaderFI from "@/pages/FI/HeaderFI";
 import SEO from "@/components/SEO";
-import React from "react";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import { Link } from "react-router-dom";
-import heroPhoto from "@/assets/herophoto.jpeg";
 import Section from "@/components/Section";
 import InviteFriend from "@/components/InviteFriend";
-import UpcomingMilongas from "@/components/UpcomingMilongas";
 import {
   Accordion,
   AccordionContent,
@@ -18,6 +15,7 @@ import milonga2 from "/classes/g7.jpg";
 import milonga3 from "/classes/g4.jpg";
 import image from "/og-image.jpg";
 import FooterFI from "./FooterFI";
+import Img from "@/components/Img";
 
 const homeJsonLd = [
   {
@@ -96,7 +94,7 @@ export default function HomeFI() {
         image={image}
       />
 
-      <Header />
+      <HeaderFI />
 
       {/* Hero */}
       <section className="relative w-full">
@@ -134,7 +132,7 @@ export default function HomeFI() {
                 <AppearOnScroll delay={300}>
                   <div className="flex flex-wrap gap-4">
                     <Link
-                      to="/classes"
+                      to="/fi/tunnit"
                       className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full bg-foreground text-background hover:opacity-90 transition-opacity"
                     >
                       Tangokurssit
@@ -151,15 +149,27 @@ export default function HomeFI() {
               </div>
 
               {/* Right */}
-              <AppearOnScroll delay={350}>
-                <div className="relative overflow-hidden rounded-[32px] aspect-[3/5] lg:h-[72rem]">
-                  <img
-                    src={heroPhoto}
-                    alt="Argentiinalainen tango Helsingissä"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              </AppearOnScroll>
+              {/*
+                Esta foto es el elemento LCP de la portada y por eso NO va
+                envuelta en <AppearOnScroll>: ese componente la arranca en
+                opacity 0 y la revela recién cuando React montó y el observador
+                disparó, más 350 ms de espera y 400 ms de transición. En móvil
+                eso empujaba el LCP casi un segundo, sin que nadie llegue a ver
+                la animación: para cuando ocurre, el visitante ya está mirando
+                el hueco vacío.
+              */}
+              <div className="relative overflow-hidden rounded-[32px] aspect-[3/5] lg:h-[72rem]">
+                <Img
+                  src="/herophoto.jpeg"
+                  alt="Argentiinalainen tango Helsingissä"
+                  width={1091}
+                  height={1862}
+                  fetchPriority="high"
+                  decoding="async"
+                  className="w-full h-full object-cover"
+                  sizes="100vw"
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -208,19 +218,20 @@ export default function HomeFI() {
       </Section>
       <Section>
         <AppearOnScroll className="w-full mt-4 ">
-          <img
+          <Img
             src="/classes/g9.jpg"
             alt="Beginner Argentine Tango class in Helsinki"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16/9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
       <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
         <Link
-          to="/classes"
+          to="/fi/tunnit"
           className="
       inline-flex items-center justify-center
       w-full sm:w-auto
@@ -415,19 +426,20 @@ export default function HomeFI() {
           </div>
         </div>
         <AppearOnScroll className="w-full mt-16">
-          <img
+          <Img
             src="/classes/g18.jpg"
             alt="Argentiinalaisen tangon kurssi Helsingissä"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16/9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
 
         <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-8 w-full">
           <Link
-            to="/classes"
+            to="/fi/tunnit"
             className="inline-flex items-center justify-center w-full sm:w-auto text-[1.6rem] font-medium px-8 md:px-12 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
           >
             Katso kaikki kurssit
@@ -513,7 +525,7 @@ export default function HomeFI() {
         </div>
         <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
           <Link
-            to="/classes"
+            to="/fi/tunnit"
             className="
       inline-flex items-center justify-center
       w-full sm:w-auto
@@ -575,7 +587,7 @@ export default function HomeFI() {
             <div className="mt-10 flex gap-4 flex-wrap">
               <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
                 <Link
-                  to="/classes"
+                  to="/fi/tunnit"
                   className="
       inline-flex items-center justify-center
       w-full sm:w-auto
@@ -601,6 +613,7 @@ export default function HomeFI() {
 
           <AppearOnScroll>
             <img
+              loading="lazy"
               src={"/classes/g1.jpg"}
               alt="Argentiinalaisen tangon alkeiskurssi Helsingissä"
               className="rounded-[32px] object-cover w-full"

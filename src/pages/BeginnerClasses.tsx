@@ -1,33 +1,9 @@
-import { useEffect } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
-import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import { pricing, weeklyClasses } from "@/data/classes";
-import { format } from "date-fns";
-import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
-import FAQ from "./FAQ";
-import {
-  Carousel,
-  CarouselNext,
-  CarouselPrevious,
-  CarouselContent,
-  CarouselItem,
-} from "@/components/ui/carousel";
-import { Quote, Star } from "lucide-react";
-import CTA from "@/components/CTA";
 import EditorialCard from "@/components/editorial/EditorialCard";
-import { beginnerFaq, beginnerOptions } from "@/data/beginner";
 import EditorialLink from "@/components/editorial/EditorialLink";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
-import PhotGallery from "@/components/PhotGallery";
 import BeginnerEvents from "@/components/BeginnerEvents";
 
 const sectionTitle =
@@ -62,9 +38,9 @@ function BeginnerClasses() {
   return (
     <>
       <SEO
-        title="Beginner Argentine Tango Classes in Helsinki | Tango Club Helsinki"
-        description="Start Argentine Tango in Helsinki with beginner courses, Try Out classes,monthly intensives and private lessons. No partner or previous experience required."
-        path="/beginners"
+        title="Beginner Tango Classes & Workshops in Helsinki"
+        description="Upcoming beginner Argentine Tango classes, Try Out dates, courses and intensives in Helsinki, and how to register for each of them."
+        path="/beginner-classes"
         jsonLd={beginnersJsonLd}
       />
       {/* Hero */}

@@ -1,12 +1,10 @@
 import { Link } from "react-router-dom";
-import { useEffect, useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import heroPhoto from "@/assets/herophoto.jpeg";
-import { supabase } from "@/integrations/supabase/client";
+import LazyVideo from "@/components/LazyVideo";
 import image from "/og-image.jpg";
 
 import UpcomingMilongas from "@/components/UpcomingMilongas";
@@ -17,6 +15,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import InviteFriend from "@/components/InviteFriend";
+import Img from "@/components/Img";
 
 const homeJsonLd = [
   {
@@ -75,31 +74,7 @@ const homeJsonLd = [
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-4 border-b border-border text-left uppercase font-semibold";
 
-type EventRow = {
-  id: string;
-  title: string;
-  date: string;
-  location: string | null;
-  image: string | null;
-};
-
 const Home = () => {
-  const [events, setEvents] = useState<EventRow[]>([]);
-
-  useEffect(() => {
-    document.title = "TANGO CLUB HELSINKI";
-    (async () => {
-      const today = new Date().toISOString().slice(0, 10);
-      const { data } = await supabase
-        .from("events")
-        .select("id,title,date,location,image")
-        .gte("date", today)
-        .order("date", { ascending: true })
-        .limit(3);
-      if (data) setEvents(data);
-    })();
-  }, []);
-
   return (
     <div className="min-h-screen bg-background">
       <SEO
@@ -158,15 +133,27 @@ const Home = () => {
               </div>
 
               {/* Right */}
-              <AppearOnScroll delay={350}>
-                <div className="relative overflow-hidden rounded-[32px] aspect-[4/5] lg:aspect-[3/4]">
-                  <img
-                    src={heroPhoto}
-                    alt="Argentine Tango"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              </AppearOnScroll>
+              {/*
+                Esta foto es el elemento LCP de la portada y por eso NO va
+                envuelta en <AppearOnScroll>: ese componente la arranca en
+                opacity 0 y la revela recién cuando React montó y el observador
+                disparó, más 350 ms de espera y 400 ms de transición. En móvil
+                eso empujaba el LCP casi un segundo, sin que nadie llegue a ver
+                la animación: para cuando ocurre, el visitante ya está mirando
+                el hueco vacío.
+              */}
+              <div className="relative overflow-hidden rounded-[32px] aspect-[4/5] lg:aspect-[3/4]">
+                <Img
+                  src="/herophoto.jpeg"
+                  alt="Argentine Tango"
+                  width={1091}
+                  height={1862}
+                  fetchPriority="high"
+                  decoding="async"
+                  className="w-full h-full object-cover"
+                  sizes="100vw"
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -189,16 +176,11 @@ const Home = () => {
         <div className="px-6 md:px-[calc(18vw-10rem)]">
           <div className="max-w-[138rem] mx-auto">
             <AppearOnScroll delay={400}>
-              <div className="relative w-full aspect-[9/16] md:aspect-[16/9] overflow-hidden rounded-[var(--radius)]">
-                <video
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
+              <div className="relative w-full aspect-[9/16] md:aspect-[16/9] overflow-hidden rounded-[var(--radius)] bg-muted">
+                <LazyVideo
+                  src="/hero1.mp4"
                   className="absolute inset-0 w-full h-full object-cover object-[50%_25%]"
-                >
-                  <source src="/hero1.mp4" type="video/mp4" />
-                </video>
+                />
               </div>
             </AppearOnScroll>
           </div>
@@ -243,13 +225,14 @@ const Home = () => {
 
       <Section>
         <AppearOnScroll className="w-full mt-4 ">
-          <img
+          <Img
             src="/classes/g9.jpg"
             alt="Beginner Argentine Tango class in Helsinki"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16/9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -298,13 +281,14 @@ const Home = () => {
         </p>
 
         <AppearOnScroll className="w-full mt-16 ">
-          <img
+          <Img
             src="/classes/g18.jpg"
             alt="Beginner Argentine Tango class in Helsinki"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16/9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
 
@@ -474,10 +458,12 @@ const Home = () => {
           </div>
 
           <AppearOnScroll>
-            <img
+            <Img
+              loading="lazy"
               src="/classes/g1.jpg"
               alt="Beginner Argentine Tango class in Helsinki"
               className="rounded-[32px] object-cover w-full"
+              sizes="100vw"
             />
           </AppearOnScroll>
         </div>

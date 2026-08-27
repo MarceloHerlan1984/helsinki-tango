@@ -1,0 +1,719 @@
+{
+  "source": "src/pages/Neotango.tsx",
+  "count": 96,
+  "warnings": [
+    "Neotango.tsx:95:13 frase partida — los items 11 y 12 son una sola oración",
+    "Neotango.tsx:139:17 frase partida — los items 19 y 20 son una sola oración",
+    "Neotango.tsx:187:17 frase partida — los items 26 y 27 son una sola oración",
+    "Neotango.tsx:267:17 frase partida — los items 38 y 39 son una sola oración",
+    "Neotango.tsx:359:23 frase partida — los items 53 y 54 son una sola oración",
+    "Neotango.tsx:455:17 frase partida — los items 65 y 66 son una sola oración",
+    "Neotango.tsx:539:17 frase partida — los items 75 y 76 son una sola oración",
+    "Neotango.tsx:614:19 frase partida — los items 85 y 86 son una sola oración"
+  ],
+  "entries": [
+    {
+      "n": 1,
+      "kind": "prop",
+      "key": "name",
+      "start": 621,
+      "end": 649,
+      "raw": "Neotango Classes in Helsinki"
+    },
+    {
+      "n": 2,
+      "kind": "prop",
+      "key": "description",
+      "start": 715,
+      "end": 864,
+      "raw": "Weekly Neotango classes, Neolongas, workshops and international Neotango festivals in Helsinki for beginners and experienced Argentine Tango dancers."
+    },
+    {
+      "n": 3,
+      "kind": "prop",
+      "key": "name",
+      "start": 991,
+      "end": 1010,
+      "raw": "Tango Club Helsinki"
+    },
+    {
+      "n": 4,
+      "kind": "prop",
+      "key": "name",
+      "start": 1123,
+      "end": 1131,
+      "raw": "Helsinki"
+    },
+    {
+      "n": 5,
+      "kind": "prop",
+      "key": "audienceType",
+      "start": 1206,
+      "end": 1254,
+      "raw": "Beginner and experienced Argentine Tango dancers"
+    },
+    {
+      "n": 6,
+      "kind": "prop",
+      "key": "name",
+      "start": 1751,
+      "end": 1755,
+      "raw": "Home"
+    },
+    {
+      "n": 7,
+      "kind": "prop",
+      "key": "name",
+      "start": 1891,
+      "end": 1899,
+      "raw": "Neotango"
+    },
+    {
+      "n": 8,
+      "kind": "attr",
+      "key": "title",
+      "start": 2052,
+      "end": 2111,
+      "raw": "Neotango Helsinki | Modern Argentine Tango Classes & Events"
+    },
+    {
+      "n": 9,
+      "kind": "attr",
+      "key": "description",
+      "start": 2134,
+      "end": 2273,
+      "raw": "Discover Neotango in Helsinki. Learn modern Argentine tango with electronic music, creative movement, classes, workshops and social events."
+    },
+    {
+      "n": 10,
+      "kind": "text",
+      "start": 2525,
+      "end": 2533,
+      "raw": "Neotango"
+    },
+    {
+      "n": 11,
+      "kind": "text",
+      "start": 2749,
+      "end": 2765,
+      "raw": "Modern Argentine"
+    },
+    {
+      "n": 12,
+      "kind": "text",
+      "start": 2797,
+      "end": 2814,
+      "raw": "Tango in Helsinki"
+    },
+    {
+      "n": 13,
+      "kind": "text",
+      "start": 3091,
+      "end": 3379,
+      "raw": "Discover Neotango, where the connection and elegance of Argentine\n            tango meet contemporary music, creativity and freedom of movement.\n            Join Finland's leading Neotango community through weekly classes,\n            social events, workshops and international festivals."
+    },
+    {
+      "n": 14,
+      "kind": "attr",
+      "key": "title",
+      "start": 3549,
+      "end": 3570,
+      "raw": "Book a Neotango Class"
+    },
+    {
+      "n": 15,
+      "kind": "attr",
+      "key": "description",
+      "start": 3597,
+      "end": 3687,
+      "raw": "Join our Neotango community in Helsinki. No partner or previous dance experience required."
+    },
+    {
+      "n": 16,
+      "kind": "text",
+      "start": 3713,
+      "end": 3733,
+      "raw": "Book a Try Out Class"
+    },
+    {
+      "n": 17,
+      "kind": "attr",
+      "key": "alt",
+      "start": 3928,
+      "end": 3963,
+      "raw": "Couple dancing Neotango in Helsinki"
+    },
+    {
+      "n": 18,
+      "kind": "text",
+      "start": 4331,
+      "end": 4345,
+      "raw": "About Neotango"
+    },
+    {
+      "n": 19,
+      "kind": "text",
+      "start": 4496,
+      "end": 4503,
+      "raw": "What is"
+    },
+    {
+      "n": 20,
+      "kind": "text",
+      "start": 4543,
+      "end": 4552,
+      "raw": "Neotango?"
+    },
+    {
+      "n": 21,
+      "kind": "text",
+      "start": 4704,
+      "end": 4905,
+      "raw": "Neotango is a modern interpretation of Argentine tango that\n                  embraces creativity while preserving the connection,\n                  improvisation and musicality that make tango unique."
+    },
+    {
+      "n": 22,
+      "kind": "text",
+      "start": 4966,
+      "end": 5276,
+      "raw": "Instead of dancing exclusively to traditional tango\n                  orchestras, Neotango explores contemporary music including\n                  electronic tango, ambient, trip-hop, world music and carefully\n                  selected modern tracks that inspire new ways of moving\n                  together."
+    },
+    {
+      "n": 23,
+      "kind": "text",
+      "start": 5337,
+      "end": 5667,
+      "raw": "It is not about replacing traditional tango—it is about\n                  expanding its possibilities. Dancers are encouraged to\n                  experiment, express themselves freely and discover new musical\n                  experiences while keeping the embrace and communication at the\n                  heart of every dance."
+    },
+    {
+      "n": 24,
+      "kind": "attr",
+      "key": "alt",
+      "start": 5869,
+      "end": 5904,
+      "raw": "Couple dancing Neotango in Helsinki"
+    },
+    {
+      "n": 25,
+      "kind": "text",
+      "start": 6290,
+      "end": 6303,
+      "raw": "Why Neotango?"
+    },
+    {
+      "n": 26,
+      "kind": "text",
+      "start": 6454,
+      "end": 6463,
+      "raw": "Why Dance"
+    },
+    {
+      "n": 27,
+      "kind": "text",
+      "start": 6503,
+      "end": 6512,
+      "raw": "Neotango?"
+    },
+    {
+      "n": 28,
+      "kind": "text",
+      "start": 6630,
+      "end": 6830,
+      "raw": "Neotango offers a fresh way to experience Argentine tango while\n                preserving its embrace, connection and improvisation. It is\n                creative, welcoming and constantly evolving."
+    },
+    {
+      "n": 29,
+      "kind": "text",
+      "start": 7171,
+      "end": 7187,
+      "raw": "Creative Freedom"
+    },
+    {
+      "n": 30,
+      "kind": "text",
+      "start": 7305,
+      "end": 7470,
+      "raw": "Explore new movements, musical interpretation and personal\n                expression while keeping the connection that makes Argentine\n                tango unique."
+    },
+    {
+      "n": 31,
+      "kind": "text",
+      "start": 7744,
+      "end": 7762,
+      "raw": "Contemporary Music"
+    },
+    {
+      "n": 32,
+      "kind": "text",
+      "start": 7880,
+      "end": 8016,
+      "raw": "Dance to electronic tango, ambient, trip-hop, world music and\n                modern compositions carefully selected for social dancing."
+    },
+    {
+      "n": 33,
+      "kind": "text",
+      "start": 8290,
+      "end": 8309,
+      "raw": "Welcoming Community"
+    },
+    {
+      "n": 34,
+      "kind": "text",
+      "start": 8427,
+      "end": 8586,
+      "raw": "Meet dancers from Finland and around the world through weekly\n                classes, workshops, festivals and regular Neotango social\n                events."
+    },
+    {
+      "n": 35,
+      "kind": "text",
+      "start": 8860,
+      "end": 8876,
+      "raw": "For Every Dancer"
+    },
+    {
+      "n": 36,
+      "kind": "text",
+      "start": 8994,
+      "end": 9159,
+      "raw": "Whether you're completely new to tango or an experienced dancer,\n                Neotango offers endless opportunities to learn, experiment and\n                grow."
+    },
+    {
+      "n": 37,
+      "kind": "text",
+      "start": 9497,
+      "end": 9511,
+      "raw": "Weekly Classes"
+    },
+    {
+      "n": 38,
+      "kind": "text",
+      "start": 9662,
+      "end": 9677,
+      "raw": "Join Our Weekly"
+    },
+    {
+      "n": 39,
+      "kind": "text",
+      "start": 9717,
+      "end": 9733,
+      "raw": "Neotango Classes"
+    },
+    {
+      "n": 40,
+      "kind": "text",
+      "start": 9851,
+      "end": 10057,
+      "raw": "Whether you're taking your very first steps or already have\n                tango experience, our weekly classes help you develop\n                musicality, improvisation and confidence on the dance floor."
+    },
+    {
+      "n": 41,
+      "kind": "text",
+      "start": 10419,
+      "end": 10426,
+      "raw": "Sundays"
+    },
+    {
+      "n": 42,
+      "kind": "text",
+      "start": 10508,
+      "end": 10517,
+      "raw": "Beginners"
+    },
+    {
+      "n": 43,
+      "kind": "text",
+      "start": 10741,
+      "end": 10942,
+      "raw": "Perfect if you're new to Neotango or Argentine tango. Learn the\n                fundamentals of connection, walking, musicality and\n                improvisation in a relaxed and welcoming environment."
+    },
+    {
+      "n": 44,
+      "kind": "text",
+      "start": 11252,
+      "end": 11261,
+      "raw": "Thursdays"
+    },
+    {
+      "n": 45,
+      "kind": "text",
+      "start": 11360,
+      "end": 11384,
+      "raw": "Intermediate & Improvers"
+    },
+    {
+      "n": 46,
+      "kind": "text",
+      "start": 11623,
+      "end": 11760,
+      "raw": "Expand your vocabulary, explore contemporary music, improve\n                improvisation and develop a deeper understanding of Neotango."
+    },
+    {
+      "n": 47,
+      "kind": "attr",
+      "key": "title",
+      "start": 12034,
+      "end": 12055,
+      "raw": "Book a Neotango Class"
+    },
+    {
+      "n": 48,
+      "kind": "attr",
+      "key": "description",
+      "start": 12084,
+      "end": 12129,
+      "raw": "Join our weekly Neotango classes in Helsinki."
+    },
+    {
+      "n": 49,
+      "kind": "text",
+      "start": 12159,
+      "end": 12179,
+      "raw": "Book a Try Out Class"
+    },
+    {
+      "n": 50,
+      "kind": "text",
+      "start": 12503,
+      "end": 12522,
+      "raw": "Neotango Intensives"
+    },
+    {
+      "n": 51,
+      "kind": "text",
+      "start": 12839,
+      "end": 12857,
+      "raw": "Upcoming Neolongas"
+    },
+    {
+      "n": 52,
+      "kind": "text",
+      "start": 13193,
+      "end": 13203,
+      "raw": "Experience"
+    },
+    {
+      "n": 53,
+      "kind": "text",
+      "start": 13354,
+      "end": 13364,
+      "raw": "Experience"
+    },
+    {
+      "n": 54,
+      "kind": "text",
+      "start": 13387,
+      "end": 13397,
+      "raw": "a Neolonga"
+    },
+    {
+      "n": 55,
+      "kind": "text",
+      "start": 13537,
+      "end": 13809,
+      "raw": "A Neolonga is more than a dance event—it's an atmosphere where\n                contemporary music, creativity and connection come together.\n                Experience the energy of our community through these videos and\n                moments captured on the dance floor."
+    },
+    {
+      "n": 56,
+      "kind": "attr",
+      "key": "title",
+      "start": 14214,
+      "end": 14245,
+      "raw": "Neolonga at Tango Club Helsinki"
+    },
+    {
+      "n": 57,
+      "kind": "attr",
+      "key": "title",
+      "start": 14620,
+      "end": 14643,
+      "raw": "Neotango Social Dancing"
+    },
+    {
+      "n": 58,
+      "kind": "attr",
+      "key": "alt",
+      "start": 15074,
+      "end": 15102,
+      "raw": "Neolonga dancers in Helsinki"
+    },
+    {
+      "n": 59,
+      "kind": "attr",
+      "key": "alt",
+      "start": 15293,
+      "end": 15320,
+      "raw": "Modern tango social dancing"
+    },
+    {
+      "n": 60,
+      "kind": "attr",
+      "key": "alt",
+      "start": 15513,
+      "end": 15543,
+      "raw": "Neotango halloween in Helsinki"
+    },
+    {
+      "n": 61,
+      "kind": "attr",
+      "key": "alt",
+      "start": 15730,
+      "end": 15754,
+      "raw": "Couples dancing Neotango"
+    },
+    {
+      "n": 62,
+      "kind": "text",
+      "start": 16340,
+      "end": 16358,
+      "raw": "Upcoming Neolongas"
+    },
+    {
+      "n": 63,
+      "kind": "text",
+      "start": 16685,
+      "end": 16703,
+      "raw": "Upcoming Workshops"
+    },
+    {
+      "n": 64,
+      "kind": "text",
+      "start": 17047,
+      "end": 17070,
+      "raw": "International Festivals"
+    },
+    {
+      "n": 65,
+      "kind": "text",
+      "start": 17221,
+      "end": 17227,
+      "raw": "Aurora"
+    },
+    {
+      "n": 66,
+      "kind": "text",
+      "start": 17267,
+      "end": 17284,
+      "raw": "Neotango Festival"
+    },
+    {
+      "n": 67,
+      "kind": "text",
+      "start": 17436,
+      "end": 17833,
+      "raw": "Aurora Neotango Festival is Finland's first international\n                  Neotango festival and one of Tango Club Helsinki's most\n                  ambitious projects. Created to bring together dancers,\n                  teachers and DJs from across Europe, Aurora has quickly become\n                  a unique meeting place for everyone who loves contemporary\n                  Argentine tango."
+    },
+    {
+      "n": 68,
+      "kind": "text",
+      "start": 17894,
+      "end": 18380,
+      "raw": "Whether you're completely new to Neotango or already an\n                  experienced Argentine tango dancer, Aurora offers the perfect\n                  opportunity to grow. Beginners can discover Neotango from the\n                  very first step with internationally recognised teachers,\n                  while intermediate and advanced dancers explore more complex\n                  musicality, technique and creative improvisation through\n                  specialised workshops."
+    },
+    {
+      "n": 69,
+      "kind": "text",
+      "start": 18441,
+      "end": 18774,
+      "raw": "Beyond the workshops, Aurora is an unforgettable social\n                  experience. Dance until late at inspiring Neolongas with\n                  internationally acclaimed DJs from different parts of Europe,\n                  discover new music and share the dance floor with a welcoming\n                  international community."
+    },
+    {
+      "n": 70,
+      "kind": "text",
+      "start": 18835,
+      "end": 19047,
+      "raw": "Following the success of its inaugural edition, Aurora returns\n                  for its second year, continuing to establish Finland as an\n                  important destination for Neotango in Northern Europe."
+    },
+    {
+      "n": 71,
+      "kind": "text",
+      "start": 19108,
+      "end": 19521,
+      "raw": "Together with Baltic Neotango Festival in Tallinn, Estonia,\n                  Tango Club Helsinki now organises two international Neotango\n                  festivals, creating unique opportunities for dancers to learn\n                  from world-class artists, experience exceptional music and\n                  become part of an international community that extends far\n                  beyond weekly classes."
+    },
+    {
+      "n": 72,
+      "kind": "text",
+      "start": 19940,
+      "end": 19964,
+      "raw": "Discover Aurora Festival"
+    },
+    {
+      "n": 73,
+      "kind": "attr",
+      "key": "title",
+      "start": 20401,
+      "end": 20425,
+      "raw": "Tango Barre choreography"
+    },
+    {
+      "n": 74,
+      "kind": "text",
+      "start": 20978,
+      "end": 20995,
+      "raw": "Meet Your Teacher"
+    },
+    {
+      "n": 75,
+      "kind": "text",
+      "start": 21146,
+      "end": 21159,
+      "raw": "Learn from an"
+    },
+    {
+      "n": 76,
+      "kind": "text",
+      "start": 21199,
+      "end": 21229,
+      "raw": "International Neotango Teacher"
+    },
+    {
+      "n": 77,
+      "kind": "text",
+      "start": 21381,
+      "end": 21718,
+      "raw": "Born in Buenos Aires, Alejandro Herlan has spent more than a\n                  decade teaching, performing and DJing Argentine Tango and\n                  Neotango throughout Europe. His approach combines the\n                  authenticity of traditional tango with the creativity and\n                  musical diversity of modern tango."
+    },
+    {
+      "n": 78,
+      "kind": "text",
+      "start": 21779,
+      "end": 22048,
+      "raw": "Alejandro has taught workshops and festivals in Finland,\n                  Estonia, Sweden, Norway, Poland, France and many other\n                  countries, sharing his passion for connection, musicality and\n                  improvisation with dancers of all levels."
+    },
+    {
+      "n": 79,
+      "kind": "text",
+      "start": 22109,
+      "end": 22429,
+      "raw": "As the founder and organiser of Aurora Neotango Festival,\n                  Baltic Neotango Festival and numerous international events, he\n                  continues to help grow the Neotango community in Northern\n                  Europe while bringing internationally recognised artists to\n                  Helsinki."
+    },
+    {
+      "n": 80,
+      "kind": "text",
+      "start": 22490,
+      "end": 22744,
+      "raw": "Whether you're taking your very first Neotango class or\n                  looking to deepen your dancing, you'll learn in a welcoming\n                  environment where creativity, technique and the joy of social\n                  dancing come together."
+    },
+    {
+      "n": 81,
+      "kind": "text",
+      "start": 23149,
+      "end": 23163,
+      "raw": "Meet Alejandro"
+    },
+    {
+      "n": 82,
+      "kind": "attr",
+      "key": "alt",
+      "start": 23392,
+      "end": 23438,
+      "raw": "Alejandro Herlan teaching Neotango in Helsinki"
+    },
+    {
+      "n": 83,
+      "kind": "attr",
+      "key": "alt",
+      "start": 23808,
+      "end": 23847,
+      "raw": "Neotango dancers at Tango Club Helsinki"
+    },
+    {
+      "n": 84,
+      "kind": "text",
+      "start": 24188,
+      "end": 24206,
+      "raw": "Join Our Community"
+    },
+    {
+      "n": 85,
+      "kind": "text",
+      "start": 24376,
+      "end": 24386,
+      "raw": "Start Your"
+    },
+    {
+      "n": 86,
+      "kind": "text",
+      "start": 24430,
+      "end": 24446,
+      "raw": "Neotango Journey"
+    },
+    {
+      "n": 87,
+      "kind": "text",
+      "start": 24590,
+      "end": 24861,
+      "raw": "Whether you're discovering Neotango for the first time or\n                  you're already an experienced Argentine tango dancer, you'll\n                  find inspiring teachers, welcoming dancers and unforgettable\n                  social events at Tango Club Helsinki."
+    },
+    {
+      "n": 88,
+      "kind": "attr",
+      "key": "title",
+      "start": 25068,
+      "end": 25089,
+      "raw": "Book a Neotango Class"
+    },
+    {
+      "n": 89,
+      "kind": "attr",
+      "key": "description",
+      "start": 25124,
+      "end": 25169,
+      "raw": "Join our weekly Neotango classes in Helsinki."
+    },
+    {
+      "n": 90,
+      "kind": "text",
+      "start": 25211,
+      "end": 25231,
+      "raw": "Book a Try Out Class"
+    },
+    {
+      "n": 91,
+      "kind": "text",
+      "start": 25573,
+      "end": 25591,
+      "raw": "Upcoming Neolongas"
+    },
+    {
+      "n": 92,
+      "kind": "attr",
+      "key": "title",
+      "start": 25775,
+      "end": 25801,
+      "raw": "Frequently Asked Questions"
+    },
+    {
+      "n": 93,
+      "kind": "attr",
+      "key": "description",
+      "start": 25824,
+      "end": 25919,
+      "raw": "Everything you need to know about our Neotango classes, Neolongas and Aurora Neotango Festival."
+    },
+    {
+      "n": 94,
+      "kind": "attr",
+      "key": "buttonText",
+      "start": 25969,
+      "end": 25989,
+      "raw": "Book a Try Out Class"
+    },
+    {
+      "n": 95,
+      "kind": "attr",
+      "key": "ctaTitle",
+      "start": 26058,
+      "end": 26087,
+      "raw": "Ready to Experience Neotango?"
+    },
+    {
+      "n": 96,
+      "kind": "attr",
+      "key": "ctaDescription",
+      "start": 26113,
+      "end": 26253,
+      "raw": "Join our welcoming community in Helsinki. Whether you're taking your first steps or already dance Argentine Tango, we'd love to welcome you."
+    }
+  ]
+}

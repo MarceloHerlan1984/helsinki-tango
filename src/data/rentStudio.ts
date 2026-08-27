@@ -3,118 +3,118 @@ import type { StickyFeature } from "@/components/StickyFeatureShowcase";
 export const studioFeatures: StickyFeature[] = [
   {
     number: "01",
-    title: "84 m² avoin studio",
+    title: "84 m² Open Studio",
     description:
-      "Tilava avoin lattiatila tanssitunneille, harjoitteluun, workshopeihin ja muihin liikuntaan ja tanssiin liittyviin toimintoihin.",
+      "A spacious open floor designed for dance classes, rehearsals, workshops and other movement-based activities.",
     image: "/classes/g18.jpg",
-    imageAlt: "84 m² tanssistudio Tango Club Helsingissä",
+    imageAlt: "84 m² dance studio at Tango Club Helsinki in Helsinki",
   },
   {
     number: "02",
-    title: "Ammattitason puulattia",
+    title: "Professional Wooden Floor",
     description:
-      "Ammattitason puulattia, joka tarjoaa miellyttävän alustan liikkumiseen ja säännölliseen tanssiharjoitteluun.",
+      "A professional wooden dance floor designed for comfortable movement and regular dance use.",
     image: "/heroRent2.jpg",
-    imageAlt: "Ammattitason puulattia Tango Club Helsingin tanssistudiossa",
+    imageAlt: "Professional wooden dance floor at Tango Club Helsinki",
   },
   {
     number: "03",
-    title: "Suuret seinäpeilit",
+    title: "Large Wall Mirrors",
     description:
-      "Suuret seinäpeilit tarjoavat hyvän näkyvyyden harjoitteluun, opettamiseen, koreografioiden työstämiseen ja ryhmäharjoituksiin.",
+      "Large wall mirrors provide clear visibility for training, teaching, choreography and rehearsals.",
     image: "/classes/g17.jpg",
-    imageAlt: "Suuret peilit Tango Club Helsingin tanssistudiossa",
+    imageAlt: "Large mirrors inside the Tango Club Helsinki dance studio",
   },
   {
     number: "04",
-    title: "Ohjelmoitava LED-valaistus",
+    title: "Programmable LED Lighting",
     description:
-      "Yhdeksän ohjelmoitavaa LED-valoa mahdollistavat erilaiset tunnelmat tanssitunneille, harjoituksiin ja luoviin projekteihin.",
+      "Nine programmable LED lights allow you to create different atmospheres for classes, rehearsals and creative projects.",
     image: "/classes/g14.jpg",
-    imageAlt: "Ohjelmoitava LED-valaistus Tango Club Helsingin studiossa",
+    imageAlt: "Programmable LED lighting inside Tango Club Helsinki studio",
   },
   {
     number: "05",
-    title: "Oleskelutila & virvokkeet",
+    title: "Lounge & Refreshments",
     description:
-      "Studion käyttäjien käytössä on viihtyisä oleskelutila, jossa on kahvinkeitin, mikroaaltouuni ja jääkaappi.",
+      "A comfortable lounge area with a coffee machine, microwave and refrigerator is available for studio users.",
     image: "/classes/g9.jpg",
-    imageAlt: "Oleskelutila Tango Club Helsingin tanssistudiossa",
+    imageAlt: "Lounge area inside Tango Club Helsinki studio",
   },
 ];
 
 export const faqs = [
   {
-    question: "Kuinka paljon studion vuokraus maksaa?",
+    question: "How much does it cost to rent the studio?",
     answer:
-      "Arkisin ryhmävuokrauksen hinta on 20 € tunnilta. Yksilöharjoittelun ja yksityistuntien hinta on 10 € tunnilta. Viikonloppuvarauksilla ja yksityistilaisuuksilla on eri hinnat. Ota yhteyttä ja pyydä tarjous.",
+      "During weekdays, group rentals are €20 per hour. Individual training and private lessons are €10 per hour. Weekend bookings and private events have different pricing, so please contact us for a quote.",
   },
   {
-    question: "Kuinka monta henkilöä studioon mahtuu?",
+    question: "How many people can the studio accommodate?",
     answer:
-      "Studio on kooltaan 84 m² ja siihen mahtuu eri kokoisia ryhmiä toiminnasta riippuen. Esimerkiksi paritanssi vaatii enemmän tilaa henkilöä kohden kuin soolotanssi tai muu liikunta. Jos suunnittelet tiettyä tuntia tai tapahtumaa, ota yhteyttä, niin autamme arvioimaan sopivan osallistujamäärän.",
+      "The studio is 84 m² and can accommodate different group sizes depending on the activity. For example, couple dancing requires more space per person than solo dance or fitness activities. Contact us if you are planning a specific class or event and we can help you estimate the suitable capacity.",
   },
   {
-    question: "Voinko vuokrata studion viikoittaista tuntia varten?",
+    question: "Can I rent the studio for a weekly class?",
     answer:
-      "Kyllä. Studio on käytettävissä myös säännöllisiin viikoittaisiin varauksiin. Kerro meille toivomasi päivä, kellonaika ja toiminnan tyyppi, niin tarkistamme saatavuuden ja voimme sopia järjestelyistä.",
+      "Yes. The studio is available for recurring weekly bookings. Please contact us with your preferred day, time and type of activity so we can check availability and discuss the arrangement.",
   },
   {
-    question: "Voinko vuokrata studion yksityistunteja varten?",
+    question: "Can I use the studio for private lessons?",
     answer:
-      "Kyllä. Yksilöharjoittelua ja yksityistunteja voi varata studion vapaiden vuokrausaikojen puitteissa. Yksilöharjoittelun hinta arkisin on 10 € tunnilta.",
+      "Yes. Individual training and private lessons can be booked during the available rental hours. The rate for individual training is €10 per hour on weekdays.",
   },
   {
-    question: "Voinko käyttää studiota valokuvaukseen tai videokuvaukseen?",
+    question: "Can I use the studio for photography or filming?",
     answer:
-      "Kyllä. Studiota voi käyttää valokuvaukseen, videokuvaukseen ja sisällöntuotantoon. Ohjelmoitava LED-valaistus, suuret peilit ja avoin 84 m² lattiatila sopivat monenlaisiin luoviin projekteihin. Ota yhteyttä, jos suunnittelet yksityistilaisuutta tai erityistuotantoa.",
+      "Yes. The studio can be used for photography, filming and content creation. The programmable LED lighting, large mirrors and open 84 m² floor make it suitable for a variety of creative projects. Please contact us for private events or special productions.",
   },
   {
-    question: "Voinko vuokrata studion viikonloppuisin?",
+    question: "Can I rent the studio on weekends?",
     answer:
-      "Kyllä, viikonloppuvuokrauksia voi olla saatavilla aikataulun mukaan. Viikonloppuvarauksilla ja yksityistilaisuuksilla on eri hinnat. Ota yhteyttä ja pyydä saatavuus sekä tarjous.",
+      "Yes, weekend rentals may be available depending on our schedule. Weekend bookings and private events have different pricing, so please contact us to request availability and a quote.",
   },
   {
-    question: "Voinko peruuttaa varaukseni?",
+    question: "Can I cancel my booking?",
     answer:
-      "Kyllä. Varauksen voi peruuttaa maksutta viimeistään 24 tuntia ennen varattua aikaa. Alle 24 tuntia ennen varausta tehdyt peruutukset, mukaan lukien saman päivän peruutukset, veloitetaan kokonaisuudessaan.",
+      "Yes. Bookings can be cancelled free of charge up to 24 hours before the scheduled rental. Cancellations made less than 24 hours before the booking, including same-day cancellations, are charged in full.",
   },
   {
-    question: "Mitä varusteita studiossa on?",
+    question: "What equipment is available in the studio?",
     answer:
-      "Studiossa on ammattitason puulattia, suuret seinäpeilit, ohjelmoitava LED-valaistus, viihtyisä oleskelutila, kahvinkeitin, mikroaaltouuni, jääkaappi, yksityinen suihku, hyvä ilmanvaihto sekä pieni määrä kuntosalivälineitä lämmittelyä varten.",
+      "The studio has a professional wooden dance floor, large wall mirrors, programmable LED lighting, a comfortable lounge area, coffee machine, microwave, refrigerator, private shower, good ventilation and small gym equipment for warm-up.",
   },
   {
-    question: "Millaisia tanssikenkiä voin käyttää?",
+    question: "What kind of shoes can I wear?",
     answer:
-      "Tanssilattialla saa käyttää vain puhtaita sisäkenkiä tai sukkia. Ulkokenkien tai lattiaa naarmuttavien tai jälkiä jättävien jalkineiden käyttö ei ole sallittua.",
+      "Only clean indoor shoes or socks are allowed on the dance floor. Please do not use outdoor shoes or footwear that could damage or mark the floor.",
   },
   {
-    question: "Miten voin pyytää varausta?",
+    question: "How do I request a booking?",
     answer:
-      "Käytä tällä sivulla olevaa varauspyyntöpainiketta ja täytä lomakkeeseen toivomasi päivämäärä, kellonaika ja toiminnan tyyppi. Tarkistamme saatavuuden ja palaamme asiaan yksityiskohdista.",
+      "Use the Request a Booking button on this page and complete the booking form with your preferred date, time and activity. We'll check availability and get back to you with the details.",
   },
 ];
 
 export const studioGallery = [
   {
     src: "/heroRent.jpg",
-    alt: "Tanssistudio vuokralle Tango Club Helsingissä",
+    alt: "Dance studio for rent at Tango Club Helsinki",
   },
   {
     src: "/classes/g22.jpg",
-    alt: "Tanssitunti Tango Club Helsingin studiossa",
+    alt: "Dance class at Tango Club Helsinki studio in Helsinki",
   },
   {
     src: "/classes/g8.jpg",
-    alt: "Paritanssia Tango Club Helsingin tanssistudiossa",
+    alt: "Couples dancing inside Tango Club Helsinki studio",
   },
   {
     src: "/classes/g11.jpg",
-    alt: "Tanssiharjoittelu Tango Club Helsingissä",
+    alt: "Dance training session at Tango Club Helsinki",
   },
   {
     src: "/classes/g17.jpg",
-    alt: "Tanssijoita Tango Club Helsingin studiossa",
+    alt: "Dancers using the studio space at Tango Club Helsinki",
   },
 ];

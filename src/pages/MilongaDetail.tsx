@@ -273,6 +273,7 @@ const MilongaDetail = () => {
                   className="aspect-[4/3] overflow-hidden rounded-[var(--radius)] bg-muted"
                 >
                   <img
+                    loading="lazy"
                     src={g.src}
                     alt=""
                     className="w-full h-full object-cover"

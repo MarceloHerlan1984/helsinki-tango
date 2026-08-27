@@ -19,8 +19,6 @@ interface FAQSectionProps {
   faqs: FAQItem[];
   ctaTitle?: string;
   ctaDescription?: string;
-  ctaButtonText?: string;
-  ctaButtonHref?: string;
   action?: React.ReactNode;
   buttonText: string;
   bookingService: BookingService;
@@ -32,8 +30,6 @@ export default function FAQSection({
   faqs,
   ctaTitle = "Still have questions?",
   ctaDescription = "We're happy to help! Send us a message and we'll get back to you as soon as possible.",
-  ctaButtonText = "Contact Us",
-  ctaButtonHref = "/contact",
   buttonText,
   bookingService,
 }: FAQSectionProps) {

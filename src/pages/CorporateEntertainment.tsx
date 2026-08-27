@@ -5,17 +5,11 @@ import Header from "@/components/Header";
 import Section from "@/components/Section";
 import { BOOKING_SERVICES } from "@/config/booking";
 
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
-import { weddingFaq } from "@/data/wedding";
 import SEO from "@/components/SEO";
 import { Card } from "@/components/ui/card";
 import FAQSection from "./FAQSection";
 import { corporateFaqs } from "@/data/services";
+import Img from "@/components/Img";
 
 function CorporateEntertainment() {
   return (
@@ -107,13 +101,14 @@ function CorporateEntertainment() {
       </Section>
       <Section className="pt-8">
         <AppearOnScroll>
-          <img
+          <Img
             src="/corporate.jpeg"
             alt="Argentine tango performance at a corporate event in Helsinki"
             width={1600}
             height={900}
             loading="eager"
             className="w-full rounded-[var(--radius)] object-cover"
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -146,10 +141,12 @@ function CorporateEntertainment() {
           </AppearOnScroll>
 
           <AppearOnScroll delay={150}>
-            <img
+            <Img
+              loading="lazy"
               src="/classes/g23.jpg"
               alt="Professional Argentine tango performance at a corporate event"
               className="w-full rounded-[var(--radius)] object-cover"
+              sizes="100vw"
             />
           </AppearOnScroll>
         </div>

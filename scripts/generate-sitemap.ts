@@ -5,6 +5,7 @@
 import { writeFileSync } from "fs";
 import { resolve } from "path";
 import { createClient } from "@sanity/client";
+import { ROUTE_PAIRS } from "../src/config/i18nRoutes";
 
 const BASE_URL = "https://www.tangoclubhelsinki.com";
 
@@ -20,12 +21,13 @@ interface SitemapEntry {
 }
 
 // Only canonical, indexable, public pages belong here.
-// Excluded on purpose: /registration, /privacy, /terms, /admin*, 404
-// (noindex), /beginner-classes (canonical -> /beginners), and the SEO
-// landing slugs that have no content module yet (thin pages).
+// Excluded on purpose: /registration, /privacy, /terms, 404
+// (noindex) and the SEO landing slugs that have no content module yet
+// (thin pages). /beginner-classes SI entra: su canonical apuntaba a
+// /beginners y ahora se referencia a si misma, con titulo y descripcion
+// propios, asi que es una pagina indexable por derecho propio.
 const staticEntries: SitemapEntry[] = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
-  { path: "/fi", changefreq: "weekly", priority: "1.0" },
   { path: "/classes", changefreq: "weekly", priority: "0.9" },
   { path: "/events", changefreq: "weekly", priority: "0.9" },
   { path: "/milongas", changefreq: "weekly", priority: "0.9" },
@@ -43,6 +45,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/contact", changefreq: "yearly", priority: "0.5" },
   { path: "/learn-argentine-tango", changefreq: "monthly", priority: "0.9" },
   { path: "/beginners", changefreq: "monthly", priority: "0.8" },
+  { path: "/beginner-classes", changefreq: "weekly", priority: "0.7" },
   { path: "/neotango", changefreq: "monthly", priority: "0.8" },
   { path: "/private-tango-lesson", changefreq: "monthly", priority: "0.8" },
   {
@@ -61,6 +64,29 @@ const staticEntries: SitemapEntry[] = [
     priority: "0.8",
   })),
 ];
+
+/**
+ * Las URLs finlandesas salen de ROUTE_PAIRS, la misma fuente que alimenta los
+ * hreflang y el selector de idioma. Antes eran una lista a mano y quedó
+ * desactualizada: el sitemap anunciaba una sola página en finés ("/fi") cuando
+ * ya existían veintiuna, así que Google no tenía cómo descubrir el resto.
+ *
+ * Cada gemela finlandesa hereda la prioridad de su par inglesa cuando esa par
+ * está en la lista de arriba; si la inglesa se excluyó a propósito, la finlandesa
+ * también queda afuera.
+ */
+const englishPriority = new Map(staticEntries.map((e) => [e.path, e]));
+
+const finnishEntries: SitemapEntry[] = ROUTE_PAIRS.filter((pair) =>
+  englishPriority.has(pair.en),
+).map((pair) => {
+  const twin = englishPriority.get(pair.en)!;
+  return {
+    path: pair.fi,
+    changefreq: twin.changefreq,
+    priority: twin.priority,
+  };
+});
 
 async function fetchEventEntries(): Promise<SitemapEntry[]> {
   if (!SANITY_PROJECT_ID) return [];
@@ -137,9 +163,9 @@ function generateSitemap(entries: SitemapEntry[]) {
 
 (async () => {
   const [eventEntries, milongaEntries] = await Promise.all([fetchEventEntries(), fetchMilongaEntries()]);
-  const all = [...staticEntries, ...eventEntries, ...milongaEntries];
+  const all = [...staticEntries, ...finnishEntries, ...eventEntries, ...milongaEntries];
   writeFileSync(resolve("public/sitemap.xml"), generateSitemap(all));
   console.log(
-    `sitemap.xml written (${all.length} entries, ${eventEntries.length} events, ${milongaEntries.length} milongas)`,
+    `sitemap.xml written (${all.length} entries, ${finnishEntries.length} finnish, ${eventEntries.length} events, ${milongaEntries.length} milongas)`,
   );
 })();

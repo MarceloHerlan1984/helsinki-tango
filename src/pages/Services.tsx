@@ -5,7 +5,6 @@ import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
 
-import RentStudioDialog from "@/components/RentStudioDialog";
 import {
   Accordion,
   AccordionContent,
@@ -13,9 +12,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import BookingButton from "@/components/BookingButton";
-import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { defaultCls } from "@/lib/defaultCls";
 
 const services = [
   {
@@ -213,6 +210,7 @@ export default function Services() {
                 className="overflow-hidden rounded-[28px] border border-border"
               >
                 <img
+                  loading="lazy"
                   src={service.image}
                   alt={service.title}
                   className="aspect-[4/3] w-full object-cover"

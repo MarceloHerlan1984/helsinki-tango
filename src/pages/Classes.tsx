@@ -4,9 +4,7 @@ import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import { pricing, weeklyClasses } from "@/data/classes";
-import { format } from "date-fns";
-import { Button } from "@/components/ui/button";
+import { pricing } from "@/data/classes";
 import { Link } from "react-router-dom";
 import FAQ from "./FAQ";
 import {
@@ -18,6 +16,7 @@ import {
 } from "@/components/ui/carousel";
 import { Quote, Star } from "lucide-react";
 import CTA from "@/components/CTA";
+import Img from "@/components/Img";
 
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
@@ -68,10 +67,7 @@ const testimonials = [
 ];
 
 const Classes = () => {
-  useEffect(() => {
-    document.title =
-      "Argentine Tango Classes in Helsinki — Tango Club Helsinki";
-  }, []);
+  useEffect(() => {}, []);
 
   return (
     <div className="min-h-screen bg-background">
@@ -100,13 +96,14 @@ const Classes = () => {
       </Section>
       <Section>
         <AppearOnScroll className="w-full mt-4 ">
-          <img
+          <Img
             src="/classes/g10.jpg"
             alt="Beginner Argentine Tango class in Helsinki"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16/9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -275,13 +272,14 @@ const Classes = () => {
       </Section>
       <Section>
         <AppearOnScroll className="w-full mt-12 mb-16">
-          <img
+          <Img
             src="/classes/g26.jpg"
             alt="Beginner Argentine Tango class in Helsinki"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16/9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -454,10 +452,12 @@ const Classes = () => {
               className="group overflow-hidden rounded-[var(--radius)] border border-border bg-card transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl"
             >
               <div className="relative aspect-[4/5] overflow-hidden">
-                <img
+                <Img
+                  loading="lazy"
                   src="/classes/ale4.jpg"
                   alt="Alejandro Herlan"
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  sizes="100vw"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
@@ -496,10 +496,12 @@ const Classes = () => {
               className="group overflow-hidden rounded-[var(--radius)] border border-border bg-card transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl"
             >
               <div className="relative aspect-[4/5] overflow-hidden">
-                <img
+                <Img
+                  loading="lazy"
                   src="/classes/hanna.jpg"
                   alt="Anna Koroleva-Herlan"
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  sizes="100vw"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />

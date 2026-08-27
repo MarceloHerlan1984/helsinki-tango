@@ -20,12 +20,19 @@ interface ArticleHeaderProps {
   className?: string;
 }
 
-export function ArticleHeader({ title, date, author, className = "" }: ArticleHeaderProps) {
+export function ArticleHeader({
+  title,
+  date,
+  author,
+  className = "",
+}: ArticleHeaderProps) {
   return (
     <header
       className={`box-content max-w-[138rem] px-4 md:px-[calc(18vw-10rem)] mx-auto flex flex-col items-center mt-[4.5rem] xl:mt-[6rem] ${className}`}
     >
-      <time className="block order-[-1] text-[#545465] text-[1.8rem]">{date}</time>
+      <time className="block order-[-1] text-[#545465] text-[1.8rem]">
+        {date}
+      </time>
 
       <h1 className="inline-block max-w-[100rem] mt-0 mb-[0.5em] text-[3.4rem] md:text-[4.2rem] lg:text-[6rem] font-semibold tracking-[-0.01em] leading-[1.2] md:leading-[1] text-center">
         {title}
@@ -34,7 +41,7 @@ export function ArticleHeader({ title, date, author, className = "" }: ArticleHe
       <address className="not-italic">
         <div className="inline-block overflow-hidden w-[6rem] rounded-full mr-[2rem] align-middle relative">
           <div className="block pb-[100%] bg-gray-200 content-['']" />
-          <img
+          <img loading="lazy"
             src={author.avatar}
             alt={author.name}
             className="absolute top-0 left-0 w-full h-full object-contain rounded-full max-w-full transition-opacity duration-300 ease-in-out"
@@ -57,9 +64,11 @@ interface ArticleHeroProps {
 
 export function ArticleHero({ image, alt, className = "" }: ArticleHeroProps) {
   return (
-    <figure className={`relative flex overflow-hidden w-full mt-[3rem] md:mt-[4.5rem] lg:mt-[6rem] ${className}`}>
+    <figure
+      className={`relative flex overflow-hidden w-full mt-[3rem] md:mt-[4.5rem] lg:mt-[6rem] ${className}`}
+    >
       <picture className="flex w-full justify-center">
-        <img
+        <img loading="lazy"
           src={image}
           alt={alt}
           className="top-0 left-0 max-w-full w-full aspect-[2/1] xl:aspect-[16/5] object-cover"
@@ -74,7 +83,10 @@ interface ArticleContainerProps {
   className?: string;
 }
 
-export function ArticleContainer({ children, className = "" }: ArticleContainerProps) {
+export function ArticleContainer({
+  children,
+  className = "",
+}: ArticleContainerProps) {
   return (
     <div
       className={`box-content max-w-[64rem] px-4 md:px-[calc(18vw-10rem)] mx-auto relative leading-[1.6] mt-[2rem] md:mt-[3rem] lg:mt-[6rem] ${className}`}
@@ -91,7 +103,12 @@ interface TopSharesProps {
   className?: string;
 }
 
-export function TopShares({ facebookUrl, twitterUrl, linkedinUrl, className = "" }: TopSharesProps) {
+export function TopShares({
+  facebookUrl,
+  twitterUrl,
+  linkedinUrl,
+  className = "",
+}: TopSharesProps) {
   return (
     <div className={`${className} relative`}>
       <div className="flex w-[12rem] xl:w-[17rem] justify-between mx-auto mb-[2rem] xl:absolute xl:top-[-0.6rem] xl:left-0 xl:w-auto xl:pr-[3rem] xl:transform xl:-translate-x-full xl:flex-col xl:h-[17rem] xl:justify-evenly">
@@ -168,7 +185,10 @@ interface ArticleContentProps {
   className?: string;
 }
 
-export function ArticleContent({ children, className = "" }: ArticleContentProps) {
+export function ArticleContent({
+  children,
+  className = "",
+}: ArticleContentProps) {
   return (
     <div
       className={`

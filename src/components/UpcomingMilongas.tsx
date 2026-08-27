@@ -3,13 +3,12 @@ import { Link } from "react-router-dom";
 import { format } from "date-fns";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
-import {
-  sanityClient,
-  sanityEnabled,
-  urlFor,
-  milongasQuery,
-  type SanityMilonga,
-} from "@/lib/sanity";
+// Sólo el tipo: los import de tipo se borran al compilar, así que esta línea
+// no arrastra el cliente de Sanity al bundle inicial. Los valores se cargan
+// dinámicamente dentro del efecto.
+import type { SanityMilonga } from "@/lib/sanity";
+
+type UrlFor = typeof import("@/lib/sanity").urlFor;
 import InviteFriend from "./InviteFriend";
 
 type MilongaCard = {
@@ -22,7 +21,7 @@ type MilongaCard = {
   image: string | null;
 };
 
-function fromSanity(m: SanityMilonga): MilongaCard | null {
+function fromSanity(m: SanityMilonga, urlFor: UrlFor): MilongaCard | null {
   const slug = m.slug?.current;
   if (!slug) return null;
   return {
@@ -44,6 +43,14 @@ export default function UpcomingMilongas() {
 
   useEffect(() => {
     (async () => {
+      /*
+        @sanity/client arrastra rxjs y ronda los 190 kB. Esta sección no muestra
+        nada hasta que la consulta responde —más abajo devuelve null si no hay
+        milongas—, así que no tiene sentido que su código viaje en la carga
+        inicial de la portada.
+      */
+      const { sanityClient, sanityEnabled, urlFor, milongasQuery } =
+        await import("@/lib/sanity");
       if (!sanityEnabled || !sanityClient) {
         setReady(true);
         return;
@@ -54,7 +61,7 @@ export default function UpcomingMilongas() {
         today.setHours(0, 0, 0, 0);
         const upcoming = (data ?? [])
           .filter((m) => new Date(m.date) >= today)
-          .map(fromSanity)
+          .map((m) => fromSanity(m, urlFor))
           .filter(Boolean) as MilongaCard[];
         setItems(upcoming.slice(0, 3));
       } catch (err) {
@@ -99,7 +106,7 @@ export default function UpcomingMilongas() {
             <Link to={`/milongas/${m.slug}`} className="flex flex-1 flex-col">
               <div className="relative w-full overflow-hidden rounded-[var(--radius)] mb-5">
                 {m.image && (
-                  <img
+                  <img loading="lazy"
                     src={m.image}
                     alt={m.title}
                     style={{

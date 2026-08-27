@@ -53,14 +53,16 @@ const Blog = () => {
   const articles = [
     {
       title: "Minimalist Interior Spaces",
-      description: "Clean lines and open concepts that redefine contemporary living.",
+      description:
+        "Clean lines and open concepts that redefine contemporary living.",
       image: blog2,
       tag: "Home",
       slug: "mlmo-architectural-renaissance",
     },
     {
       title: "Light and Shadow in Design",
-      description: "How natural light transforms architectural spaces throughout the day.",
+      description:
+        "How natural light transforms architectural spaces throughout the day.",
       image: blog3,
       tag: "Wellness",
       slug: "mlmo-architectural-renaissance",
@@ -81,7 +83,8 @@ const Blog = () => {
     },
     {
       title: "Geometric Facades",
-      description: "Bold angular designs that make powerful architectural statements.",
+      description:
+        "Bold angular designs that make powerful architectural statements.",
       image: blog8,
       tag: "Fashion",
       slug: "mlmo-architectural-renaissance",
@@ -91,25 +94,29 @@ const Blog = () => {
   const opinions = [
     {
       title: "Finding Balance in a Busy World",
-      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
+      avatar:
+        "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
       author: "Emma Thompson",
       slug: "mlmo-architectural-renaissance",
     },
     {
       title: "The Joy of Slow Living",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
+      avatar:
+        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
       author: "Marcus Chen",
       slug: "mlmo-architectural-renaissance",
     },
     {
       title: "Building Meaningful Connections",
-      avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80",
+      avatar:
+        "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80",
       author: "Sofia Rodriguez",
       slug: "mlmo-architectural-renaissance",
     },
     {
       title: "Embracing Change & Growth",
-      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80",
+      avatar:
+        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80",
       author: "James Wilson",
       slug: "mlmo-architectural-renaissance",
     },
@@ -118,7 +125,8 @@ const Blog = () => {
   const allArticles = [
     {
       title: "Glass Box Living",
-      description: "Transparent walls that blur the boundary between indoors and outdoors.",
+      description:
+        "Transparent walls that blur the boundary between indoors and outdoors.",
       image: blog5,
       tag: "Home",
       slug: "mlmo-architectural-renaissance",
@@ -139,7 +147,8 @@ const Blog = () => {
     },
     {
       title: "Geometric Facades",
-      description: "Bold angular designs that make powerful architectural statements.",
+      description:
+        "Bold angular designs that make powerful architectural statements.",
       image: blog8,
       tag: "Fashion",
       slug: "mlmo-architectural-renaissance",
@@ -188,7 +197,8 @@ const Blog = () => {
     },
     {
       title: "Statement Staircases",
-      description: "Sculptural elements that become the focal point of any space.",
+      description:
+        "Sculptural elements that become the focal point of any space.",
       image: blog5,
       tag: "Fashion",
       slug: "mlmo-architectural-renaissance",
@@ -237,7 +247,8 @@ const Blog = () => {
     },
     {
       title: "Window Wall Designs",
-      description: "Floor-to-ceiling glass for maximum views and natural light.",
+      description:
+        "Floor-to-ceiling glass for maximum views and natural light.",
       image: blog2,
       tag: "Home",
       slug: "mlmo-architectural-renaissance",
@@ -332,6 +343,7 @@ const Blog = () => {
               <article className="h-full">
                 <div className="relative w-[60px] h-[60px] rounded-full overflow-hidden bg-muted mb-4">
                   <img
+                    loading="lazy"
                     src={opinion.avatar}
                     alt={opinion.author}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -379,7 +391,15 @@ const Blog = () => {
             marginRight: "calc(-50vw + 50%)",
           }}
         >
-          {["All", "Wellness", "Home", "Travel", "Food", "Fashion", "Lifestyle"].map((category) => (
+          {[
+            "All",
+            "Wellness",
+            "Home",
+            "Travel",
+            "Food",
+            "Fashion",
+            "Lifestyle",
+          ].map((category) => (
             <button
               key={category}
               onClick={() => setSelectedCategory(category)}
@@ -396,11 +416,18 @@ const Blog = () => {
 
         <div className="grid list-none gap-x-16 gap-y-24 py-8 text-left sm:grid-cols-2 lg:grid-cols-3">
           {allArticles
-            .filter((article) => selectedCategory === "All" || article.tag === selectedCategory)
+            .filter(
+              (article) =>
+                selectedCategory === "All" || article.tag === selectedCategory,
+            )
             .map((article, index) => (
               <div
                 key={index}
-                ref={(el) => (articlesRef.current[articles.length + opinions.length + index] = el)}
+                ref={(el) =>
+                  (articlesRef.current[
+                    articles.length + opinions.length + index
+                  ] = el)
+                }
                 className="blog-feed__item"
                 style={{
                   animationDelay: `${(index % 3) * 150}ms`,

@@ -13,6 +13,7 @@ import {
 } from "@/components/ui/accordion";
 import { weddingFaq } from "@/data/wedding";
 import SEO from "@/components/SEO";
+import Img from "@/components/Img";
 
 function WeddingDance() {
   return (
@@ -120,10 +121,11 @@ function WeddingDance() {
       </Section>
       <Section className="pt-8">
         <AppearOnScroll>
-          <img
+          <Img
             src="/wedding/w1.jpg"
             alt="Bride and groom dancing their first dance"
             className="w-full rounded-[var(--radius)] object-cover"
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -342,50 +344,62 @@ function WeddingDance() {
 
         <div className="grid grid-cols-12 gap-5">
           <AppearOnScroll className="col-span-12">
-            <img
+            <Img
+              loading="lazy"
               src="/wedding/wed8.jpeg"
               alt="Bride and groom sharing their first dance"
               className="w-full aspect-[16/9] rounded-[var(--radius)] object-cover"
+              sizes="100vw"
             />
           </AppearOnScroll>
 
           <AppearOnScroll delay={100} className="col-span-12 md:col-span-6">
-            <img
+            <Img
+              loading="lazy"
               src="/wedding/wed3.jpg"
               alt="Bride and groom dancing together"
               className="w-full aspect-[4/5] rounded-[var(--radius)] object-cover"
+              sizes="100vw"
             />
           </AppearOnScroll>
 
           <AppearOnScroll delay={200} className="col-span-12 md:col-span-6">
-            <img
+            <Img
+              loading="lazy"
               src="/wedding/wed4.jpg"
               alt="Romantic first dance"
               className="w-full aspect-[4/5] rounded-[var(--radius)] object-cover"
+              sizes="100vw"
             />
           </AppearOnScroll>
 
           <AppearOnScroll delay={300} className="col-span-12 md:col-span-4">
-            <img
+            <Img
+              loading="lazy"
               src="/wedding/wed5.jpg"
               alt="Wedding dance embrace"
               className="w-full aspect-square rounded-[var(--radius)] object-cover"
+              sizes="100vw"
             />
           </AppearOnScroll>
 
           <AppearOnScroll delay={400} className="col-span-12 md:col-span-4">
-            <img
+            <Img
+              loading="lazy"
               src="/wedding/wed6.jpeg"
               alt="Bride smiling during first dance"
               className="w-full aspect-square rounded-[var(--radius)] object-cover"
+              sizes="100vw"
             />
           </AppearOnScroll>
 
           <AppearOnScroll delay={500} className="col-span-12 md:col-span-4">
-            <img
+            <Img
+              loading="lazy"
               src="/wedding/wed7.jpeg"
               alt="Elegant wedding dance"
               className="w-full aspect-square rounded-[var(--radius)] object-cover"
+              sizes="100vw"
             />
           </AppearOnScroll>
         </div>

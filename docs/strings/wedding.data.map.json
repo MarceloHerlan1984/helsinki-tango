@@ -1,0 +1,78 @@
+{
+  "source": "src/data/wedding.ts",
+  "count": 12,
+  "entries": [
+    {
+      "n": 1,
+      "key": "question",
+      "line": 3,
+      "raw": "How does the process begin?"
+    },
+    {
+      "n": 2,
+      "key": "answer",
+      "line": 5,
+      "raw": "We start with a complimentary 30-minute online meeting where we get to know you as a couple, discuss your wedding plans, your music preferences and any ideas you already have. This helps us design a first dance that truly reflects your personalities and vision."
+    },
+    {
+      "n": 3,
+      "key": "question",
+      "line": 8,
+      "raw": "Do we need any previous dance experience?"
+    },
+    {
+      "n": 4,
+      "key": "answer",
+      "line": 10,
+      "raw": "Not at all. Most couples we teach have never danced before. Every lesson is tailored to your experience level, making the process enjoyable, relaxed and easy to follow."
+    },
+    {
+      "n": 5,
+      "key": "question",
+      "line": 13,
+      "raw": "How many lessons do we usually need?"
+    },
+    {
+      "n": 6,
+      "key": "answer",
+      "line": 15,
+      "raw": "Most couples achieve a beautiful and confident first dance in 3–6 private lessons. The exact number depends on your goals, the complexity of the choreography and your previous experience."
+    },
+    {
+      "n": 7,
+      "key": "question",
+      "line": 18,
+      "raw": "Can we dance to our own song?"
+    },
+    {
+      "n": 8,
+      "key": "answer",
+      "line": 20,
+      "raw": "Absolutely. Your choreography is created around the music that is meaningful to you. Whether it's a romantic ballad, a timeless classic or something completely unique, we'll make it work beautifully."
+    },
+    {
+      "n": 9,
+      "key": "question",
+      "line": 23,
+      "raw": "When should we start preparing for our wedding dance?"
+    },
+    {
+      "n": 10,
+      "key": "answer",
+      "line": 25,
+      "raw": "We recommend starting two to four months before your wedding. This gives you plenty of time to learn comfortably and enjoy the process without feeling rushed. If your wedding is sooner, we can also create an express plan."
+    },
+    {
+      "n": 11,
+      "key": "question",
+      "line": 28,
+      "raw": "Where are the lessons held?"
+    },
+    {
+      "n": 12,
+      "key": "answer",
+      "line": 30,
+      "raw": "Private lessons take place at Tango Club Helsinki in our comfortable dance studio in Helsinki. Lessons are arranged by appointment to fit your schedule."
+    }
+  ]
+}

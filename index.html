@@ -4,8 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="msvalidate.01" content="0EBA4F2AC1BC86E5DA14A35BE3481FA0" />
+
+    <!--
+      Los preconnect van ANTES que cualquier hoja de estilos: así el saludo de
+      DNS + TLS con los CDN de fuentes ocurre en paralelo con la descarga del
+      HTML, en vez de arrancar recién cuando el parser encuentra el <link>.
+      Las fuentes reales no salen del mismo host que el CSS que las declara
+      (api.fontshare.com sirve el CSS, cdn.fontshare.com los .woff2), por eso
+      hay que anunciar los dos.
+    -->
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!--
+      No hay <link> al favicon.svg: ese archivo es un PNG de 1000x1000 metido en
+      base64, pesa 75 kB y el navegador lo prefiere sobre el .ico por ser
+      "vectorial". Se bajaba en toda pagina y competia por ancho de banda con la
+      imagen LCP. Con el .ico y los PNG alcanza y sobra.
+    -->
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
     <link
       rel="icon"
@@ -16,16 +35,74 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
 
+    <script>
+      /*
+        La foto grande de las dos portadas es el elemento LCP. Al ser una SPA, el
+        navegador no se entera de que existe hasta que React monta y pinta el
+        <img>, o sea después de bajar y ejecutar el bundle. Pedirla acá, durante
+        el parseo del HTML, la adelanta varios segundos en conexión móvil.
+
+        Va con guarda por ruta: si se pusiera un <link rel="preload"> suelto,
+        todas las demás páginas se bajarían bytes que no usan.
+
+        OJO CON EL srcset: el hero se pinta con <picture> y derivados WebP, así
+        que un preload a `/herophoto.jpeg` a secas NO sirve — se bajaban las dos
+        cosas, 207 kB de JPEG que nadie muestra más los 92 kB del WebP que sí.
+        Con `imagesrcset` + `imagesizes` el preload corre el mismo algoritmo de
+        selección que el <picture> y termina pidiendo exactamente el archivo que
+        se va a usar. Los anchos tienen que seguir a los que genera
+        scripts/generate-image-variants.mjs para `/herophoto.jpeg`.
+      */
+      (function () {
+        var path = location.pathname.replace(/\/+$/, "");
+        if (path !== "" && path !== "/fi") return;
+        var link = document.createElement("link");
+        link.rel = "preload";
+        link.as = "image";
+        link.type = "image/webp";
+        link.setAttribute(
+          "imagesrcset",
+          "/herophoto-400.webp 400w, /herophoto-800.webp 800w",
+        );
+        link.setAttribute("imagesizes", "100vw");
+        link.fetchPriority = "high";
+        document.head.appendChild(link);
+      })();
+    </script>
+
+    <!--
+      Las hojas de fuentes se cargan sin bloquear el pintado.
+
+      `media="print"` hace que el navegador la baje con prioridad baja y sin
+      frenar el render; cuando llega, el onload la pasa a `all` y se aplica.
+      Antes estas dos hojas bloqueaban el primer pintado unos 800 ms cada una.
+
+      El intercambio de fuente ya estaba aceptado: las dos URLs piden
+      `display=swap`, o sea que el texto ya se mostraba con la tipografía de
+      respaldo mientras llegaba la definitiva. Esto sólo adelanta ese momento.
+    -->
     <link
-      href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap"
       rel="stylesheet"
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap"
-      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap"
+      />
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap"
+      />
+    </noscript>
   </head>
 
   <body>

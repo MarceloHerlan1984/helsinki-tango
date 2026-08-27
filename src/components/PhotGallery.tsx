@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import Img from "@/components/Img";
 
 interface GalleryImage {
   src: string;
@@ -99,11 +100,12 @@ export default function PhotoGallery({
               className="group relative block w-full overflow-hidden rounded-xl bg-neutral-100 shadow-sm ring-1 ring-black/5 transition-all duration-500 ease-out hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 dark:bg-neutral-800 dark:focus-visible:ring-neutral-100"
             >
               <div className="aspect-[4/5] w-full overflow-hidden">
-                <img
+                <Img
                   src={image.src}
                   alt={image.alt}
                   loading="lazy"
                   decoding="async"
+                  sizes="(min-width: 1024px) 33vw, 50vw"
                   onLoad={() =>
                     setLoaded((prev) => ({ ...prev, [index]: true }))
                   }
@@ -207,11 +209,12 @@ export default function PhotoGallery({
             onClick={(e) => e.stopPropagation()}
             className="flex max-h-full w-full max-w-5xl flex-col items-center gap-4"
           >
-            <img
+            <Img loading="lazy"
               key={active.src}
               src={active.src}
               alt={active.alt}
               className="max-h-[80vh] w-auto max-w-full rounded-lg object-contain shadow-2xl transition-opacity duration-300"
+              sizes="100vw"
             />
             <figcaption className="text-center text-sm text-white/80">
               {active.alt}

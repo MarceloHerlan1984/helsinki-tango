@@ -15,7 +15,8 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { useToast } from "@/hooks/use-toast";
-import { cn } from "@/lib/utils";
+import { useLocation } from "react-router-dom";
+import { localeOf, type Locale } from "@/config/i18nRoutes";
 
 type InviteFriendProps = {
   /** Override the shared title. Defaults to document.title. */
@@ -26,6 +27,43 @@ type InviteFriendProps = {
   variant?: "button" | "compact";
   /** Additional classes for the trigger wrapper. */
   className?: string;
+};
+
+/**
+ * Textos del botón, por idioma. El idioma sale de la ruta, igual que en
+ * BookingModal: una página /fi/... muestra el finés sin tener que pasar props.
+ * Los nombres de las apps (WhatsApp, Telegram, Facebook) no se traducen.
+ */
+const COPY: Record<
+  Locale,
+  {
+    invite: string;
+    shareVia: string;
+    email: string;
+    copyLink: string;
+    copied: string;
+    copyFailed: string;
+    message: string;
+  }
+> = {
+  en: {
+    invite: "Invite a friend",
+    shareVia: "Share via device",
+    email: "Email",
+    copyLink: "Copy link",
+    copied: "Link copied",
+    copyFailed: "Could not copy link",
+    message: "Check this out from Tango Club Helsinki.",
+  },
+  fi: {
+    invite: "Kutsu kaveri",
+    shareVia: "Jaa laitteella",
+    email: "Sähköposti",
+    copyLink: "Kopioi linkki",
+    copied: "Linkki kopioitu",
+    copyFailed: "Linkin kopiointi ei onnistunut",
+    message: "Katso tämä Tango Club Helsinki -sivustolta.",
+  },
 };
 
 const baseTrigger =
@@ -57,6 +95,8 @@ export default function InviteFriend({
   variant = "button",
   className,
 }: InviteFriendProps) {
+  const { pathname } = useLocation();
+  const t = COPY[localeOf(pathname)];
   const { toast } = useToast();
   const [copied, setCopied] = useState(false);
   const [shareUrl, setShareUrl] = useState("");
@@ -70,7 +110,7 @@ export default function InviteFriend({
     setCanShare("share" in navigator && typeof navigator.share === "function");
   }, [title]);
 
-  const shareMessage = message ?? "Check this out from Tango Club Helsinki.";
+  const shareMessage = message ?? t.message;
 
   const links = buildShareLinks(shareUrl, shareTitle, shareMessage);
 
@@ -90,11 +130,11 @@ export default function InviteFriend({
     try {
       await navigator.clipboard.writeText(shareUrl);
       setCopied(true);
-      toast({ title: "Link copied", description: shareUrl });
+      toast({ title: t.copied, description: shareUrl });
       setTimeout(() => setCopied(false), 2000);
     } catch {
       toast({
-        title: "Could not copy link",
+        title: t.copyFailed,
         variant: "destructive",
       });
     }
@@ -121,14 +161,14 @@ export default function InviteFriend({
       hover:text-background
       transition-colors
     "
-        aria-label="Invite a friend"
+        aria-label={t.invite}
       >
         <Share2
           className="w-7 h-7 mr-3 transition-transform duration-200"
           aria-hidden="true"
         />
 
-        {variant === "button" && <span>Invite a friend</span>}
+        {variant === "button" && <span>{t.invite}</span>}
       </DropdownMenuTrigger>
 
       <DropdownMenuContent
@@ -141,7 +181,7 @@ export default function InviteFriend({
             onSelect={handleNativeShare}
           >
             <Share2 className="w-5 h-5 text-primary" aria-hidden="true" />
-            Share via device
+            {t.shareVia}
           </DropdownMenuItem>
         )}
 
@@ -183,7 +223,7 @@ export default function InviteFriend({
           onSelect={() => open(links.email)}
         >
           <Mail className="w-5 h-5 text-destructive" aria-hidden="true" />
-          Email
+          {t.email}
         </DropdownMenuItem>
 
         <DropdownMenuItem
@@ -198,7 +238,7 @@ export default function InviteFriend({
           ) : (
             <Link className="w-5 h-5 text-primary" aria-hidden="true" />
           )}
-          {copied ? "Link copied" : "Copy link"}
+          {copied ? t.copied : t.copyLink}
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

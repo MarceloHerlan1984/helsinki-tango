@@ -7,7 +7,6 @@ import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import RichText from "@/components/RichText";
-import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 import { BOOKING_SERVICES } from "@/config/booking";
 import {
@@ -105,12 +104,13 @@ function statusLabel(s?: SanityEvent["status"]) {
   }
 }
 
+const CLUB_EMAIL = "tangoclubhelsinki@gmail.com";
+
 const EventDetail = () => {
-  // Route param may be a slug (preferred) or a legacy Sanity/Supabase id.
+  // Route param may be a slug (preferred) or a Sanity document id.
   const { id } = useParams<{ id: string }>();
   const { toast } = useToast();
   const [event, setEvent] = useState<EventRow | null>(null);
-  const [regCount, setRegCount] = useState<number>(0);
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [registrationUrl, setRegistrationUrl] = useState<string | null>(null);
@@ -129,7 +129,6 @@ const EventDetail = () => {
   useEffect(() => {
     if (!id) return;
     (async () => {
-      // 1) Try Sanity first
       if (sanityEnabled && sanityClient) {
         try {
           const s = await sanityClient.fetch<SanityEvent | null>(
@@ -203,24 +202,7 @@ const EventDetail = () => {
         }
       }
 
-      // 2) Fallback to Supabase (only for legacy uuid-based links)
-      const isUuid =
-        /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(
-          id,
-        );
-      if (!isUuid) {
-        setEvent(null);
-        setLoading(false);
-        return;
-      }
-      const [{ data: ev }, { data: count }] = await Promise.all([
-        supabase.from("events").select("*").eq("id", id).maybeSingle(),
-        supabase.rpc("event_registration_count", { _event_id: id }),
-      ]);
-      setEvent(ev as EventRow | null);
-      if (typeof count === "number") setRegCount(count);
-      if (ev)
-        document.title = `${(ev as EventRow).title} — TANGO CLUB HELISNKI`;
+      setEvent(null);
       setLoading(false);
     })();
   }, [id]);
@@ -238,7 +220,7 @@ const EventDetail = () => {
     new Date(event.early_bird_deadline) >= new Date();
 
   const spotsLeft =
-    event?.capacity != null ? Math.max(0, event.capacity - regCount) : null;
+    event?.capacity != null ? Math.max(0, event.capacity) : null;
   const full = spotsLeft === 0 || extras.status === "sold_out";
   const finished = extras.status === "finished" || extras.status === "past";
 
@@ -274,24 +256,27 @@ const EventDetail = () => {
     }
     setSubmitting(true);
     const { first_name, last_name, email, instagram, message } = parsed.data;
-    const { error } = await supabase.from("registrations").insert({
-      event_id: id,
-      first_name,
-      last_name,
-      email,
-      instagram,
-      message: message || null,
-    });
+    // El sitio no tiene backend: la inscripción se envía por mail al club con
+    // los datos ya cargados en el cuerpo del mensaje.
+    const subject = `Registration: ${event?.title ?? "Event"}`;
+    const body = [
+      `Event: ${event?.title ?? ""}`,
+      event?.date ? `Date: ${event.date}` : null,
+      `Name: ${first_name} ${last_name}`,
+      `Email: ${email}`,
+      instagram ? `Instagram: ${instagram}` : null,
+      message ? `\nMessage:\n${message}` : null,
+    ]
+      .filter(Boolean)
+      .join("\n");
+    window.location.href = `mailto:${CLUB_EMAIL}?subject=${encodeURIComponent(
+      subject,
+    )}&body=${encodeURIComponent(body)}`;
     setSubmitting(false);
-    if (error) {
-      toast({
-        title: "Could not register",
-        description: error.message,
-        variant: "destructive",
-      });
-      return;
-    }
-    toast({ title: "You're in!", description: "We'll be in touch by email." });
+    toast({
+      title: "Almost there",
+      description: "We opened an email with your details — just hit send.",
+    });
     setForm({
       first_name: "",
       last_name: "",
@@ -300,7 +285,6 @@ const EventDetail = () => {
       message: "",
     });
     setAgreed(false);
-    setRegCount((c) => c + 1);
   };
 
   if (loading) {
@@ -338,7 +322,7 @@ const EventDetail = () => {
 
   const statusText = statusLabel(extras.status);
 
-  // Canonical always points at the slug URL, never a legacy Sanity/Supabase id.
+  // Canonical always points at the slug URL, never a raw document id.
   const canonicalPath = `/events/${extras.slug ?? id}`;
 
   return (
@@ -443,6 +427,7 @@ const EventDetail = () => {
           <AppearOnScroll delay={200}>
             <div className="w-full aspect-[5/3.3] overflow-hidden rounded-[var(--radius)] bg-muted">
               <img
+                loading="lazy"
                 src={event.image}
                 alt={event.title}
                 className="w-full h-full object-cover"
@@ -632,6 +617,7 @@ const EventDetail = () => {
                       {t.photo && (
                         <div className="aspect-square w-full overflow-hidden rounded-[var(--radius)] bg-muted mb-3">
                           <img
+                            loading="lazy"
                             src={urlFor(t.photo)
                               .width(600)
                               .height(600)
@@ -667,6 +653,7 @@ const EventDetail = () => {
                       {d.photo && (
                         <div className="aspect-square w-full overflow-hidden rounded-[var(--radius)] bg-muted mb-3">
                           <img
+                            loading="lazy"
                             src={urlFor(d.photo)
                               .width(600)
                               .height(600)
@@ -709,6 +696,7 @@ const EventDetail = () => {
                   className="aspect-square overflow-hidden rounded-[var(--radius)] bg-muted"
                 >
                   <img
+                    loading="lazy"
                     src={g.src}
                     alt={g.src}
                     className="w-full h-full object-cover "

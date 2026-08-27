@@ -1,14 +1,7 @@
-import EditorialCard from "@/components/editorial/EditorialCard";
-
 interface EventListProps {
   level?: "beginner" | "intermediate" | "advanced" | "all";
   eventType?:
-    | "try-out"
-    | "course"
-    | "intensive"
-    | "workshop"
-    | "milonga"
-    | "festival";
+    "try-out" | "course" | "intensive" | "workshop" | "milonga" | "festival";
   limit?: number;
   title?: string;
 }

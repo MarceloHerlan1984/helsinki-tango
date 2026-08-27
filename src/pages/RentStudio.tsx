@@ -4,8 +4,7 @@ import BookingModal from "@/components/BookingModal";
 import { BOOKING_SERVICES } from "@/config/booking";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import { ReceiptCent } from "lucide-react";
-import React, { useState } from "react";
+import { useState } from "react";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
 import { studioFeatures } from "@/data/rentStudio";
 import StudioGallery from "@/components/StudioGallery";
@@ -18,6 +17,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import Img from "@/components/Img";
 
 const rentJsonLd = {
   "@context": "https://schema.org",
@@ -77,11 +77,12 @@ function RentStudio() {
       />
       <Header />
       <section className="relative h-[70vh] min-h-[520px] md:h-[75vh] md:min-h-[650px] overflow-hidden w-full">
-        <img
+        <Img
           src="/heroRent.jpg"
           alt="84 m² dance studio for rent at Tango Club Helsinki"
           className="absolute inset-0 w-full h-full object-cover"
           loading="eager"
+          sizes="100vw"
         />
 
         {/* Dark gradient for better readability */}

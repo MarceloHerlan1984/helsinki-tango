@@ -1,0 +1,409 @@
+{
+  "source": "src/pages/Milongas.tsx",
+  "count": 55,
+  "warnings": [
+    "Milongas.tsx:165:27 atributo \"alt\" usa template literal — traducilo a mano",
+    "Milongas.tsx:318:64 frase partida — los items 21 y 22 son una sola oración",
+    "Milongas.tsx:318:76 frase partida — los items 22 y 23 son una sola oración"
+  ],
+  "entries": [
+    {
+      "n": 1,
+      "kind": "attr",
+      "key": "title",
+      "start": 2280,
+      "end": 2334,
+      "raw": "Traditional Milongas in Helsinki | Tango Club Helsinki"
+    },
+    {
+      "n": 2,
+      "kind": "attr",
+      "key": "description",
+      "start": 2357,
+      "end": 2506,
+      "raw": "Discover traditional milongas in Helsinki with Argentine tango, guest DJs, welcoming dancers and unforgettable social dancing at Tango Club Helsinki."
+    },
+    {
+      "n": 3,
+      "kind": "text",
+      "start": 2800,
+      "end": 2808,
+      "raw": "Milongas"
+    },
+    {
+      "n": 4,
+      "kind": "text",
+      "start": 3048,
+      "end": 3080,
+      "raw": "Traditional Milongas in Helsinki"
+    },
+    {
+      "n": 5,
+      "kind": "text",
+      "start": 3212,
+      "end": 3486,
+      "raw": "Discover traditional Argentine tango milongas in Helsinki. Dance\n                with local and international tango enthusiasts, enjoy carefully\n                selected music by experienced DJs and experience the welcoming\n                atmosphere of Tango Club Helsinki."
+    },
+    {
+      "n": 6,
+      "kind": "text",
+      "start": 3678,
+      "end": 3686,
+      "raw": "Loading…"
+    },
+    {
+      "n": 7,
+      "kind": "text",
+      "start": 3828,
+      "end": 3876,
+      "raw": "No upcoming milongas right now. Check back soon."
+    },
+    {
+      "n": 8,
+      "kind": "text",
+      "start": 9018,
+      "end": 9051,
+      "raw": "Why Dance at Tango Club Helsinki?"
+    },
+    {
+      "n": 9,
+      "kind": "text",
+      "start": 9162,
+      "end": 9485,
+      "raw": "Tango Club Helsinki offers one of the most welcoming environments\n            for Argentine tango in Finland. Our traditional milongas bring\n            together local dancers, international visitors and experienced tango\n            enthusiasts in a friendly atmosphere where everyone can enjoy social\n            dancing."
+    },
+    {
+      "n": 10,
+      "kind": "text",
+      "start": 9595,
+      "end": 9896,
+      "raw": "Every milonga is carefully organized with quality music, comfortable\n            dancing conditions and respect for the traditions of Argentine\n            tango. Throughout the year we also welcome guest DJs, teachers and\n            performers, creating memorable evenings for dancers of all levels."
+    },
+    {
+      "n": 11,
+      "kind": "text",
+      "start": 10001,
+      "end": 10258,
+      "raw": "Located in Helsinki, Tango Club Helsinki has become an international\n            meeting place where dancers from Finland and abroad share their\n            passion for tango, make new friends and enjoy unforgettable evenings\n            on the dance floor."
+    },
+    {
+      "n": 12,
+      "kind": "text",
+      "start": 10452,
+      "end": 10480,
+      "raw": "Milonga Traditional Elegante"
+    },
+    {
+      "n": 13,
+      "kind": "text",
+      "start": 10591,
+      "end": 10865,
+      "raw": "Argentine tango is not only about dancing—it's also about respect,\n            connection and sharing the dance floor with others. Traditional\n            milongas follow a set of social codes that help create a comfortable\n            and enjoyable experience for everyone."
+    },
+    {
+      "n": 14,
+      "kind": "text",
+      "start": 11018,
+      "end": 11044,
+      "raw": "Dance in the Line of Dance"
+    },
+    {
+      "n": 15,
+      "kind": "text",
+      "start": 11161,
+      "end": 11325,
+      "raw": "Couples move counterclockwise around the dance floor,\n                maintaining a steady flow and respecting the space of the\n                dancers around them."
+    },
+    {
+      "n": 16,
+      "kind": "text",
+      "start": 11463,
+      "end": 11484,
+      "raw": "Respect Other Couples"
+    },
+    {
+      "n": 17,
+      "kind": "text",
+      "start": 11601,
+      "end": 11764,
+      "raw": "Social tango is based on cooperation. Large movements and\n                figures that disturb nearby dancers should be avoided on a\n                crowded floor."
+    },
+    {
+      "n": 18,
+      "kind": "text",
+      "start": 11902,
+      "end": 11926,
+      "raw": "Dance One Tanda Together"
+    },
+    {
+      "n": 19,
+      "kind": "text",
+      "start": 12043,
+      "end": 12181,
+      "raw": "Traditionally, partners dance an entire tanda of three or four\n                songs together before changing partners during the cortina."
+    },
+    {
+      "n": 20,
+      "kind": "text",
+      "start": 12302,
+      "end": 12313,
+      "raw": "The Cabeceo"
+    },
+    {
+      "n": 21,
+      "kind": "text",
+      "start": 12415,
+      "end": 12535,
+      "raw": "In many traditional milongas, dancers invite each other using\n                eye contact and a subtle nod, known as the"
+    },
+    {
+      "n": 22,
+      "kind": "text",
+      "start": 12540,
+      "end": 12547,
+      "raw": "cabeceo"
+    },
+    {
+      "n": 23,
+      "kind": "text",
+      "start": 12552,
+      "end": 12685,
+      "raw": ".\n                While not mandatory everywhere, it remains one of the most\n                respected traditions in Argentine tango."
+    },
+    {
+      "n": 24,
+      "kind": "text",
+      "start": 12823,
+      "end": 12838,
+      "raw": "Enjoy the Music"
+    },
+    {
+      "n": 25,
+      "kind": "text",
+      "start": 12955,
+      "end": 13169,
+      "raw": "Tango is about musical interpretation rather than memorized\n                steps. Listening to the orchestra and connecting with your\n                partner are more important than performing complicated figures."
+    },
+    {
+      "n": 26,
+      "kind": "text",
+      "start": 13403,
+      "end": 13440,
+      "raw": "Neolongas – A Modern Tango Experience"
+    },
+    {
+      "n": 27,
+      "kind": "text",
+      "start": 13551,
+      "end": 13938,
+      "raw": "Alongside our traditional milongas, Tango Club Helsinki proudly\n            hosts Neolongas—modern social tango events that combine the essence\n            of Argentine tango with contemporary music and creative\n            improvisation. Dancers explore new musical landscapes while\n            maintaining the connection, embrace and communication that define\n            social tango."
+    },
+    {
+      "n": 28,
+      "kind": "text",
+      "start": 14048,
+      "end": 14386,
+      "raw": "A Neolonga is an open-minded social dance where you'll hear\n            electronic tango, alternative music, world music and carefully\n            selected modern tracks alongside contemporary tango orchestras. It\n            offers a relaxed atmosphere that encourages creativity, musical\n            exploration and personal expression."
+    },
+    {
+      "n": 29,
+      "kind": "text",
+      "start": 14496,
+      "end": 14718,
+      "raw": "Whether you're already passionate about neotango or simply curious\n            to discover a different side of Argentine tango, our Neolongas\n            welcome dancers of all levels in a friendly international community."
+    },
+    {
+      "n": 30,
+      "kind": "text",
+      "start": 14823,
+      "end": 15034,
+      "raw": "Tango Club Helsinki organizes regular Neolongas featuring\n            international DJs, themed evenings and a unique atmosphere that has\n            become one of the highlights of Finland's modern tango scene."
+    },
+    {
+      "n": 31,
+      "kind": "attr",
+      "key": "title",
+      "start": 15153,
+      "end": 15178,
+      "raw": "Gallery from Our Milongas"
+    },
+    {
+      "n": 32,
+      "kind": "attr",
+      "key": "description",
+      "start": 15205,
+      "end": 15287,
+      "raw": "Experience the atmosphere of our traditional Argentine tango evenings in Helsinki."
+    },
+    {
+      "n": 33,
+      "kind": "prop",
+      "key": "alt",
+      "start": 15389,
+      "end": 15436,
+      "raw": "Traditional Argentine tango dancers in Helsinki"
+    },
+    {
+      "n": 34,
+      "kind": "prop",
+      "key": "alt",
+      "start": 15534,
+      "end": 15573,
+      "raw": "neotango dancing at Tango Club Helsinki"
+    },
+    {
+      "n": 35,
+      "kind": "prop",
+      "key": "alt",
+      "start": 15672,
+      "end": 15719,
+      "raw": "Traditional Argentine tango dancers in Helsinki"
+    },
+    {
+      "n": 36,
+      "kind": "prop",
+      "key": "alt",
+      "start": 15817,
+      "end": 15856,
+      "raw": "neotango dancing at Tango Club Helsinki"
+    },
+    {
+      "n": 37,
+      "kind": "prop",
+      "key": "alt",
+      "start": 15961,
+      "end": 16008,
+      "raw": "Traditional Argentine tango dancers in Helsinki"
+    },
+    {
+      "n": 38,
+      "kind": "prop",
+      "key": "alt",
+      "start": 16113,
+      "end": 16152,
+      "raw": "neotango dancing at Tango Club Helsinki"
+    },
+    {
+      "n": 39,
+      "kind": "prop",
+      "key": "alt",
+      "start": 16257,
+      "end": 16304,
+      "raw": "Traditional Argentine tango dancers in Helsinki"
+    },
+    {
+      "n": 40,
+      "kind": "prop",
+      "key": "alt",
+      "start": 16409,
+      "end": 16448,
+      "raw": "neotango dancing at Tango Club Helsinki"
+    },
+    {
+      "n": 41,
+      "kind": "prop",
+      "key": "alt",
+      "start": 16554,
+      "end": 16593,
+      "raw": "neotango dancing at Tango Club Helsinki"
+    },
+    {
+      "n": 42,
+      "kind": "text",
+      "start": 17166,
+      "end": 17176,
+      "raw": "All Photos"
+    },
+    {
+      "n": 43,
+      "kind": "text",
+      "start": 17420,
+      "end": 17454,
+      "raw": "The Music of a Traditional Milonga"
+    },
+    {
+      "n": 44,
+      "kind": "text",
+      "start": 17565,
+      "end": 17933,
+      "raw": "Music is at the heart of every traditional milonga. Throughout the\n            evening, dancers enjoy carefully selected tandas featuring the great\n            orchestras of the Golden Age of Argentine tango, including Carlos Di\n            Sarli, Juan D'Arienzo, Aníbal Troilo, Osvaldo Pugliese and many\n            other legendary musicians who shaped tango history."
+    },
+    {
+      "n": 45,
+      "kind": "text",
+      "start": 18043,
+      "end": 18408,
+      "raw": "A traditional tango evening usually alternates between tango, vals\n            and milonga, allowing dancers to experience different rhythms and\n            musical expressions. Between tandas, a short cortina signals the end\n            of the set and gives dancers the opportunity to thank their partner\n            before inviting someone new for the next tanda."
+    },
+    {
+      "n": 46,
+      "kind": "text",
+      "start": 18513,
+      "end": 18761,
+      "raw": "At Tango Club Helsinki, our DJs carefully curate every playlist to\n            create a balanced and enjoyable evening where musicality, connection\n            and social dancing come together in an authentic Argentine tango\n            experience."
+    },
+    {
+      "n": 47,
+      "kind": "text",
+      "start": 18956,
+      "end": 18993,
+      "raw": "Who Can Join Our Dance Social Events?"
+    },
+    {
+      "n": 48,
+      "kind": "text",
+      "start": 19104,
+      "end": 19458,
+      "raw": "Everyone is welcome. Our milongas bring together complete beginners,\n            experienced social dancers, professional teachers and international\n            visitors who share a passion for Argentine tango. Whether you live\n            in Helsinki or are visiting Finland, you'll find a warm and\n            inclusive tango community waiting for you."
+    },
+    {
+      "n": 49,
+      "kind": "text",
+      "start": 19568,
+      "end": 19795,
+      "raw": "If you're attending your first milonga, don't worry about knowing\n            every tradition. Our community is friendly and supportive, making it\n            easy to relax, observe and enjoy your first social tango experience."
+    },
+    {
+      "n": 50,
+      "kind": "text",
+      "start": 19900,
+      "end": 20171,
+      "raw": "Many of our dancers also participate in our weekly Argentine tango\n            classes and private lessons, making Tango Club Helsinki a place\n            where you can continue developing your dancing while becoming part\n            of a vibrant international community."
+    },
+    {
+      "n": 51,
+      "kind": "text",
+      "start": 20423,
+      "end": 20464,
+      "raw": "Frequently Asked Questions About Milongas"
+    },
+    {
+      "n": 52,
+      "kind": "text",
+      "start": 20591,
+      "end": 20844,
+      "raw": "Everything you need to know before attending a traditional Argentine\n            tango milonga in Helsinki, including what to expect, what to wear,\n            tango etiquette, and how to enjoy your first social dance at Tango\n            Club Helsinki."
+    },
+    {
+      "n": 53,
+      "kind": "text",
+      "start": 21955,
+      "end": 21976,
+      "raw": "Still have questions?"
+    },
+    {
+      "n": 54,
+      "kind": "text",
+      "start": 22087,
+      "end": 22249,
+      "raw": "We're happy to help! Send us a message by email or reach out on\n            Instagram, Facebook, or TikTok. We'll get back to you as soon as\n            possible."
+    },
+    {
+      "n": 55,
+      "kind": "text",
+      "start": 22482,
+      "end": 22492,
+      "raw": "Contact Us"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Calendar, Share2, Check, Copy } from "lucide-react";
+import { Calendar, Share2, Check } from "lucide-react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -84,7 +84,11 @@ function buildIcs(e: CalendarEventInput): string {
   const { start, end } = resolveDates(e);
   const uid = `${Date.now()}-${Math.random().toString(36).slice(2)}@tangoclubhelsinki`;
   const esc = (s: string) =>
-    s.replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/,/g, "\\,").replace(/;/g, "\\;");
+    s
+      .replace(/\\/g, "\\\\")
+      .replace(/\n/g, "\\n")
+      .replace(/,/g, "\\,")
+      .replace(/;/g, "\\;");
   const desc = [e.description, e.url].filter(Boolean).join("\n\n");
   return [
     "BEGIN:VCALENDAR",

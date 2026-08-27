@@ -6,11 +6,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/fi</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
     <loc>https://www.tangoclubhelsinki.com/classes</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -76,6 +71,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.tangoclubhelsinki.com/beginner-classes</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tangoclubhelsinki.com/neotango</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -102,6 +102,96 @@
   </url>
   <url>
     <loc>https://www.tangoclubhelsinki.com/wedding-dance-helsinki</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/tunnit</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/yksityistunnit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/studion-vuokraus</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/historiamme</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/haatanssi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/yritystilaisuudet</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/galleria</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/yhteystiedot</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/videot</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/alkeiskurssit</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/tapahtumat</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/tietoa-meista</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/milongat</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/tango-barre</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/palvelut</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/neotango</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/aloittelijat</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

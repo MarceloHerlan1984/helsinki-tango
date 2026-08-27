@@ -19,17 +19,27 @@ import chromium from "@sparticuz/chromium";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.resolve(__dirname, "../dist");
 
+/**
+ * SÓLO rutas que existen de verdad en App.tsx.
+ *
+ * Acá había cinco slugs más —/private-tango-lessons-helsinki, /neotango-helsinki,
+ * /milonga-helsinki, /tango-festival-helsinki y /corporate-tango-workshops-helsinki—
+ * que nunca se rutearon. El prerender los visitaba igual, el router devolvía la
+ * página 404 y ese 404 quedaba escrito como `dist/<slug>/index.html`.
+ *
+ * Eso es peor que no prerenderizar nada: Vercel sirve los archivos estáticos
+ * antes de aplicar los rewrites, así que esas URLs respondían HTTP 200 con una
+ * página de "no encontrado" adentro. Un soft-404 de manual. No llegaron a
+ * indexarse porque salen con `noindex,nofollow`, pero se desplegaban igual.
+ *
+ * Antes de agregar un slug acá, verificá que tenga su <Route> en App.tsx.
+ */
 const ROUTES = [
   "/argentine-tango-helsinki",
   "/tango-classes-helsinki",
   "/beginner-tango-helsinki",
-  "/private-tango-lessons-helsinki",
-  "/neotango-helsinki",
-  "/milonga-helsinki",
   "/tango-barre-helsinki",
   "/wedding-dance-helsinki",
-  "/corporate-tango-workshops-helsinki",
-  "/tango-festival-helsinki",
 ];
 
 const MIME: Record<string, string> = {

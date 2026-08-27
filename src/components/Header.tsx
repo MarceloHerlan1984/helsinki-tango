@@ -7,8 +7,8 @@ import {
   SheetTrigger,
   SheetClose,
 } from "@/components/ui/sheet";
-import RentStudioDialog from "@/components/RentStudioDialog";
 import ThemeToggle from "@/components/ThemeToggle";
+import LanguageToggle from "@/components/LanguageToggle";
 
 const navLinks = [
   { to: "/classes", label: "Tango Classes" },
@@ -52,6 +52,7 @@ const Header = () => {
           {/* RIGHT ACTIONS */}
           <div className="flex items-center gap-3 md:gap-5">
             <ThemeToggle />
+            <LanguageToggle />
             <Link to="/rent">
               <button className="hidden sm:inline-flex items-center text-[1.4rem] md:text-[1.5rem] font-medium px-5 h-[40px] rounded-full border border-border text-foreground hover:bg-foreground hover:text-background transition-colors">
                 Rent Studio

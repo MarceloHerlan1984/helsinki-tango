@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useTheme } from "./ThemeProvider";
 import { Instagram, Facebook, Youtube, Music2, Mail } from "lucide-react";
+import Img from "@/components/Img";
 const linkCls =
   "text-[1.4rem] inline-block [transition:background-position_600ms_cubic-bezier(0.45,0,0.55,1)] bg-current [background-image:linear-gradient(90deg,rgba(203,48,223,0.5)_0%,rgba(254,44,85,0.5)_46%,hsl(var(--foreground))_54%,hsl(var(--foreground))_100%)] bg-[length:220%_100%] bg-[position:100%_0] bg-clip-text text-transparent hover:bg-[position:0%_0]";
 
@@ -14,10 +15,12 @@ const Footer = () => {
           {/* BRAND */}
           <div className="flex flex-col gap-6 items-center lg:items-start">
             <Link to="/">
-              <img
+              <Img
+                loading="lazy"
                 src="/footerimage.png"
                 alt="Tango Club Helsinki - Argentine Tango School in Helsinki"
                 className="w-60 h-auto"
+                sizes="150px"
               />
             </Link>
 

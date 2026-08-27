@@ -1,24 +1,10 @@
-import { useEffect } from "react";
 import { BOOKING_SERVICES } from "@/config/booking";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import { pricing, weeklyClasses } from "@/data/classes";
-import { format } from "date-fns";
-import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
 import FAQ from "./FAQ";
-import {
-  Carousel,
-  CarouselNext,
-  CarouselPrevious,
-  CarouselContent,
-  CarouselItem,
-} from "@/components/ui/carousel";
-import { Quote, Star } from "lucide-react";
-import CTA from "@/components/CTA";
 import EditorialCard from "@/components/editorial/EditorialCard";
 import { beginnerFaq, beginnerOptions } from "@/data/beginner";
 import EditorialLink from "@/components/editorial/EditorialLink";
@@ -30,6 +16,7 @@ import {
 } from "@/components/ui/accordion";
 import PhotGallery from "@/components/PhotGallery";
 import BookingButton from "@/components/BookingButton";
+import Img from "@/components/Img";
 
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
@@ -63,8 +50,8 @@ export default function () {
   return (
     <>
       <SEO
-        title="Beginner Argentine Tango Classes in Helsinki | Tango Club Helsinki"
-        description="Start Argentine Tango in Helsinki with beginner courses, Try Out classes,monthly intensives and private lessons. No partner or previous experience required."
+        title="Argentine Tango for Beginners in Helsinki | Tango Club"
+        description="Start Argentine Tango in Helsinki with beginner courses, Try Out classes, monthly intensives and private lessons. No partner or experience needed."
         path="/beginners"
         jsonLd={beginnersJsonLd}
       />
@@ -109,13 +96,14 @@ export default function () {
       {/* Hero Image */}
       <Section>
         <AppearOnScroll className="w-full mt-4">
-          <img
+          <Img
             src="/classes/g40.jpg"
             alt="Beginners learning Argentine Tango at Tango Club Helsinki"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16 / 9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -198,13 +186,14 @@ export default function () {
       </Section>
       <Section>
         <AppearOnScroll className="w-full mt-4">
-          <img
+          <Img
             src="/classes/g14.jpg"
             alt="Beginners learning Argentine Tango at Tango Club Helsinki"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16 / 9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -356,13 +345,14 @@ export default function () {
       </Section>
       <Section>
         <AppearOnScroll className="w-full mt-4">
-          <img
+          <Img
             src="/classes/g2.jpg"
             alt="Beginners learning Argentine Tango at Tango Club Helsinki"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16 / 9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -433,7 +423,7 @@ export default function () {
           dances, but they offer very different experiences on the dance floor.
         </p>
 
-        <div className="overflow-hidden rounded-[var(--radius)] border border-border">
+        <div className="w-full overflow-x-auto rounded-[var(--radius)] border border-border">
           <table className="w-full text-left">
             <thead className="border-b border-border bg-muted/30">
               <tr>
@@ -551,7 +541,7 @@ export default function () {
           exploring different music and a more contemporary atmosphere.
         </p>
 
-        <div className="overflow-hidden rounded-[var(--radius)] border border-border">
+        <div className="w-full overflow-x-auto rounded-[var(--radius)] border border-border">
           <table className="w-full text-left">
             <thead className="border-b border-border bg-muted/30">
               <tr>
@@ -647,7 +637,7 @@ export default function () {
           complement each other perfectly.
         </p>
 
-        <div className="overflow-hidden rounded-[var(--radius)] border border-border">
+        <div className="w-full overflow-x-auto rounded-[var(--radius)] border border-border">
           <table className="w-full text-left">
             <thead className="border-b border-border bg-muted/30">
               <tr>
@@ -730,13 +720,14 @@ export default function () {
       </Section>
       <Section>
         <AppearOnScroll className="w-full mt-4">
-          <img
+          <Img
             src="/milongas/milonga11.jpg"
             alt="Beginners learning Argentine Tango at Tango Club Helsinki"
             loading="eager"
             decoding="async"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "16 / 9" }}
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -834,12 +825,13 @@ export default function () {
       </Section>
       <Section>
         <div className="grid lg:grid-cols-[380px_1fr] gap-16 items-center">
-          <img
+          <Img
             src="/classes/ale4.jpg"
             alt="Alejandro Herlan teaching Argentine Tango in Helsinki"
             className="w-full rounded-[var(--radius)] object-cover"
             style={{ aspectRatio: "4/5" }}
             loading="lazy"
+            sizes="100vw"
           />
 
           <div>

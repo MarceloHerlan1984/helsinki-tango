@@ -1,0 +1,126 @@
+{
+  "source": "src/data/events.ts",
+  "count": 20,
+  "entries": [
+    {
+      "n": 1,
+      "key": "question",
+      "line": 3,
+      "raw": "Do I need a partner to attend a tango event?"
+    },
+    {
+      "n": 2,
+      "key": "answer",
+      "line": 5,
+      "raw": "No. Most of our tango events, workshops and classes welcome individual registrations. Many activities include partner rotation, making it easy to meet new people and enjoy dancing even if you come alone."
+    },
+    {
+      "n": 3,
+      "key": "question",
+      "line": 8,
+      "raw": "Can beginners attend tango events?"
+    },
+    {
+      "n": 4,
+      "key": "answer",
+      "line": 10,
+      "raw": "Yes. Many of our events are beginner-friendly. Each event includes a description indicating the recommended experience level, so you can choose the right activity with confidence."
+    },
+    {
+      "n": 5,
+      "key": "question",
+      "line": 13,
+      "raw": "What's the difference between a milonga and a workshop?"
+    },
+    {
+      "n": 6,
+      "key": "answer",
+      "line": 15,
+      "raw": "A workshop is a structured class where you learn new techniques and improve your dancing with a teacher. A milonga is a social dance event where dancers practice, connect and enjoy Argentine tango in a relaxed atmosphere."
+    },
+    {
+      "n": 7,
+      "key": "question",
+      "line": 18,
+      "raw": "What should I wear to a tango event?"
+    },
+    {
+      "n": 8,
+      "key": "answer",
+      "line": 20,
+      "raw": "Wear comfortable clothing that allows you to move freely. For social milongas, many dancers choose elegant attire, but there is no strict dress code. Comfortable dance shoes are recommended."
+    },
+    {
+      "n": 9,
+      "key": "question",
+      "line": 23,
+      "raw": "Where are Tango Club Helsinki events held?"
+    },
+    {
+      "n": 10,
+      "key": "answer",
+      "line": 25,
+      "raw": "Most events take place at Tango Club Helsinki in Helsinki. We also organize workshops, festivals and special events at selected venues across Finland and occasionally in Estonia."
+    },
+    {
+      "n": 11,
+      "key": "question",
+      "line": 28,
+      "raw": "How do I register for an event?"
+    },
+    {
+      "n": 12,
+      "key": "answer",
+      "line": 30,
+      "raw": "Simply open the event page and complete the registration form. Some workshops and festivals have limited places, so we recommend booking early to secure your spot."
+    },
+    {
+      "n": 13,
+      "key": "question",
+      "line": 33,
+      "raw": "Are the events taught in English?"
+    },
+    {
+      "n": 14,
+      "key": "answer",
+      "line": 35,
+      "raw": "Yes. Most of our workshops and international events are taught in English, making them accessible to both local and international dancers."
+    },
+    {
+      "n": 15,
+      "key": "question",
+      "line": 38,
+      "raw": "What kinds of events do you organize?"
+    },
+    {
+      "n": 16,
+      "key": "answer",
+      "line": 40,
+      "raw": "Our calendar includes traditional milongas, neotango nights, beginner-friendly social dances, intensive workshops, guest teacher seminars, performances and international tango festivals throughout the year."
+    },
+    {
+      "n": 17,
+      "key": "question",
+      "line": 43,
+      "raw": "Can I join if I'm visiting Helsinki?"
+    },
+    {
+      "n": 18,
+      "key": "answer",
+      "line": 45,
+      "raw": "Absolutely. Many dancers visit our events while traveling in Finland. We welcome international guests and provide a friendly environment where visitors can easily join the local tango community."
+    },
+    {
+      "n": 19,
+      "key": "question",
+      "line": 48,
+      "raw": "How often do you organize tango events?"
+    },
+    {
+      "n": 20,
+      "key": "answer",
+      "line": 50,
+      "raw": "We organize events throughout the year, including weekly activities, special workshops and larger international festivals. Check this page regularly to see the latest schedule and reserve your place."
+    }
+  ]
+}

@@ -5,8 +5,8 @@ import Header from "@/components/Header";
 import PhotoGallery from "@/components/PhotGallery";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import React from "react";
 import { Link } from "react-router-dom";
+import Img from "@/components/Img";
 
 function PrivateTangoLessons() {
   return (
@@ -60,10 +60,11 @@ function PrivateTangoLessons() {
       <Section className="pb-16">
         <AppearOnScroll>
           <div className="overflow-hidden rounded-[36px]">
-            <img
+            <Img
               src="/classes/g28.jpg"
               alt="Private Argentine Tango lesson in Helsinki at Tango Club Helsinki"
               className="w-full aspect-[16/9] object-cover"
+              sizes="100vw"
             />
           </div>
         </AppearOnScroll>

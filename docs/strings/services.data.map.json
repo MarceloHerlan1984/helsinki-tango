@@ -1,0 +1,126 @@
+{
+  "source": "src/data/services.ts",
+  "count": 20,
+  "entries": [
+    {
+      "n": 1,
+      "key": "title",
+      "line": 12,
+      "raw": "Wedding Choreography"
+    },
+    {
+      "n": 2,
+      "key": "description",
+      "line": 14,
+      "raw": "Create an unforgettable first dance with a choreography designed around your music and your story."
+    },
+    {
+      "n": 3,
+      "key": "title",
+      "line": 19,
+      "raw": "Corporate Events"
+    },
+    {
+      "n": 4,
+      "key": "description",
+      "line": 21,
+      "raw": "Interactive tango experiences for companies, conferences and team-building events."
+    },
+    {
+      "n": 5,
+      "key": "title",
+      "line": 26,
+      "raw": "Private Lessons"
+    },
+    {
+      "n": 6,
+      "key": "description",
+      "line": 28,
+      "raw": "One-on-one coaching tailored to your goals, whether you're a beginner or an experienced dancer."
+    },
+    {
+      "n": 7,
+      "key": "question",
+      "line": 35,
+      "raw": "What types of corporate events do you perform at?"
+    },
+    {
+      "n": 8,
+      "key": "answer",
+      "line": 37,
+      "raw": "We perform at corporate parties, Christmas celebrations, gala dinners, conferences, client events, product launches and private company functions throughout Finland."
+    },
+    {
+      "n": 9,
+      "key": "question",
+      "line": 40,
+      "raw": "How long is the performance?"
+    },
+    {
+      "n": 10,
+      "key": "answer",
+      "line": 42,
+      "raw": "A standard Argentine tango performance includes three choreographed dances and lasts approximately 12 minutes. If you choose a package that combines a live performance with an interactive tango lesson, the total experience lasts around 45 minutes."
+    },
+    {
+      "n": 11,
+      "key": "question",
+      "line": 45,
+      "raw": "Can guests participate?"
+    },
+    {
+      "n": 12,
+      "key": "answer",
+      "line": 47,
+      "raw": "Absolutely. Our interactive tango experience invites guests to learn a few simple tango steps in a relaxed and entertaining atmosphere. No previous dance experience is needed."
+    },
+    {
+      "n": 13,
+      "key": "question",
+      "line": 50,
+      "raw": "Do you perform outside Helsinki?"
+    },
+    {
+      "n": 14,
+      "key": "answer",
+      "line": 52,
+      "raw": "Yes. We are based in Helsinki and regularly travel throughout Finland for corporate events, galas and private functions."
+    },
+    {
+      "n": 15,
+      "key": "question",
+      "line": 55,
+      "raw": "How much space do you need?"
+    },
+    {
+      "n": 16,
+      "key": "answer",
+      "line": 57,
+      "raw": "We can adapt our performance to almost any venue, from hotel ballrooms and conference centers to restaurants and private event spaces."
+    },
+    {
+      "n": 17,
+      "key": "question",
+      "line": 60,
+      "raw": "Can the performance be customized?"
+    },
+    {
+      "n": 18,
+      "key": "answer",
+      "line": 62,
+      "raw": "Yes. We can tailor the music, performance style and duration to suit your event and audience."
+    },
+    {
+      "n": 19,
+      "key": "question",
+      "line": 65,
+      "raw": "How do we book a corporate performance?"
+    },
+    {
+      "n": 20,
+      "key": "answer",
+      "line": 67,
+      "raw": "Simply request a quote through our booking form. We'll discuss your event and recommend the best entertainment package for your guests."
+    }
+  ]
+}

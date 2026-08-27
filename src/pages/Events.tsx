@@ -5,7 +5,6 @@ import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import { supabase } from "@/integrations/supabase/client";
 import {
   sanityClient,
   sanityEnabled,
@@ -59,45 +58,16 @@ const Events = () => {
   console.log(import.meta.env.VITE_SANITY_API_VERSION);
 
   useEffect(() => {
-    document.title =
-      "Tango Events & Milongas in Helsinki — Tango Club Helsinki";
-
     (async () => {
-      // 1) Try Sanity first
       if (sanityEnabled && sanityClient) {
         try {
           const data = await sanityClient.fetch<SanityEvent[]>(eventsQuery);
-          console.log("[Sanity] events fetched:", data);
           if (data && data.length > 0) {
             setEvents(data.map(fromSanity));
-            setLoading(false);
-            return;
           }
         } catch (err) {
-          console.warn("Sanity fetch failed, falling back:", err);
+          console.warn("Sanity fetch failed:", err);
         }
-      }
-
-      // 2) Fallback: existing Supabase events
-      const today = new Date().toISOString().slice(0, 10);
-      const { data } = await supabase
-        .from("events")
-        .select("id,title,description,date,time,location,image")
-        .gte("date", today)
-        .order("date", { ascending: true });
-      if (data) {
-        setEvents(
-          data.map((e) => ({
-            id: e.id,
-            href: `/events/${e.id}`,
-            title: e.title,
-            description: e.description,
-            date: e.date,
-            time: e.time,
-            location: e.location,
-            image: e.image,
-          })),
-        );
       }
       setLoading(false);
     })();

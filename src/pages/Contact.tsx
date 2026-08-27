@@ -2,12 +2,9 @@ import { useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
-import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
 import { useToast } from "@/hooks/use-toast";
-import studioPhoto from "@/assets/tango club.jpg";
 import BookingButton from "@/components/BookingButton";
-import LocationSection from "@/components/LocationSection";
 
 const Contact = () => {
   const { toast } = useToast();

@@ -7,7 +7,7 @@ export const studioFeatures: StickyFeature[] = [
     description:
       "Tilava avoin lattiatila tanssitunneille, harjoitteluun, workshopeihin ja muihin liikuntaan ja tanssiin liittyviin toimintoihin.",
     image: "/classes/g18.jpg",
-    imageAlt: "84 m² tanssistudio Tango Club Helsingissä",
+    imageAlt: "84 m² tanssisali Tango Club Helsinki -studiolla",
   },
   {
     number: "02",
@@ -15,7 +15,7 @@ export const studioFeatures: StickyFeature[] = [
     description:
       "Ammattitason puulattia, joka tarjoaa miellyttävän alustan liikkumiseen ja säännölliseen tanssiharjoitteluun.",
     image: "/heroRent2.jpg",
-    imageAlt: "Ammattitason puulattia Tango Club Helsingin tanssistudiossa",
+    imageAlt: "Ammattitason puulattia Tango Club Helsinki -studiossa",
   },
   {
     number: "03",
@@ -23,7 +23,7 @@ export const studioFeatures: StickyFeature[] = [
     description:
       "Suuret seinäpeilit tarjoavat hyvän näkyvyyden harjoitteluun, opettamiseen, koreografioiden työstämiseen ja ryhmäharjoituksiin.",
     image: "/classes/g17.jpg",
-    imageAlt: "Suuret peilit Tango Club Helsingin tanssistudiossa",
+    imageAlt: "Suuret peilit Tango Club Helsinki -studiossa",
   },
   {
     number: "04",
@@ -31,7 +31,7 @@ export const studioFeatures: StickyFeature[] = [
     description:
       "Yhdeksän ohjelmoitavaa LED-valoa mahdollistavat erilaiset tunnelmat tanssitunneille, harjoituksiin ja luoviin projekteihin.",
     image: "/classes/g14.jpg",
-    imageAlt: "Ohjelmoitava LED-valaistus Tango Club Helsingin studiossa",
+    imageAlt: "Ohjelmoitava LED-valaistus Tango Club Helsinki -studiossa",
   },
   {
     number: "05",
@@ -39,7 +39,7 @@ export const studioFeatures: StickyFeature[] = [
     description:
       "Studion käyttäjien käytössä on viihtyisä oleskelutila, jossa on kahvinkeitin, mikroaaltouuni ja jääkaappi.",
     image: "/classes/g9.jpg",
-    imageAlt: "Oleskelutila Tango Club Helsingin tanssistudiossa",
+    imageAlt: "Oleskelutila Tango Club Helsinki -studiossa",
   },
 ];
 
@@ -99,22 +99,22 @@ export const faqs = [
 export const studioGallery = [
   {
     src: "/heroRent.jpg",
-    alt: "Tanssistudio vuokralle Tango Club Helsingissä",
+    alt: "Vuokrattava tanssisali Tango Club Helsinki -studiolla",
   },
   {
     src: "/classes/g22.jpg",
-    alt: "Tanssitunti Tango Club Helsingin studiossa",
+    alt: "Tanssitunti Tango Club Helsinki -studiossa",
   },
   {
     src: "/classes/g8.jpg",
-    alt: "Paritanssia Tango Club Helsingin tanssistudiossa",
+    alt: "Paritanssia Tango Club Helsinki -studiossa",
   },
   {
     src: "/classes/g11.jpg",
-    alt: "Tanssiharjoittelu Tango Club Helsingissä",
+    alt: "Tanssiharjoittelu Tango Club Helsinki -studiossa",
   },
   {
     src: "/classes/g17.jpg",
-    alt: "Tanssijoita Tango Club Helsingin studiossa",
+    alt: "Tanssijoita Tango Club Helsinki -studiossa",
   },
 ];

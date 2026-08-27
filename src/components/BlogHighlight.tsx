@@ -24,7 +24,7 @@ export default function BlogHighlight({
       {/* Image - First on mobile (top), First on desktop (left) */}
       <figure className="w-full lg:w-1/2 order-[-1] relative overflow-hidden rounded-[0.6rem] m-0 aspect-[5/3] lg:aspect-[23/28] lg:my-[4rem]">
         <a href={href} className="block w-full h-full">
-          <img
+          <img loading="lazy"
             alt={imageAlt}
             src={imageSrc}
             className="w-full h-full object-cover transition-opacity duration-300 rounded-[0.6rem]"

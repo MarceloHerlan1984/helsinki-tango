@@ -3,7 +3,7 @@ export const beginnerOptions = [
     eyebrow: "First Step",
     title: "Try Out Class",
     description:
-      "Curious about Argentine Tango? Our Try Out Class is the easiest way...",
+      "Curious about Argentine Tango? Our Try Out Class is the easiest way to begin — no partner and no previous experience needed.",
     link: "/beginner-classes",
     label: "View Upcoming Try Out Classes",
   },
@@ -11,14 +11,15 @@ export const beginnerOptions = [
     eyebrow: "Most Popular",
     title: "Beginner Course",
     description:
-      "Our structured beginner course teaches everything you need...",
+      "Our structured beginner course teaches everything you need to start dancing, step by step from the very basics.",
     link: "/classes",
     label: "Explore Beginner Courses",
   },
   {
     eyebrow: "Learn Faster",
     title: "Monthly Intensive Workshops",
-    description: "Every month we organise intensive beginner workshops...",
+    description:
+      "Every month we organise intensive beginner workshops — a focused way to progress faster than with weekly classes alone.",
     link: "/events",
     label: "See Upcoming Intensives",
   },
@@ -26,7 +27,7 @@ export const beginnerOptions = [
     eyebrow: "Personal Coaching",
     title: "Private Lessons",
     description:
-      "Looking for personalised attention or a flexible schedule?...",
+      "Looking for personalised attention or a flexible schedule? Private lessons are tailored to your goals and your pace.",
     link: "/private-tango-lesson",
     label: "Discover Private Lessons",
   },

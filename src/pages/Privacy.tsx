@@ -14,7 +14,6 @@ const Privacy = () => {
       />
       <Header />
 
-
       <div className="box-content max-w-[80rem] px-6 md:px-[calc(18vw-10rem)] mx-auto mt-[4rem] mb-[8rem]">
         <header className="mb-[4rem] text-center">
           <h1 className="text-[3.4rem] md:text-[4.2rem] lg:text-[5rem] font-semibold tracking-[-0.01em] leading-[1.2] mb-[1rem]">
@@ -79,10 +78,9 @@ const Privacy = () => {
 
           <p>
             We use trusted third-party services to operate our website and
-            manage registrations. These may include Google Forms, Google Maps,
-            Supabase and similar providers. These services process data
-            according to their own privacy policies and applicable data
-            protection laws.
+            manage registrations. These may include Google Forms, Google Maps
+            and similar providers. These services process data according to
+            their own privacy policies and applicable data protection laws.
           </p>
 
           <h2>Cookies</h2>

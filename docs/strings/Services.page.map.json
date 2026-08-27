@@ -1,0 +1,682 @@
+{
+  "source": "src/pages/Services.tsx",
+  "count": 91,
+  "warnings": [
+    "Services.tsx:603:17 frase partida — los items 85 y 86 son una sola oración"
+  ],
+  "entries": [
+    {
+      "n": 1,
+      "kind": "prop",
+      "key": "title",
+      "start": 524,
+      "end": 544,
+      "raw": "Wedding Choreography"
+    },
+    {
+      "n": 2,
+      "kind": "prop",
+      "key": "description",
+      "start": 608,
+      "end": 706,
+      "raw": "Create an unforgettable first dance with a choreography designed around your music and your story."
+    },
+    {
+      "n": 3,
+      "kind": "prop",
+      "key": "title",
+      "start": 782,
+      "end": 798,
+      "raw": "Corporate Events"
+    },
+    {
+      "n": 4,
+      "kind": "prop",
+      "key": "description",
+      "start": 872,
+      "end": 954,
+      "raw": "Interactive tango experiences for companies, conferences and team-building events."
+    },
+    {
+      "n": 5,
+      "kind": "prop",
+      "key": "title",
+      "start": 1028,
+      "end": 1043,
+      "raw": "Private Lessons"
+    },
+    {
+      "n": 6,
+      "kind": "prop",
+      "key": "description",
+      "start": 1105,
+      "end": 1200,
+      "raw": "One-on-one coaching tailored to your goals, whether you're a beginner or an experienced dancer."
+    },
+    {
+      "n": 7,
+      "kind": "prop",
+      "key": "title",
+      "start": 1272,
+      "end": 1285,
+      "raw": "Group Lessons"
+    },
+    {
+      "n": 8,
+      "kind": "prop",
+      "key": "description",
+      "start": 1334,
+      "end": 1554,
+      "raw": "Learn and grow together in a friendly, social environment. Our group classes are designed for all levels, helping you build confidence, improve your technique, and enjoy the experience of dancing with different partners."
+    },
+    {
+      "n": 9,
+      "kind": "prop",
+      "key": "question",
+      "start": 1631,
+      "end": 1667,
+      "raw": "Do I need previous dance experience?"
+    },
+    {
+      "n": 10,
+      "kind": "prop",
+      "key": "answer",
+      "start": 1689,
+      "end": 1880,
+      "raw": "No. Most of our services are suitable for complete beginners. Whether you book private lessons, group classes or wedding dance coaching, every session is adapted to your experience and goals."
+    },
+    {
+      "n": 11,
+      "kind": "prop",
+      "key": "question",
+      "start": 1907,
+      "end": 1927,
+      "raw": "Do I need a partner?"
+    },
+    {
+      "n": 12,
+      "kind": "prop",
+      "key": "answer",
+      "start": 1949,
+      "end": 2125,
+      "raw": "No. Many students join without a partner. Private lessons are available for individuals and couples, while group classes provide opportunities to dance with different partners."
+    },
+    {
+      "n": 13,
+      "kind": "prop",
+      "key": "question",
+      "start": 2152,
+      "end": 2187,
+      "raw": "How long is a private tango lesson?"
+    },
+    {
+      "n": 14,
+      "kind": "prop",
+      "key": "answer",
+      "start": 2209,
+      "end": 2329,
+      "raw": "Private lessons are typically 60 minutes, although longer sessions can be arranged depending on your goals and schedule."
+    },
+    {
+      "n": 15,
+      "kind": "prop",
+      "key": "question",
+      "start": 2356,
+      "end": 2414,
+      "raw": "Can you create a wedding dance choreography for beginners?"
+    },
+    {
+      "n": 16,
+      "kind": "prop",
+      "key": "answer",
+      "start": 2436,
+      "end": 2617,
+      "raw": "Yes. Most wedding couples have little or no dance experience. We create a choreography that matches your music, your personality and the time you have available before your wedding."
+    },
+    {
+      "n": 17,
+      "kind": "prop",
+      "key": "question",
+      "start": 2644,
+      "end": 2687,
+      "raw": "Do you offer tango performances for events?"
+    },
+    {
+      "n": 18,
+      "kind": "prop",
+      "key": "answer",
+      "start": 2709,
+      "end": 2861,
+      "raw": "Yes. Tango Club Helsinki provides professional Argentine Tango performances for weddings, corporate events, private celebrations and cultural festivals."
+    },
+    {
+      "n": 19,
+      "kind": "prop",
+      "key": "question",
+      "start": 2888,
+      "end": 2933,
+      "raw": "Can companies book corporate tango workshops?"
+    },
+    {
+      "n": 20,
+      "kind": "prop",
+      "key": "answer",
+      "start": 2955,
+      "end": 3136,
+      "raw": "Absolutely. Our corporate tango experiences are suitable for conferences, team-building activities, client events and company celebrations. No previous dance experience is required."
+    },
+    {
+      "n": 21,
+      "kind": "prop",
+      "key": "question",
+      "start": 3163,
+      "end": 3190,
+      "raw": "Where are the lessons held?"
+    },
+    {
+      "n": 22,
+      "kind": "prop",
+      "key": "answer",
+      "start": 3212,
+      "end": 3375,
+      "raw": "Lessons are usually held at Tango Club Helsinki in Vallila, Helsinki. We also travel to other venues for workshops, performances and private events when requested."
+    },
+    {
+      "n": 23,
+      "kind": "prop",
+      "key": "question",
+      "start": 3402,
+      "end": 3433,
+      "raw": "Can I book lessons as a couple?"
+    },
+    {
+      "n": 24,
+      "kind": "prop",
+      "key": "answer",
+      "start": 3455,
+      "end": 3613,
+      "raw": "Yes. Couples often choose private lessons to improve their dancing together, prepare for a wedding or simply enjoy learning Argentine Tango at their own pace."
+    },
+    {
+      "n": 25,
+      "kind": "prop",
+      "key": "question",
+      "start": 3640,
+      "end": 3672,
+      "raw": "Which tango styles do you teach?"
+    },
+    {
+      "n": 26,
+      "kind": "prop",
+      "key": "answer",
+      "start": 3694,
+      "end": 3828,
+      "raw": "We teach traditional Argentine Tango, Milonga, Tango Vals, Neotango and Tango Barre, depending on the service and the student's goals."
+    },
+    {
+      "n": 27,
+      "kind": "prop",
+      "key": "question",
+      "start": 3855,
+      "end": 3885,
+      "raw": "How do I book a tango service?"
+    },
+    {
+      "n": 28,
+      "kind": "prop",
+      "key": "answer",
+      "start": 3907,
+      "end": 4073,
+      "raw": "Simply contact Tango Club Helsinki through our website. We'll help you choose the most suitable service, answer your questions and arrange a convenient date and time."
+    },
+    {
+      "n": 29,
+      "kind": "attr",
+      "key": "title",
+      "start": 4283,
+      "end": 4353,
+      "raw": "Tango Services Helsinki | Tango Lessons,Wedding Dance,Corporate Events"
+    },
+    {
+      "n": 30,
+      "kind": "attr",
+      "key": "description",
+      "start": 4378,
+      "end": 4513,
+      "raw": "Private Argentine tango lessons in Helsinki, wedding first dance choreography and corporate tango experiences with Tango Club Helsinki."
+    },
+    {
+      "n": 31,
+      "kind": "text",
+      "start": 4737,
+      "end": 4745,
+      "raw": "Services"
+    },
+    {
+      "n": 32,
+      "kind": "text",
+      "start": 4973,
+      "end": 5017,
+      "raw": "Tango experiences tailored to every occasion"
+    },
+    {
+      "n": 33,
+      "kind": "text",
+      "start": 5307,
+      "end": 5569,
+      "raw": "Tango Club Helsinki offers a wide range of Argentine Tango\n              services in Helsinki, including private lessons, wedding dance\n              choreography, corporate events, group classes and personalised\n              coaching for dancers of all levels."
+    },
+    {
+      "n": 34,
+      "kind": "attr",
+      "key": "title",
+      "start": 7377,
+      "end": 7397,
+      "raw": "Book a Tango Service"
+    },
+    {
+      "n": 35,
+      "kind": "attr",
+      "key": "description",
+      "start": 7438,
+      "end": 7514,
+      "raw": "Tell us what you're looking for and we'll recommend the best option for you."
+    },
+    {
+      "n": 36,
+      "kind": "text",
+      "start": 7713,
+      "end": 7721,
+      "raw": "Book Now"
+    },
+    {
+      "n": 37,
+      "kind": "text",
+      "start": 8122,
+      "end": 8131,
+      "raw": "More Info"
+    },
+    {
+      "n": 38,
+      "kind": "attr",
+      "key": "title",
+      "start": 9209,
+      "end": 9229,
+      "raw": "Book a Tango Service"
+    },
+    {
+      "n": 39,
+      "kind": "attr",
+      "key": "description",
+      "start": 9266,
+      "end": 9342,
+      "raw": "Tell us what you're looking for and we'll recommend the best option for you."
+    },
+    {
+      "n": 40,
+      "kind": "text",
+      "start": 9546,
+      "end": 9554,
+      "raw": "Book Now"
+    },
+    {
+      "n": 41,
+      "kind": "text",
+      "start": 9948,
+      "end": 9957,
+      "raw": "More Info"
+    },
+    {
+      "n": 42,
+      "kind": "text",
+      "start": 10279,
+      "end": 10292,
+      "raw": "Why Choose Us"
+    },
+    {
+      "n": 43,
+      "kind": "text",
+      "start": 10513,
+      "end": 10536,
+      "raw": "More Than Tango Lessons"
+    },
+    {
+      "n": 44,
+      "kind": "text",
+      "start": 10825,
+      "end": 11268,
+      "raw": "Tango Club Helsinki offers a wide range of Argentine Tango\n                    services designed for dancers, couples, companies and\n                    organisations. Whether you are taking your first tango\n                    steps, preparing for a wedding, organising a corporate event\n                    or looking for individual coaching, our experienced teachers\n                    create a personalised experience based on your goals."
+    },
+    {
+      "n": 45,
+      "kind": "text",
+      "start": 11335,
+      "end": 11552,
+      "raw": "Every lesson and event combines authentic Argentine Tango,\n                    professional instruction and a welcoming atmosphere where\n                    learning, creativity and connection come together naturally."
+    },
+    {
+      "n": 46,
+      "kind": "text",
+      "start": 11686,
+      "end": 12045,
+      "raw": "Based in Helsinki, our dance studio welcomes beginners as\n                    well as experienced dancers. Alongside regular classes, we\n                    organise private lessons, workshops, performances and\n                    special events throughout the year, helping people discover\n                    the beauty and social spirit of Argentine Tango."
+    },
+    {
+      "n": 47,
+      "kind": "text",
+      "start": 12112,
+      "end": 12317,
+      "raw": "Whatever your reason for dancing, our goal is to create an\n                    enjoyable experience that leaves you feeling confident,\n                    inspired and connected through music and movement."
+    },
+    {
+      "n": 48,
+      "kind": "text",
+      "start": 12638,
+      "end": 12650,
+      "raw": "Our Services"
+    },
+    {
+      "n": 49,
+      "kind": "text",
+      "start": 12861,
+      "end": 12898,
+      "raw": "Professional Argentine Tango Services"
+    },
+    {
+      "n": 50,
+      "kind": "text",
+      "start": 13147,
+      "end": 13168,
+      "raw": "Private Tango Lessons"
+    },
+    {
+      "n": 51,
+      "kind": "text",
+      "start": 13293,
+      "end": 13941,
+      "raw": "Private lessons provide personalised coaching adapted to your\n                  experience, goals and learning style. Whether you are\n                  completely new to Argentine Tango or already have years of\n                  dancing experience, each lesson focuses on the areas you want\n                  to improve. Topics may include posture, embrace, walking\n                  technique, musicality, connection, improvisation, navigation\n                  and social dancing. Individual coaching is one of the most\n                  effective ways to progress while receiving immediate feedback\n                  from an experienced teacher."
+    },
+    {
+      "n": 52,
+      "kind": "text",
+      "start": 14177,
+      "end": 14203,
+      "raw": "Wedding Dance Choreography"
+    },
+    {
+      "n": 53,
+      "kind": "text",
+      "start": 14328,
+      "end": 14748,
+      "raw": "Your first dance should feel natural, elegant and enjoyable.\n                  We create wedding choreographies that match your chosen music,\n                  your experience and your personality. Whether you would like a\n                  simple and romantic dance or a more elaborate performance, we\n                  guide you step by step so you can feel relaxed and confident\n                  on your special day."
+    },
+    {
+      "n": 54,
+      "kind": "text",
+      "start": 14984,
+      "end": 15006,
+      "raw": "Corporate Tango Events"
+    },
+    {
+      "n": 55,
+      "kind": "text",
+      "start": 15131,
+      "end": 15552,
+      "raw": "Argentine Tango offers a unique and engaging experience for\n                  companies, conferences and team-building activities.\n                  Interactive workshops, demonstrations and social dancing\n                  encourage communication, collaboration and creativity in a\n                  relaxed atmosphere. Every event is tailored to the size,\n                  objectives and schedule of your organisation."
+    },
+    {
+      "n": 56,
+      "kind": "text",
+      "start": 15788,
+      "end": 15807,
+      "raw": "Group Tango Classes"
+    },
+    {
+      "n": 57,
+      "kind": "text",
+      "start": 15932,
+      "end": 16348,
+      "raw": "Our weekly group classes offer a welcoming environment where\n                  dancers can learn together while developing technique,\n                  musicality and confidence. Classes are available for different\n                  experience levels and encourage students to dance with\n                  different partners, helping them become comfortable and\n                  adaptable on the social dance floor."
+    },
+    {
+      "n": 58,
+      "kind": "text",
+      "start": 16640,
+      "end": 16663,
+      "raw": "Why Tango Club Helsinki"
+    },
+    {
+      "n": 59,
+      "kind": "text",
+      "start": 16874,
+      "end": 16919,
+      "raw": "A Personal Approach to Every Tango Experience"
+    },
+    {
+      "n": 60,
+      "kind": "text",
+      "start": 17225,
+      "end": 17249,
+      "raw": "International Experience"
+    },
+    {
+      "n": 61,
+      "kind": "text",
+      "start": 17380,
+      "end": 17618,
+      "raw": "Our teachers have worked with dancers from many different\n                    countries, bringing together traditional Argentine Tango,\n                    modern teaching methods and years of international\n                    experience."
+    },
+    {
+      "n": 62,
+      "kind": "text",
+      "start": 17776,
+      "end": 17797,
+      "raw": "Personalised Learning"
+    },
+    {
+      "n": 63,
+      "kind": "text",
+      "start": 17928,
+      "end": 18173,
+      "raw": "Every student learns differently. We adapt our teaching to\n                    your goals, whether you want to improve technique, prepare\n                    for a special event or simply enjoy social dancing with\n                    confidence."
+    },
+    {
+      "n": 64,
+      "kind": "text",
+      "start": 18394,
+      "end": 18413,
+      "raw": "Welcoming Community"
+    },
+    {
+      "n": 65,
+      "kind": "text",
+      "start": 18544,
+      "end": 18748,
+      "raw": "Tango Club Helsinki is more than a dance school. It is a\n                    place where people meet, learn, practise and enjoy Argentine\n                    Tango in a friendly and supportive atmosphere."
+    },
+    {
+      "n": 66,
+      "kind": "text",
+      "start": 18906,
+      "end": 18923,
+      "raw": "Flexible Services"
+    },
+    {
+      "n": 67,
+      "kind": "text",
+      "start": 19054,
+      "end": 19266,
+      "raw": "From private lessons and wedding dances to corporate events\n                    and weekly classes, our services can be tailored to\n                    individuals, couples, groups and organisations of all sizes."
+    },
+    {
+      "n": 68,
+      "kind": "text",
+      "start": 19583,
+      "end": 19586,
+      "raw": "FAQ"
+    },
+    {
+      "n": 69,
+      "kind": "text",
+      "start": 19797,
+      "end": 19823,
+      "raw": "Frequently Asked Questions"
+    },
+    {
+      "n": 70,
+      "kind": "text",
+      "start": 20055,
+      "end": 20091,
+      "raw": "Do I need previous dance experience?"
+    },
+    {
+      "n": 71,
+      "kind": "text",
+      "start": 20216,
+      "end": 20493,
+      "raw": "No. Most of our services are suitable for complete beginners.\n                  Whether you book private lessons, group classes or wedding\n                  dance coaching, we adapt every session to your experience and\n                  help you progress at a comfortable pace."
+    },
+    {
+      "n": 72,
+      "kind": "text",
+      "start": 20712,
+      "end": 20732,
+      "raw": "Do I need a partner?"
+    },
+    {
+      "n": 73,
+      "kind": "text",
+      "start": 20857,
+      "end": 21105,
+      "raw": "No. Many students join without a partner. Private lessons are\n                  available for individuals and couples, while group classes\n                  provide opportunities to dance with different partners during\n                  the lesson."
+    },
+    {
+      "n": 74,
+      "kind": "text",
+      "start": 21324,
+      "end": 21370,
+      "raw": "Can you create a choreography for our wedding?"
+    },
+    {
+      "n": 75,
+      "kind": "text",
+      "start": 21495,
+      "end": 21751,
+      "raw": "Yes. We create personalised wedding dances based on your\n                  favourite music, available preparation time and previous dance\n                  experience. The goal is to make your first dance enjoyable,\n                  elegant and memorable."
+    },
+    {
+      "n": 76,
+      "kind": "text",
+      "start": 21970,
+      "end": 22019,
+      "raw": "Are corporate tango events suitable for everyone?"
+    },
+    {
+      "n": 77,
+      "kind": "text",
+      "start": 22144,
+      "end": 22390,
+      "raw": "Absolutely. Corporate workshops are designed for participants\n                  with no dance background. Activities focus on communication,\n                  teamwork and shared experiences rather than technical dancing\n                  skills."
+    },
+    {
+      "n": 78,
+      "kind": "text",
+      "start": 22609,
+      "end": 22636,
+      "raw": "Where are the lessons held?"
+    },
+    {
+      "n": 79,
+      "kind": "text",
+      "start": 22761,
+      "end": 22997,
+      "raw": "Most lessons take place at Tango Club Helsinki, our dedicated\n                  dance studio in Helsinki. We also provide workshops,\n                  performances and corporate events at external venues when\n                  required."
+    },
+    {
+      "n": 80,
+      "kind": "text",
+      "start": 23216,
+      "end": 23240,
+      "raw": "How do I book a service?"
+    },
+    {
+      "n": 81,
+      "kind": "text",
+      "start": 23365,
+      "end": 23567,
+      "raw": "Simply contact Tango Club Helsinki through our website. We'll\n                  discuss your goals, recommend the most suitable service and\n                  help you arrange a convenient date and time."
+    },
+    {
+      "n": 82,
+      "kind": "text",
+      "start": 23917,
+      "end": 23951,
+      "raw": "Questions Before Your First Class?"
+    },
+    {
+      "n": 83,
+      "kind": "text",
+      "start": 24084,
+      "end": 24270,
+      "raw": "Find answers to the most common questions about our tango classes,\n              beginner courses, private lessons, milongas, and how to get\n              started at Tango Club Helsinki."
+    },
+    {
+      "n": 84,
+      "kind": "text",
+      "start": 25450,
+      "end": 25474,
+      "raw": "Start Your Tango Journey"
+    },
+    {
+      "n": 85,
+      "kind": "text",
+      "start": 25623,
+      "end": 25642,
+      "raw": "Ready to Experience"
+    },
+    {
+      "n": 86,
+      "kind": "text",
+      "start": 25682,
+      "end": 25698,
+      "raw": "Argentine Tango?"
+    },
+    {
+      "n": 87,
+      "kind": "text",
+      "start": 25859,
+      "end": 26218,
+      "raw": "Whether you're looking for private tango lessons, group classes,\n                wedding dance choreography or a memorable corporate event, Tango\n                Club Helsinki is here to help. Join one of Finland's most active\n                Argentine Tango communities and discover the joy of dancing with\n                experienced international teachers."
+    },
+    {
+      "n": 88,
+      "kind": "attr",
+      "key": "title",
+      "start": 26363,
+      "end": 26383,
+      "raw": "Book a Tango Service"
+    },
+    {
+      "n": 89,
+      "kind": "attr",
+      "key": "description",
+      "start": 26416,
+      "end": 26492,
+      "raw": "Tell us what you're looking for and we'll recommend the best option for you."
+    },
+    {
+      "n": 90,
+      "kind": "text",
+      "start": 26653,
+      "end": 26667,
+      "raw": "Book a Service"
+    },
+    {
+      "n": 91,
+      "kind": "text",
+      "start": 26995,
+      "end": 27005,
+      "raw": "Contact Us"
+    }
+  ]
+}

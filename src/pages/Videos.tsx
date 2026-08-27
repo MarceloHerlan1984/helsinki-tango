@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
@@ -34,9 +34,6 @@ const YouTubeThumbnail = ({
   );
 };
 const Videos = () => {
-  useEffect(() => {
-    document.title = "Videos — Tango Club Helsinki";
-  }, []);
   const [selectedVideo, setSelectedVideo] = useState<string | null>(null);
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">

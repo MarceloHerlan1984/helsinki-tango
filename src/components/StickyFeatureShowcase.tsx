@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
+import Img from "@/components/Img";
 
 export type StickyFeature = {
   number: string;
@@ -120,7 +121,7 @@ export default function StickyFeatureShowcase({
           <div>
             <div className="sticky top-24 h-[70vh] overflow-hidden rounded-[var(--radius)]">
               {features.map((feature, index) => (
-                <img
+                <Img
                   key={feature.number}
                   src={feature.image}
                   alt={feature.imageAlt}
@@ -128,7 +129,8 @@ export default function StickyFeatureShowcase({
                     activeIndex === index ? "opacity-100" : "opacity-0"
                   }`}
                   loading={index === 0 ? "eager" : "lazy"}
-                />
+              sizes="100vw"
+            />
               ))}
 
               <div className="absolute bottom-6 right-6 rounded-full bg-black/50 px-4 py-2 text-sm text-white backdrop-blur-sm">
@@ -164,12 +166,13 @@ export default function StickyFeatureShowcase({
 
               {/* Image directly below text */}
               <div className="mt-10 overflow-hidden rounded-[var(--radius)]">
-                <img
+                <Img
                   src={feature.image}
                   alt={feature.imageAlt}
                   className="w-full aspect-[4/3] object-cover"
                   loading="lazy"
-                />
+              sizes="100vw"
+            />
               </div>
             </div>
           ))}

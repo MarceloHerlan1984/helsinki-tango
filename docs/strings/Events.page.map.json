@@ -1,0 +1,233 @@
+{
+  "source": "src/pages/Events.tsx",
+  "count": 32,
+  "warnings": [],
+  "entries": [
+    {
+      "n": 1,
+      "kind": "attr",
+      "key": "title",
+      "start": 2989,
+      "end": 3057,
+      "raw": "Tango Events, Workshops & Milongas in Helsinki | Tango Club Helsinki"
+    },
+    {
+      "n": 2,
+      "kind": "attr",
+      "key": "description",
+      "start": 3080,
+      "end": 3208,
+      "raw": "Discover Argentine tango events, traditional milongas, neotango nights, workshops and international tango festivals in Helsinki."
+    },
+    {
+      "n": 3,
+      "kind": "text",
+      "start": 3501,
+      "end": 3507,
+      "raw": "Events"
+    },
+    {
+      "n": 4,
+      "kind": "text",
+      "start": 3747,
+      "end": 3793,
+      "raw": "Tango Events, Milongas & Workshops in Helsinki"
+    },
+    {
+      "n": 5,
+      "kind": "text",
+      "start": 3915,
+      "end": 4204,
+      "raw": "Discover upcoming Argentine tango events, traditional milongas,\n                neotango nights, workshops and international festivals at Tango\n                Club Helsinki. Join dancers from Finland and around the world in\n                a welcoming community for all experience levels."
+    },
+    {
+      "n": 6,
+      "kind": "text",
+      "start": 4396,
+      "end": 4404,
+      "raw": "Loading…"
+    },
+    {
+      "n": 7,
+      "kind": "text",
+      "start": 4547,
+      "end": 4593,
+      "raw": "No upcoming events right now. Check back soon."
+    },
+    {
+      "n": 8,
+      "kind": "text",
+      "start": 9496,
+      "end": 9530,
+      "raw": "Why Join Tango Events in Helsinki?"
+    },
+    {
+      "n": 9,
+      "kind": "text",
+      "start": 9641,
+      "end": 10049,
+      "raw": "Tango Club Helsinki brings together dancers from Finland and around\n            the world through a diverse calendar of Argentine tango events. From\n            traditional milongas and modern neotango evenings to intensive\n            workshops with international teachers, every event is designed to\n            help you improve your dancing while becoming part of a welcoming\n            social community."
+    },
+    {
+      "n": 10,
+      "kind": "text",
+      "start": 10159,
+      "end": 10432,
+      "raw": "Our events are open to all experience levels. Whether you have never\n            danced before or have years of experience, you'll find opportunities\n            to learn, practice, meet new people and enjoy the unique atmosphere\n            of Argentine tango in Helsinki."
+    },
+    {
+      "n": 11,
+      "kind": "text",
+      "start": 10537,
+      "end": 10883,
+      "raw": "Throughout the year we organize weekly social dances, themed\n            milongas, international workshops, performances and festivals\n            featuring renowned tango teachers and DJs from Argentina and Europe.\n            Every event focuses on quality teaching, great music and creating\n            memorable experiences for our community."
+    },
+    {
+      "n": 12,
+      "kind": "text",
+      "start": 11077,
+      "end": 11109,
+      "raw": "Traditional Milongas in Helsinki"
+    },
+    {
+      "n": 13,
+      "kind": "text",
+      "start": 11220,
+      "end": 11572,
+      "raw": "A milonga is the heart of Argentine tango. It is where dancers meet\n            to share music, embrace and social dancing in a warm and respectful\n            atmosphere. At Tango Club Helsinki, our traditional milongas welcome\n            both local dancers and international visitors looking for an\n            authentic tango experience in Finland."
+    },
+    {
+      "n": 14,
+      "kind": "text",
+      "start": 11682,
+      "end": 11944,
+      "raw": "During our milongas you'll dance to carefully selected tandas of\n            tango, vals and milonga music, following the traditional structure\n            of Argentine social dancing while enjoying one of Helsinki's most\n            welcoming tango communities."
+    },
+    {
+      "n": 15,
+      "kind": "text",
+      "start": 12049,
+      "end": 12321,
+      "raw": "Whether you're visiting Helsinki or you're a regular member of our\n            community, our weekly milongas are a perfect opportunity to\n            practice, improve your musicality, meet new dance partners and\n            experience the true spirit of Argentine tango."
+    },
+    {
+      "n": 16,
+      "kind": "text",
+      "start": 12515,
+      "end": 12530,
+      "raw": "Neotango Nights"
+    },
+    {
+      "n": 17,
+      "kind": "text",
+      "start": 12641,
+      "end": 12921,
+      "raw": "Neotango offers a fresh and creative approach to Argentine tango by\n            combining traditional technique with contemporary music. Our\n            Neotango nights invite dancers to explore improvisation, musical\n            diversity and a more open style of social dancing."
+    },
+    {
+      "n": 18,
+      "kind": "text",
+      "start": 13031,
+      "end": 13282,
+      "raw": "Expect carefully selected playlists featuring electronic tango,\n            alternative music, world music and modern rhythms while preserving\n            the connection, communication and improvisation that make Argentine\n            tango so unique."
+    },
+    {
+      "n": 19,
+      "kind": "text",
+      "start": 13387,
+      "end": 13610,
+      "raw": "Whether you're curious about neotango or already enjoy alternative\n            tango music, our events offer a relaxed environment to experiment,\n            meet new people and expand your dancing beyond traditional tango."
+    },
+    {
+      "n": 20,
+      "kind": "text",
+      "start": 13804,
+      "end": 13833,
+      "raw": "International Tango Workshops"
+    },
+    {
+      "n": 21,
+      "kind": "text",
+      "start": 13944,
+      "end": 14349,
+      "raw": "Our tango workshops in Helsinki are designed for dancers who want to\n            deepen their understanding of Argentine tango beyond regular weekly\n            classes. Throughout the year, Tango Club Helsinki hosts intensive\n            workshops led by experienced teachers from Argentina and Europe,\n            covering technique, musicality, connection, improvisation and social\n            dancing."
+    },
+    {
+      "n": 22,
+      "kind": "text",
+      "start": 14459,
+      "end": 14880,
+      "raw": "Each workshop focuses on practical skills that can immediately\n            improve your dancing. Topics include walking technique, embrace,\n            musical interpretation, navigation on the dance floor, milonga,\n            tango vals, neotango and advanced social dancing concepts. Workshops\n            are suitable for both dedicated beginners and experienced dancers\n            looking to refine their technique."
+    },
+    {
+      "n": 23,
+      "kind": "text",
+      "start": 14985,
+      "end": 15351,
+      "raw": "By inviting internationally recognized tango professionals, we\n            create a unique opportunity for dancers in Finland to learn from\n            different teaching styles without leaving Helsinki. Every workshop\n            combines high-quality instruction with a friendly atmosphere that\n            encourages curiosity, creativity and continuous learning."
+    },
+    {
+      "n": 24,
+      "kind": "text",
+      "start": 15545,
+      "end": 15572,
+      "raw": "Tango Festivals in Helsinki"
+    },
+    {
+      "n": 25,
+      "kind": "text",
+      "start": 15683,
+      "end": 16026,
+      "raw": "Tango Club Helsinki is proud to organize international tango\n            festivals that bring together dancers, teachers and DJs from across\n            Europe and Argentina. These events offer several days of workshops,\n            social dancing, performances and unforgettable experiences for\n            everyone who loves Argentine tango."
+    },
+    {
+      "n": 26,
+      "kind": "text",
+      "start": 16136,
+      "end": 16435,
+      "raw": "Our festivals combine traditional tango, neotango and contemporary\n            approaches to social dancing, creating an inspiring environment\n            where dancers can learn from internationally respected artists while\n            building lasting friendships within the global tango community."
+    },
+    {
+      "n": 27,
+      "kind": "text",
+      "start": 16540,
+      "end": 16832,
+      "raw": "Whether you live in Finland or travel from abroad, our festivals are\n            an opportunity to experience world-class tango education,\n            exceptional music, welcoming milongas and the vibrant atmosphere\n            that makes Helsinki an exciting destination for Argentine tango."
+    },
+    {
+      "n": 28,
+      "kind": "text",
+      "start": 17173,
+      "end": 17230,
+      "raw": "Frequently Asked Questions About Tango Events in Helsinki"
+    },
+    {
+      "n": 29,
+      "kind": "text",
+      "start": 17363,
+      "end": 17644,
+      "raw": "Find answers to the most common questions about Argentine tango\n              events, milongas, workshops and festivals in Helsinki. Learn how\n              to register, what to expect, whether you need a partner and how to\n              enjoy your first Tango Club Helsinki event."
+    },
+    {
+      "n": 30,
+      "kind": "text",
+      "start": 18813,
+      "end": 18834,
+      "raw": "Still have questions?"
+    },
+    {
+      "n": 31,
+      "kind": "text",
+      "start": 18951,
+      "end": 19117,
+      "raw": "We're happy to help! Send us a message by email or reach out on\n              Instagram, Facebook, or TikTok. We'll get back to you as soon as\n              possible."
+    },
+    {
+      "n": 32,
+      "kind": "text",
+      "start": 19362,
+      "end": 19372,
+      "raw": "Contact Us"
+    }
+  ]
+}

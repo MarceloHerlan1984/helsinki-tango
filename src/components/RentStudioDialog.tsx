@@ -9,7 +9,8 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { useToast } from "@/hooks/use-toast";
-import { supabase } from "@/integrations/supabase/client";
+
+const CLUB_EMAIL = "tangoclubhelsinki@gmail.com";
 
 const schema = z.object({
   name: z.string().trim().min(1, "Required").max(100),
@@ -60,25 +61,24 @@ const RentStudioDialog = ({ trigger }: Props) => {
     }
     setSubmitting(true);
     const { name, email, phone, dates, message } = parsed.data;
-    const { error } = await supabase.from("studio_requests").insert({
-      name,
-      email,
-      phone: phone || null,
-      dates: dates || null,
-      message: message || null,
-    });
+    // El sitio no tiene backend: el pedido se envía por mail al club con los
+    // datos ya cargados en el cuerpo del mensaje.
+    const body = [
+      `Name: ${name}`,
+      `Email: ${email}`,
+      phone ? `Phone: ${phone}` : null,
+      dates ? `Preferred dates: ${dates}` : null,
+      message ? `\nMessage:\n${message}` : null,
+    ]
+      .filter(Boolean)
+      .join("\n");
+    window.location.href = `mailto:${CLUB_EMAIL}?subject=${encodeURIComponent(
+      "Studio booking request",
+    )}&body=${encodeURIComponent(body)}`;
     setSubmitting(false);
-    if (error) {
-      toast({
-        title: "Could not send request",
-        description: error.message,
-        variant: "destructive",
-      });
-      return;
-    }
     toast({
-      title: "Request sent",
-      description: "We'll get back to you shortly.",
+      title: "Almost there",
+      description: "We opened an email with your details — just hit send.",
     });
     setForm({ name: "", email: "", phone: "", dates: "", message: "" });
     setWebsite("");

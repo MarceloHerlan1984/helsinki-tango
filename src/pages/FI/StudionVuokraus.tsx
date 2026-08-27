@@ -1,16 +1,12 @@
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
+import HeaderFI from "@/pages/FI/HeaderFI";
 import BookingModal from "@/components/BookingModal";
 import { BOOKING_SERVICES } from "@/config/booking";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import { ReceiptCent } from "lucide-react";
-import React, { useState } from "react";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
 import { studioFeatures } from "@/data/rentStudioFI";
 import StudioGallery from "@/components/StudioGallery";
 import { studioGallery } from "@/data/rentStudioFI";
-import LocationSection from "@/components/LocationSection";
 import { faqs } from "@/data/rentStudioFI";
 import {
   Accordion,
@@ -19,6 +15,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import FooterFI from "./FooterFI";
+import Img from "@/components/Img";
 
 const rentFiJsonLd = {
   "@context": "https://schema.org",
@@ -69,13 +66,14 @@ function StudionVuokraus() {
         path="/fi/studion-vuokraus"
         jsonLd={rentFiJsonLd}
       />
-      <Header />
+      <HeaderFI />
       <Section className="relative h-[70vh] min-h-[520px] md:h-[75vh] md:min-h-[650px] overflow-hidden w-full">
-        <img
+        <Img
           src="/heroRent.jpg"
           alt="84 m² tanssistudio vuokralle Helsingissä"
           className="absolute inset-0 w-full h-full object-cover"
           loading="eager"
+          sizes="100vw"
         />
 
         {/* Dark gradient for better readability */}
@@ -301,7 +299,7 @@ function StudionVuokraus() {
         images={studioGallery}
         galleryLink={{
           label: "Katso lisää kuvia",
-          href: "/gallery",
+          href: "/fi/galleria",
         }}
       />
       <Section>

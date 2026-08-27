@@ -1,5 +1,4 @@
 import type { SEOLandingContent } from "./types";
-import heroimage from "@/assets/ale2.jpg";
 
 const content: SEOLandingContent = {
   sections: [

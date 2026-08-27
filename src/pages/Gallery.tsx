@@ -1,9 +1,10 @@
-import { useEffect } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
+import { useProgressiveReveal } from "@/hooks/useProgressiveReveal";
+import Img from "@/components/Img";
 
 const images = [
   "/classes/g1.jpg",
@@ -42,9 +43,9 @@ const images = [
 ];
 
 const Gallery = () => {
-  useEffect(() => {
-    document.title = "Gallery — Tango Club Helsinki";
-  }, []);
+  // Las 3 primeras (hero + fila secundaria) van siempre; el resto entra de a tandas.
+  const rest = images.slice(3);
+  const { count, sentinelRef, done } = useProgressiveReveal(rest.length);
 
   return (
     <div className="min-h-screen bg-background">
@@ -87,9 +88,12 @@ const Gallery = () => {
         <div className="">
           {/* Hero */}
           <div className="relative overflow-hidden rounded-[32px] aspect-[16/9]">
-            <img
+            <Img
               src={images[0]}
               alt=""
+              sizes="100vw"
+              fetchPriority="high"
+              decoding="async"
               className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
             />
           </div>
@@ -101,9 +105,12 @@ const Gallery = () => {
                 key={i}
                 className="relative overflow-hidden rounded-[32px] aspect-[4/5]"
               >
-                <img
+                <Img
+                  loading="lazy"
+                  decoding="async"
                   src={src}
                   alt="Argentine Tango class at Tango Club Helsinki"
+                  sizes="(min-width: 768px) 50vw, 100vw"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                 />
               </div>
@@ -112,19 +119,27 @@ const Gallery = () => {
 
           {/* Remaining */}
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
-            {images.slice(3).map((src, i) => (
+            {rest.slice(0, count).map((src) => (
               <div
-                key={i}
+                key={src}
                 className="relative overflow-hidden rounded-[28px] aspect-square"
               >
-                <img
+                <Img
+                  loading="lazy"
+                  decoding="async"
                   src={src}
                   alt=""
+                  sizes="(min-width: 768px) 33vw, 50vw"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                 />
               </div>
             ))}
           </div>
+          {/*
+            Centinela de la tanda siguiente. Va fuera de la grilla para no
+            ocupar una celda, y sin alto propio: sólo marca una posición.
+          */}
+          {!done && <div ref={sentinelRef} aria-hidden="true" />}
         </div>
       </Section>
       <Section className="py-20 md:py-32">

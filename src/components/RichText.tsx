@@ -33,7 +33,9 @@ const components: PortableTextComponents = {
     ),
   },
   marks: {
-    strong: ({ children }) => <strong className="font-semibold">{children}</strong>,
+    strong: ({ children }) => (
+      <strong className="font-semibold">{children}</strong>
+    ),
     em: ({ children }) => <em className="italic">{children}</em>,
     link: ({ value, children }) => (
       <a
@@ -51,7 +53,7 @@ const components: PortableTextComponents = {
       if (!value) return null;
       try {
         return (
-          <img
+          <img loading="lazy"
             src={urlFor(value).width(1200).url()}
             alt=""
             className="w-full rounded-[var(--radius)] my-6"

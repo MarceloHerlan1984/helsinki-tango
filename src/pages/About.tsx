@@ -1,23 +1,18 @@
-import { useEffect } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import portrait from "@/assets/tango club.jpg";
-import teacher1 from "@/assets/ale6.jpg";
-import teacher2 from "@/assets/ale2.jpg";
-import teacher3 from "@/assets/ale7.jpg";
-import teacher4 from "@/assets/ale4.jpg";
-import anna from "@/assets/anna noutere 2.jpeg";
-import anna2 from "@/assets/hanna.jpg";
+const teacher1 = "/team/ale6.jpg";
+const teacher2 = "/classes/ale2.jpg";
+const teacher3 = "/team/ale7.jpg";
+const teacher4 = "/classes/ale4.jpg";
+const anna = "/team/anna-noutere.jpeg";
+const anna2 = "/classes/hanna.jpg";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import Img from "@/components/Img";
 const About = () => {
-  useEffect(() => {
-    document.title = "About — Tango Club Helsinki";
-  }, []);
-
   return (
     <div className="min-h-screen bg-background">
       <SEO
@@ -108,10 +103,11 @@ const About = () => {
           </div>
           <AppearOnScroll>
             <div className="aspect-[4/5] overflow-hidden rounded-[32px] bg-muted">
-              <img
+              <Img
                 src={anna}
                 alt="Anna Noutere"
                 className="w-full h-full object-cover"
+                sizes="100vw"
               />
             </div>
           </AppearOnScroll>
@@ -180,34 +176,42 @@ const About = () => {
             <AppearOnScroll delay={300}>
               <div className="grid grid-cols-2 gap-4">
                 <div className="aspect-[4/5] overflow-hidden rounded-[28px] bg-muted">
-                  <img
+                  <Img
+                    loading="lazy"
                     src={teacher1}
                     alt="Alejandro Herlan teaching Argentine Tango in Helsinki"
                     className="w-full h-full object-cover"
+                    sizes="100vw"
                   />
                 </div>
 
                 <div className="aspect-square overflow-hidden rounded-[28px] bg-muted mt-16">
-                  <img
+                  <Img
+                    loading="lazy"
                     src={teacher2}
                     alt="Alejandro Herlan teaching Argentine Tango in Helsinki"
                     className="w-full h-full object-cover"
+                    sizes="100vw"
                   />
                 </div>
 
                 <div className="aspect-square overflow-hidden rounded-[28px] bg-muted -mt-10">
-                  <img
+                  <Img
+                    loading="lazy"
                     src={teacher3}
                     alt="Alejandro Herlan teaching Argentine Tango in Helsinki"
                     className="w-full h-full object-cover"
+                    sizes="100vw"
                   />
                 </div>
 
                 <div className="aspect-[4/5] overflow-hidden rounded-[28px] bg-muted">
-                  <img
+                  <Img
+                    loading="lazy"
                     src={teacher4}
                     alt="Alejandro Herlan teaching Argentine Tango in Helsinki"
                     className="w-full h-full object-cover"
+                    sizes="100vw"
                   />
                 </div>
               </div>
@@ -234,10 +238,12 @@ const About = () => {
             {/* Photo */}
             <AppearOnScroll>
               <div className="aspect-[4/5] overflow-hidden rounded-[32px] bg-muted">
-                <img
+                <Img
+                  loading="lazy"
                   src={anna2}
                   alt="Anna Koroleva De Herlan teaching Argentine Tango in Helsinki"
                   className="w-full h-full object-cover"
+                  sizes="100vw"
                 />
               </div>
             </AppearOnScroll>

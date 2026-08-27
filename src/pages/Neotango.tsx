@@ -1,24 +1,15 @@
-import { useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
 
-import RentStudioDialog from "@/components/RentStudioDialog";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
 import BookingButton from "@/components/BookingButton";
-import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { defaultCls } from "@/lib/defaultCls";
 import { BOOKING_SERVICES } from "@/config/booking";
 import FAQSection from "./FAQSection";
 import { neotangoFaqs } from "@/data/beginner";
+import Img from "@/components/Img";
 
 const jsonLd = [
   {
@@ -128,10 +119,11 @@ function Neotango() {
       </Section>
       <Section className="pt-8">
         <AppearOnScroll>
-          <img
+          <Img
             src="/classes/g7.jpg"
             alt="Couple dancing Neotango in Helsinki"
             className="w-full rounded-[var(--radius)] object-cover"
+            sizes="100vw"
           />
         </AppearOnScroll>
       </Section>
@@ -175,10 +167,12 @@ function Neotango() {
             </div>
           </AppearOnScroll>
           <AppearOnScroll delay={150}>
-            <img
+            <Img
+              loading="lazy"
               src="/classes/g29.jpg"
               alt="Couple dancing Neotango in Helsinki"
               className="w-full rounded-[var(--radius)] object-cover"
+              sizes="100vw"
             />
           </AppearOnScroll>
         </div>
@@ -404,28 +398,36 @@ function Neotango() {
 
           <AppearOnScroll delay={200}>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-20">
-              <img
+              <Img
+                loading="lazy"
                 src="/classes/g14.jpg"
                 alt="Neolonga dancers in Helsinki"
                 className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="100vw"
               />
 
-              <img
+              <Img
+                loading="lazy"
                 src="/milongas/milonga1.jpg"
                 alt="Modern tango social dancing"
                 className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="100vw"
               />
 
-              <img
+              <Img
+                loading="lazy"
                 src="/neolongas/neolonga3.jpg"
                 alt="Neotango halloween in Helsinki"
                 className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="100vw"
               />
 
-              <img
+              <Img
+                loading="lazy"
                 src="/neolongas/g12.jpg"
                 alt="Couples dancing Neotango"
                 className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="100vw"
               />
             </div>
           </AppearOnScroll>
@@ -594,10 +596,12 @@ function Neotango() {
 
           <AppearOnScroll delay={150}>
             <div>
-              <img
+              <Img
+                loading="lazy"
                 src="/herophoto.jpeg"
                 alt="Alejandro Herlan teaching Neotango in Helsinki"
                 className="w-full h-[70rem] object-cover rounded-[var(--radius)]"
+                sizes="100vw"
               />
             </div>
           </AppearOnScroll>
@@ -606,10 +610,12 @@ function Neotango() {
       <Section>
         <AppearOnScroll>
           <div className="relative overflow-hidden rounded-[var(--radius)]">
-            <img
+            <Img
+              loading="lazy"
               src="/classes/g8.jpg"
               alt="Neotango dancers at Tango Club Helsinki"
               className="w-full h-[60rem] object-cover"
+              sizes="100vw"
             />
 
             <div className="absolute inset-0 bg-black/45 flex items-center justify-center px-10">

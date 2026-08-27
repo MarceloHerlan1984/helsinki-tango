@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Img from "@/components/Img";
 
 export type GalleryImage = {
   src: string;
@@ -53,58 +54,63 @@ export default function StudioGallery({
         <div className="hidden md:grid grid-cols-12 gap-6">
           {/* Main image */}
           <div className="col-span-8 row-span-2 overflow-hidden rounded-[var(--radius)]">
-            <img
+            <Img
               src={images[0].src}
               alt={images[0].alt}
               className="w-full h-full min-h-[650px] object-cover transition-transform duration-700 hover:scale-[1.02]"
               loading="lazy"
+              sizes="100vw"
             />
           </div>
 
           {/* Image 2 */}
           {images[1] && (
             <div className="col-span-4 overflow-hidden rounded-[var(--radius)]">
-              <img
+              <Img
                 src={images[1].src}
                 alt={images[1].alt}
                 className="w-full h-full min-h-[310px] object-cover transition-transform duration-700 hover:scale-[1.02]"
                 loading="lazy"
-              />
+              sizes="100vw"
+            />
             </div>
           )}
 
           {/* Image 3 */}
           {images[2] && (
             <div className="col-span-4 overflow-hidden rounded-[var(--radius)]">
-              <img
+              <Img
                 src={images[2].src}
                 alt={images[2].alt}
                 className="w-full h-full min-h-[310px] object-cover transition-transform duration-700 hover:scale-[1.02]"
                 loading="lazy"
-              />
+              sizes="100vw"
+            />
             </div>
           )}
 
           {/* Bottom row */}
           {images[3] && (
             <div className="col-span-6 overflow-hidden rounded-[var(--radius)] mt-6">
-              <img
+              <Img
                 src={images[3].src}
                 alt={images[3].alt}
                 className="w-full aspect-[4/3] object-cover transition-transform duration-700 hover:scale-[1.02]"
                 loading="lazy"
-              />
+              sizes="100vw"
+            />
             </div>
           )}
 
           {images[4] && (
             <div className="col-span-6 overflow-hidden rounded-[var(--radius)] mt-6">
-              <img
+              <Img
                 src={images[4].src}
                 alt={images[4].alt}
                 className="w-full aspect-[4/3] object-cover transition-transform duration-700 hover:scale-[1.02]"
                 loading="lazy"
-              />
+              sizes="100vw"
+            />
             </div>
           )}
         </div>
@@ -116,14 +122,15 @@ export default function StudioGallery({
               key={image.src}
               className="overflow-hidden rounded-[var(--radius)]"
             >
-              <img
+              <Img
                 src={image.src}
                 alt={image.alt}
                 className={`w-full object-cover ${
                   index === 0 ? "aspect-[4/3]" : "aspect-[4/3]"
                 }`}
                 loading={index === 0 ? "eager" : "lazy"}
-              />
+              sizes="100vw"
+            />
             </div>
           ))}
         </div>

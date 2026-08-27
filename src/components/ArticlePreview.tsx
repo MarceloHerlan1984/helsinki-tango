@@ -32,7 +32,11 @@ export default function ArticlePreview({
 
       <figure className="relative order-[-1] mb-[2rem] pb-[100%] rounded-[0.6rem] overflow-hidden bg-gray-100">
         <a href={`/article/${slug}`} title={imageAlt}>
-          <img alt={imageAlt} src={image} className="absolute w-full h-full rounded-[0.6rem] object-cover" />
+          <img loading="lazy"
+            alt={imageAlt}
+            src={image}
+            className="absolute w-full h-full rounded-[0.6rem] object-cover"
+          />
         </a>
       </figure>
 

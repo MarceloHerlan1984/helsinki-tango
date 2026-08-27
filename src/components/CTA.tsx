@@ -1,19 +1,18 @@
-import React from "react";
 import Section from "./Section";
-import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import BookingModal from "@/components/BookingModal";
-import { BOOKING_SERVICES } from "@/config/booking";
+import Img from "@/components/Img";
 
 function CTA() {
   return (
     <Section className="py-24">
       <div className="relative overflow-hidden rounded-[var(--radius)]">
         {/* Background Image */}
-        <img
+        <Img
+          loading="lazy"
           src="/classes/g9.jpg"
           alt="Argentine Tango class at Tango Club Helsinki"
           className="absolute inset-0 h-full w-full object-cover"
+          sizes="100vw"
         />
 
         {/* Dark Overlay */}

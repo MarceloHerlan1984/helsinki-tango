@@ -1,0 +1,60 @@
+import type { ImgHTMLAttributes } from "react";
+import variants from "@/generated/image-variants.json";
+
+/**
+ * `<img>` que sirve derivados WebP por `srcset` cuando existen.
+ *
+ * EL PROBLEMA QUE RESUELVE
+ *
+ * Las fotos del proyecto están a 1920 px, y la galería las pinta en celdas de
+ * ~180 px en móvil. Medido con Lighthouse, `/gallery` se bajaba 415 kB de
+ * `g1.jpg` para una celda de la grilla; el derivado de 400 px pesa 30 kB. El
+ * navegador no puede corregirlo solo: hay que darle los tamaños y decirle a qué
+ * ancho se va a mostrar la imagen (`sizes`).
+ *
+ * POR QUÉ UN MANIFIESTO Y NO ARMAR EL srcset A OJO
+ *
+ * No todas las fotos llegan a 1600 px y varias ni a 800. Un `srcset` que apunta
+ * a un derivado inexistente deja la imagen rota, así que los anchos disponibles
+ * salen de `src/generated/image-variants.json`, que escribe
+ * `scripts/generate-image-variants.mjs` en el prebuild. Si una ruta no está en
+ * el manifiesto —por ejemplo un import de `src/assets/`, que resuelve Vite con
+ * hash— el componente degrada a un `<img>` común con el original.
+ *
+ * `<picture>` va con `display: contents` para no meterse en el layout: el `<img>`
+ * sigue siendo hijo directo de su contenedor y conserva sus clases, así que
+ * cambiar `<img>` por `<Img>` no mueve nada en pantalla.
+ */
+
+type Props = Omit<ImgHTMLAttributes<HTMLImageElement>, "src"> & {
+  /** Ruta del original bajo `public/`, por ejemplo `/classes/g1.jpg`. */
+  src: string;
+  /**
+   * Ancho al que se muestra la imagen, en sintaxis de `sizes`. Sin esto el
+   * navegador asume el ancho del viewport y elige el derivado más grande,
+   * que es exactamente lo que se quiere evitar.
+   */
+  sizes?: string;
+};
+
+const MAP = variants as Record<string, number[]>;
+
+const webpFor = (src: string, width: number) =>
+  `${src.replace(/\.[^./]+$/, "")}-${width}.webp`;
+
+export default function Img({ src, sizes, alt = "", ...rest }: Props) {
+  const widths = MAP[src];
+
+  if (!widths || widths.length === 0) {
+    return <img src={src} alt={alt} {...rest} />;
+  }
+
+  const srcSet = widths.map((w) => `${webpFor(src, w)} ${w}w`).join(", ");
+
+  return (
+    <picture className="contents">
+      <source type="image/webp" srcSet={srcSet} sizes={sizes} />
+      <img src={src} alt={alt} sizes={sizes} {...rest} />
+    </picture>
+  );
+}

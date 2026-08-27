@@ -1,6 +1,5 @@
 import { ReactNode, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { useQuery } from "@tanstack/react-query";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
@@ -22,7 +21,7 @@ import {
   type SanityEvent,
   urlFor,
 } from "@/lib/sanity";
-import { Clock, Calendar as CalendarIcon, Star, Quote } from "lucide-react";
+import { Calendar as CalendarIcon, Star, Quote } from "lucide-react";
 import heroImage from "/classes/g3.jpg";
 import CTAButton from "../CTAButton";
 
@@ -911,14 +910,30 @@ function ClassesSection({ classes }: { classes: ClassItem[] }) {
 }
 
 function UpcomingEventsSection({ limit }: { limit: number }) {
-  const { data } = useQuery({
-    queryKey: ["seo-upcoming-events"],
-    enabled: Boolean(sanityClient),
-    queryFn: async () => {
-      if (!sanityClient) return [] as SanityEvent[];
-      return sanityClient.fetch<SanityEvent[]>(eventsQuery);
-    },
-  });
+  /*
+    Mismo patrón que Events.tsx y Milongas.tsx: fetch directo contra Sanity en
+    un efecto. Antes esto era el único `useQuery` del proyecto, y sostenerlo
+    obligaba a montar `QueryClientProvider` en App.tsx, o sea a meter
+    @tanstack/react-query en el chunk de entrada que paga toda página del sitio
+    para alimentar una sección de una ruta diferida.
+  */
+  const [data, setData] = useState<SanityEvent[] | null>(null);
+
+  useEffect(() => {
+    if (!sanityClient) return;
+    let cancelled = false;
+    sanityClient
+      .fetch<SanityEvent[]>(eventsQuery)
+      .then((res) => {
+        if (!cancelled) setData(res);
+      })
+      .catch((err) => {
+        console.warn("Sanity events fetch failed:", err);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const now = Date.now();
   const items = (data ?? [])

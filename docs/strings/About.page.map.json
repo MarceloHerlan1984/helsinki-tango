@@ -1,0 +1,311 @@
+{
+  "source": "src/pages/About.tsx",
+  "count": 42,
+  "warnings": [
+    "About.tsx:348:15 frase partida — los items 38 y 39 son una sola oración"
+  ],
+  "entries": [
+    {
+      "n": 1,
+      "kind": "attr",
+      "key": "title",
+      "start": 678,
+      "end": 735,
+      "raw": "About — Tango Club Helsinki | Argentine Tango in Helsinki"
+    },
+    {
+      "n": 2,
+      "kind": "attr",
+      "key": "description",
+      "start": 758,
+      "end": 882,
+      "raw": "Tango Club Helsinki was founded by Anna Noutere in 2018. Meet our team of Argentine tango and neotango teachers in Helsinki."
+    },
+    {
+      "n": 3,
+      "kind": "text",
+      "start": 1119,
+      "end": 1127,
+      "raw": "About Us"
+    },
+    {
+      "n": 4,
+      "kind": "text",
+      "start": 1357,
+      "end": 1382,
+      "raw": "About Tango Club Helsinki"
+    },
+    {
+      "n": 5,
+      "kind": "text",
+      "start": 1576,
+      "end": 1987,
+      "raw": "Tango Club Helsinki is an international Argentine tango school in\n              Helsinki, Finland. Founded in 2018, we bring together authentic\n              Argentine tango, contemporary Neotango, and an open, welcoming\n              community where dancers of every level can learn, connect, and\n              grow through classes, workshops, milongas, private lessons, and\n              international events."
+    },
+    {
+      "n": 6,
+      "kind": "text",
+      "start": 2309,
+      "end": 2325,
+      "raw": "Meet the Founder"
+    },
+    {
+      "n": 7,
+      "kind": "text",
+      "start": 2551,
+      "end": 2563,
+      "raw": "Anna Noutere"
+    },
+    {
+      "n": 8,
+      "kind": "text",
+      "start": 2816,
+      "end": 3059,
+      "raw": "Anna Noutere founded Tango Club Helsinki in 2018 with a clear\n                  vision: to create a welcoming place where people could\n                  experience Argentine tango in an open, relaxed and inclusive\n                  atmosphere."
+    },
+    {
+      "n": 9,
+      "kind": "text",
+      "start": 3120,
+      "end": 3322,
+      "raw": "Her idea was never simply to teach dance steps. Instead, she\n                  wanted to build a community where connection, curiosity and\n                  respect would always come before performance."
+    },
+    {
+      "n": 10,
+      "kind": "text",
+      "start": 3383,
+      "end": 3689,
+      "raw": "Under her leadership, Tango Club Helsinki has become known for\n                  its warm atmosphere, high-quality workshops with\n                  internationally respected teachers, and events where both\n                  experienced dancers and complete beginners feel equally\n                  welcome."
+    },
+    {
+      "n": 11,
+      "kind": "attr",
+      "key": "alt",
+      "start": 4558,
+      "end": 4570,
+      "raw": "Anna Noutere"
+    },
+    {
+      "n": 12,
+      "kind": "text",
+      "start": 4954,
+      "end": 4977,
+      "raw": "Argentine Tango Teacher"
+    },
+    {
+      "n": 13,
+      "kind": "text",
+      "start": 5200,
+      "end": 5216,
+      "raw": "Alejandro Herlan"
+    },
+    {
+      "n": 14,
+      "kind": "text",
+      "start": 5546,
+      "end": 5943,
+      "raw": "Originally from Buenos Aires, Argentina, Alejandro Herlan is\n                  an internationally experienced Argentine Tango teacher, DJ and\n                  event organiser based in Helsinki. He has taught workshops,\n                  festivals and private lessons in 16 countries, sharing the\n                  authentic culture of Argentine Tango with dancers across\n                  Europe."
+    },
+    {
+      "n": 15,
+      "kind": "text",
+      "start": 6004,
+      "end": 6368,
+      "raw": "His teaching combines the elegance of traditional Argentine\n                  Tango with the creativity of modern Neotango. Every class\n                  focuses on embrace, walking, musicality, body awareness and\n                  genuine connection, helping dancers build a strong technical\n                  foundation while enjoying the social nature of tango."
+    },
+    {
+      "n": 16,
+      "kind": "text",
+      "start": 6429,
+      "end": 6717,
+      "raw": "Throughout his career, Alejandro has taught in cities\n                  including Oslo, Stockholm, Tallinn, Warsaw, Nice and Kyiv, as\n                  well as performing and DJing at international festivals\n                  alongside some of the most respected names in the tango world."
+    },
+    {
+      "n": 17,
+      "kind": "text",
+      "start": 6778,
+      "end": 7101,
+      "raw": "As one of Finland's most active Neotango DJs, he creates\n                  musical journeys that blend contemporary tango orchestras,\n                  electronic tango and carefully selected alternative music,\n                  always adapting to the energy of the dancers and the\n                  atmosphere of the room."
+    },
+    {
+      "n": 18,
+      "kind": "text",
+      "start": 7161,
+      "end": 7421,
+      "raw": "Today he teaches regular classes, workshops, private lessons\n                  and international festivals while helping grow one of\n                  Finland's most active Argentine Tango and Neotango communities\n                  through Tango Club Helsinki."
+    },
+    {
+      "n": 19,
+      "kind": "attr",
+      "key": "alt",
+      "start": 7788,
+      "end": 7841,
+      "raw": "Alejandro Herlan teaching Argentine Tango in Helsinki"
+    },
+    {
+      "n": 20,
+      "kind": "attr",
+      "key": "alt",
+      "start": 8124,
+      "end": 8177,
+      "raw": "Alejandro Herlan teaching Argentine Tango in Helsinki"
+    },
+    {
+      "n": 21,
+      "kind": "attr",
+      "key": "alt",
+      "start": 8461,
+      "end": 8514,
+      "raw": "Alejandro Herlan teaching Argentine Tango in Helsinki"
+    },
+    {
+      "n": 22,
+      "kind": "attr",
+      "key": "alt",
+      "start": 8790,
+      "end": 8843,
+      "raw": "Alejandro Herlan teaching Argentine Tango in Helsinki"
+    },
+    {
+      "n": 23,
+      "kind": "text",
+      "start": 9279,
+      "end": 9307,
+      "raw": "Tango Barre Founder Helsinki"
+    },
+    {
+      "n": 24,
+      "kind": "text",
+      "start": 9546,
+      "end": 9569,
+      "raw": "Anna Koroleva De Herlan"
+    },
+    {
+      "n": 25,
+      "kind": "attr",
+      "key": "alt",
+      "start": 9917,
+      "end": 9977,
+      "raw": "Anna Koroleva De Herlan teaching Argentine Tango in Helsinki"
+    },
+    {
+      "n": 26,
+      "kind": "text",
+      "start": 10333,
+      "end": 10739,
+      "raw": "Originally from Ukraine and now based in Helsinki, Anna\n                  Koroleva De Herlan is the founder of Tango Barre Finland and\n                  an international Argentine Tango teacher, performer and DJ.\n                  Her teaching combines elegance, technique, creativity and body\n                  awareness, helping dancers develop both confidence and\n                  authentic expression."
+    },
+    {
+      "n": 27,
+      "kind": "text",
+      "start": 10800,
+      "end": 11053,
+      "raw": "She is especially recognised for her expertise in adornos,\n                  feminine technique and styling, guiding students to move with\n                  precision, balance and musicality while remaining connected to\n                  their partners."
+    },
+    {
+      "n": 28,
+      "kind": "text",
+      "start": 11114,
+      "end": 11431,
+      "raw": "Tango Barre combines the posture, coordination and body\n                  awareness of Argentine Tango with strength, flexibility and\n                  functional fitness. The classes are suitable for both dancers\n                  and complete beginners, with no previous dance experience\n                  required."
+    },
+    {
+      "n": 29,
+      "kind": "text",
+      "start": 11492,
+      "end": 11740,
+      "raw": "As an international Tango DJ, Anna has performed at festivals\n                  and milongas across Europe, creating carefully curated musical\n                  journeys that adapt to the dancers and the atmosphere of every\n                  event."
+    },
+    {
+      "n": 30,
+      "kind": "text",
+      "start": 11801,
+      "end": 12055,
+      "raw": "She has also taught workshops and performed at festivals and\n                  international events in Sweden, Estonia, France, Türkiye and\n                  Argentina, sharing her passion for Argentine Tango with\n                  dancers of all levels."
+    },
+    {
+      "n": 31,
+      "kind": "text",
+      "start": 12385,
+      "end": 12399,
+      "raw": "Our Philosophy"
+    },
+    {
+      "n": 32,
+      "kind": "text",
+      "start": 12629,
+      "end": 12657,
+      "raw": "More Than Just Tango Classes"
+    },
+    {
+      "n": 33,
+      "kind": "text",
+      "start": 12886,
+      "end": 13169,
+      "raw": "At Tango Club Helsinki, we believe that Argentine Tango is much\n                more than learning figures or memorising steps. It is a social\n                dance built on connection, musicality, communication and the joy\n                of sharing every dance with another person."
+    },
+    {
+      "n": 34,
+      "kind": "text",
+      "start": 13224,
+      "end": 13569,
+      "raw": "Our classes are designed for dancers of every level, from\n                complete beginners taking their very first steps to experienced\n                dancers who want to refine their technique, improve musical\n                interpretation and discover new ways of expressing themselves\n                through Argentine Tango and Neotango."
+    },
+    {
+      "n": 35,
+      "kind": "text",
+      "start": 13624,
+      "end": 13914,
+      "raw": "Every lesson combines strong technical foundations with a\n                relaxed, welcoming atmosphere where students are encouraged to\n                learn at their own pace. We believe that confidence grows\n                naturally when people feel comfortable, supported and inspired."
+    },
+    {
+      "n": 36,
+      "kind": "text",
+      "start": 13969,
+      "end": 14434,
+      "raw": "Alongside weekly classes, Tango Club Helsinki organises\n                workshops, milongas, Neolongas, private lessons and\n                international events that bring together dancers, teachers and\n                DJs from Finland and around the world. Our goal is to create not\n                only better dancers, but a vibrant community where friendships,\n                creativity and a shared passion for Argentine Tango continue to\n                grow."
+    },
+    {
+      "n": 37,
+      "kind": "text",
+      "start": 14761,
+      "end": 14779,
+      "raw": "Join Our Community"
+    },
+    {
+      "n": 38,
+      "kind": "text",
+      "start": 15003,
+      "end": 15027,
+      "raw": "Experience the Spirit of"
+    },
+    {
+      "n": 39,
+      "kind": "text",
+      "start": 15063,
+      "end": 15090,
+      "raw": "Argentine Tango in Helsinki"
+    },
+    {
+      "n": 40,
+      "kind": "text",
+      "start": 15299,
+      "end": 15723,
+      "raw": "Whether you are taking your very first tango steps or looking to\n              deepen your technique, Tango Club Helsinki offers a welcoming\n              community, experienced teachers and inspiring events throughout\n              the year. Join our regular classes, private lessons, workshops and\n              milongas, and discover why dancers from Finland and around the\n              world choose Tango Club Helsinki."
+    },
+    {
+      "n": 41,
+      "kind": "text",
+      "start": 16106,
+      "end": 16121,
+      "raw": "Explore Classes"
+    },
+    {
+      "n": 42,
+      "kind": "text",
+      "start": 16303,
+      "end": 16313,
+      "raw": "Contact Us"
+    }
+  ]
+}

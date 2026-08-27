@@ -1,54 +1,73 @@
+import { lazy, Suspense } from "react";
 import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import Home from "./pages/Home";
-import Classes from "./pages/Classes";
-import Events from "./pages/Events";
-import EventDetail from "./pages/EventDetail";
-import Milongas from "./pages/Milongas";
-import MilongaDetail from "./pages/MilongaDetail";
-import About from "./pages/About";
-import Gallery from "./pages/Gallery";
-import Videos from "./pages/Videos";
-import Contact from "./pages/Contact";
-import Privacy from "./pages/Privacy";
-import Terms from "./pages/Terms";
-import AdminLogin from "./pages/admin/AdminLogin";
-import AdminDashboard from "./pages/admin/AdminDashboard";
-import NotFound from "./pages/NotFound";
-import Services from "./pages/Services";
-import RentStudio from "./pages/RentStudio";
 import ScrollToTopButton from "./components/ScrollToTop";
 import ScrollToTop from "./components/ScrollUp";
-import Registration from "./pages/Registration";
-import LearnArgentineTango from "./pages/LearnArgentineTango";
-import SEOLandingRoute from "./pages/seo/SEOLandingRoute";
-import HomeFI from "./pages/FI/HomeFI";
-import PrivateTangoLessons from "./pages/PrivateTangoLessons";
-import Beginners from "./pages/Beginners";
-import BeginnerClasses from "./pages/BeginnerClasses";
-import WeddingDance from "./pages/WeddingDance";
-import CorporateEntertainment from "./pages/CorporateEntertainment";
-import OurHistory from "./pages/OurHistory";
-import Neotango from "./pages/Neotango";
-import TangoBarre from "./pages/TangoBarre";
-import StudionVuokraus from "./pages/FI/StudionVuokraus";
 
-const queryClient = new QueryClient();
+// Cada página se descarga sólo cuando se visita. Sin esto el sitio entero
+// viajaba en un único bundle de 1,6 MB: quien entraba a ver una dirección
+// bajaba también el código de todas las demás páginas.
+const Classes = lazy(() => import("./pages/Classes"));
+const Events = lazy(() => import("./pages/Events"));
+const EventDetail = lazy(() => import("./pages/EventDetail"));
+const Milongas = lazy(() => import("./pages/Milongas"));
+const MilongaDetail = lazy(() => import("./pages/MilongaDetail"));
+const About = lazy(() => import("./pages/About"));
+const Gallery = lazy(() => import("./pages/Gallery"));
+const Videos = lazy(() => import("./pages/Videos"));
+const Contact = lazy(() => import("./pages/Contact"));
+const Privacy = lazy(() => import("./pages/Privacy"));
+const Terms = lazy(() => import("./pages/Terms"));
+const NotFound = lazy(() => import("./pages/NotFound"));
+const Services = lazy(() => import("./pages/Services"));
+const RentStudio = lazy(() => import("./pages/RentStudio"));
+const Registration = lazy(() => import("./pages/Registration"));
+const LearnArgentineTango = lazy(() => import("./pages/LearnArgentineTango"));
+const SEOLandingRoute = lazy(() => import("./pages/seo/SEOLandingRoute"));
+const PrivateTangoLessons = lazy(() => import("./pages/PrivateTangoLessons"));
+const Beginners = lazy(() => import("./pages/Beginners"));
+const BeginnerClasses = lazy(() => import("./pages/BeginnerClasses"));
+const WeddingDance = lazy(() => import("./pages/WeddingDance"));
+const CorporateEntertainment = lazy(
+  () => import("./pages/CorporateEntertainment"),
+);
+const OurHistory = lazy(() => import("./pages/OurHistory"));
+const Neotango = lazy(() => import("./pages/Neotango"));
+const TangoBarre = lazy(() => import("./pages/TangoBarre"));
+const StudionVuokraus = lazy(() => import("./pages/FI/StudionVuokraus"));
+const Tunnit = lazy(() => import("./pages/FI/Tunnit"));
+const Yksityistunnit = lazy(() => import("./pages/FI/Yksityistunnit"));
+const Historiamme = lazy(() => import("./pages/FI/Historiamme"));
+const Haatanssi = lazy(() => import("./pages/FI/Haatanssi"));
+const Yritystilaisuudet = lazy(() => import("./pages/FI/Yritystilaisuudet"));
+const Ilmoittautuminen = lazy(() => import("./pages/FI/Ilmoittautuminen"));
+const Tietosuojaseloste = lazy(() => import("./pages/FI/Tietosuojaseloste"));
+const Kayttoehdot = lazy(() => import("./pages/FI/Kayttoehdot"));
+const Galleria = lazy(() => import("./pages/FI/Galleria"));
+const Yhteystiedot = lazy(() => import("./pages/FI/Yhteystiedot"));
+const Videot = lazy(() => import("./pages/FI/Videot"));
+const Alkeiskurssit = lazy(() => import("./pages/FI/Alkeiskurssit"));
+const Tapahtumat = lazy(() => import("./pages/FI/Tapahtumat"));
+const TietoaMeista = lazy(() => import("./pages/FI/TietoaMeista"));
+const Milongat = lazy(() => import("./pages/FI/Milongat"));
+const TangoBarreFI = lazy(() => import("./pages/FI/TangoBarreFI"));
+const Palvelut = lazy(() => import("./pages/FI/Palvelut"));
+const NeotangoFI = lazy(() => import("./pages/FI/NeotangoFI"));
+const Aloittelijat = lazy(() => import("./pages/FI/Aloittelijat"));
+const HomeFI = lazy(() => import("./pages/FI/HomeFI"));
 
 const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <ThemeProvider storageKey="lispace-theme">
-      <TooltipProvider>
-        <Toaster />
-        <Sonner />
-        <ScrollToTopButton />
+  <ThemeProvider storageKey="lispace-theme">
+    <TooltipProvider>
+      <Toaster />
+      <ScrollToTopButton />
 
-        <BrowserRouter>
-          <ScrollToTop />
+      <BrowserRouter>
+        <ScrollToTop />
+        <Suspense fallback={<div className="min-h-screen bg-background" />}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/classes" element={<Classes />} />
@@ -64,15 +83,39 @@ const App = () => (
             <Route path="/services" element={<Services />} />
             <Route path="/terms" element={<Terms />} />
             <Route path="/rent" element={<RentStudio />} />
-            <Route path="/admin/login" element={<AdminLogin />} />
             <Route path="/fi" element={<HomeFI />} />
-            <Route path="/admin" element={<AdminDashboard />} />
             <Route path="/milongas" element={<Milongas />} />
             <Route path="/registration" element={<Registration />} />
             <Route path="/beginners" element={<Beginners />} />
             <Route path="/beginner-classes" element={<BeginnerClasses />} />
             <Route path="/wedding-dance-helsinki" element={<WeddingDance />} />
+            {/* --- Finnish routes --- */}
             <Route path="/fi/studion-vuokraus" element={<StudionVuokraus />} />
+            <Route path="/fi/tunnit" element={<Tunnit />} />
+            <Route path="/fi/yksityistunnit" element={<Yksityistunnit />} />
+            <Route path="/fi/historiamme" element={<Historiamme />} />
+            <Route path="/fi/haatanssi" element={<Haatanssi />} />
+            <Route
+              path="/fi/yritystilaisuudet"
+              element={<Yritystilaisuudet />}
+            />
+            <Route path="/fi/ilmoittautuminen" element={<Ilmoittautuminen />} />
+            <Route
+              path="/fi/tietosuojaseloste"
+              element={<Tietosuojaseloste />}
+            />
+            <Route path="/fi/kayttoehdot" element={<Kayttoehdot />} />
+            <Route path="/fi/galleria" element={<Galleria />} />
+            <Route path="/fi/yhteystiedot" element={<Yhteystiedot />} />
+            <Route path="/fi/videot" element={<Videot />} />
+            <Route path="/fi/alkeiskurssit" element={<Alkeiskurssit />} />
+            <Route path="/fi/tapahtumat" element={<Tapahtumat />} />
+            <Route path="/fi/tietoa-meista" element={<TietoaMeista />} />
+            <Route path="/fi/milongat" element={<Milongat />} />
+            <Route path="/fi/tango-barre" element={<TangoBarreFI />} />
+            <Route path="/fi/palvelut" element={<Palvelut />} />
+            <Route path="/fi/neotango" element={<NeotangoFI />} />
+            <Route path="/fi/aloittelijat" element={<Aloittelijat />} />
             <Route
               path="/private-tango-lesson"
               element={<PrivateTangoLessons />}
@@ -104,10 +147,10 @@ const App = () => (
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
-        </BrowserRouter>
-      </TooltipProvider>
-    </ThemeProvider>
-  </QueryClientProvider>
+        </Suspense>
+      </BrowserRouter>
+    </TooltipProvider>
+  </ThemeProvider>
 );
 
 export default App;

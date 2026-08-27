@@ -1,0 +1,613 @@
+{
+  "source": "src/pages/TangoBarre.tsx",
+  "count": 82,
+  "warnings": [
+    "TangoBarre.tsx:99:15 frase partida — los items 11 y 12 son una sola oración",
+    "TangoBarre.tsx:154:17 frase partida — los items 20 y 21 son una sola oración",
+    "TangoBarre.tsx:214:15 frase partida — los items 27 y 28 son una sola oración",
+    "TangoBarre.tsx:316:15 frase partida — los items 43 y 44 son una sola oración",
+    "TangoBarre.tsx:450:17 frase partida — los items 64 y 65 son una sola oración",
+    "TangoBarre.tsx:469:55 frase partida — los items 68 y 69 son una sola oración",
+    "TangoBarre.tsx:469:76 frase partida — los items 69 y 70 son una sola oración",
+    "TangoBarre.tsx:491:15 frase partida — los items 72 y 73 son una sola oración"
+  ],
+  "entries": [
+    {
+      "n": 1,
+      "kind": "prop",
+      "key": "name",
+      "start": 635,
+      "end": 666,
+      "raw": "Tango Barre Classes in Helsinki"
+    },
+    {
+      "n": 2,
+      "kind": "prop",
+      "key": "description",
+      "start": 735,
+      "end": 931,
+      "raw": "Weekly Tango Barre classes in Helsinki combining Argentine Tango technique, ballet-inspired movement, posture, balance, elegance and body awareness. Suitable for beginners and experienced dancers."
+    },
+    {
+      "n": 3,
+      "kind": "prop",
+      "key": "name",
+      "start": 1126,
+      "end": 1145,
+      "raw": "Tango Club Helsinki"
+    },
+    {
+      "n": 4,
+      "kind": "prop",
+      "key": "name",
+      "start": 1258,
+      "end": 1266,
+      "raw": "Helsinki"
+    },
+    {
+      "n": 5,
+      "kind": "prop",
+      "key": "audienceType",
+      "start": 1341,
+      "end": 1390,
+      "raw": "Adults interested in dance, movement and wellness"
+    },
+    {
+      "n": 6,
+      "kind": "prop",
+      "key": "name",
+      "start": 1911,
+      "end": 1915,
+      "raw": "Home"
+    },
+    {
+      "n": 7,
+      "kind": "prop",
+      "key": "name",
+      "start": 2051,
+      "end": 2062,
+      "raw": "Tango Barre"
+    },
+    {
+      "n": 8,
+      "kind": "attr",
+      "key": "title",
+      "start": 2230,
+      "end": 2288,
+      "raw": "Tango Barre Helsinki | Posture, Movement & Argentine Tango"
+    },
+    {
+      "n": 9,
+      "kind": "attr",
+      "key": "description",
+      "start": 2311,
+      "end": 2465,
+      "raw": "Discover Tango Barre in Helsinki. A feminine movement practice focused on elegant walking, musicality, adornments, posture and expressive Argentine Tango."
+    },
+    {
+      "n": 10,
+      "kind": "text",
+      "start": 2775,
+      "end": 2797,
+      "raw": "Discover Your Elegance"
+    },
+    {
+      "n": 11,
+      "kind": "text",
+      "start": 3024,
+      "end": 3035,
+      "raw": "Tango Barre"
+    },
+    {
+      "n": 12,
+      "kind": "text",
+      "start": 3071,
+      "end": 3082,
+      "raw": "in Helsinki"
+    },
+    {
+      "n": 13,
+      "kind": "text",
+      "start": 3281,
+      "end": 3599,
+      "raw": "Created for women who want to move with confidence, grace and\n              femininity. Tango Barre offers the time and space to explore the\n              beautiful details that regular classes often can't—elegant\n              walking, adornments, musicality, expressive movement and the joy\n              of dancing."
+    },
+    {
+      "n": 14,
+      "kind": "attr",
+      "key": "title",
+      "start": 3838,
+      "end": 3862,
+      "raw": "Book a Tango Barre Class"
+    },
+    {
+      "n": 15,
+      "kind": "attr",
+      "key": "description",
+      "start": 3893,
+      "end": 3941,
+      "raw": "Join our weekly Tango Barre classes in Helsinki."
+    },
+    {
+      "n": 16,
+      "kind": "text",
+      "start": 3975,
+      "end": 3995,
+      "raw": "Book a Try Out Class"
+    },
+    {
+      "n": 17,
+      "kind": "text",
+      "start": 4331,
+      "end": 4350,
+      "raw": "Upcoming Intensives"
+    },
+    {
+      "n": 18,
+      "kind": "attr",
+      "key": "alt",
+      "start": 4579,
+      "end": 4630,
+      "raw": "Women practicing Tango Barre at Tango Club Helsinki"
+    },
+    {
+      "n": 19,
+      "kind": "text",
+      "start": 4998,
+      "end": 5015,
+      "raw": "About Tango Barre"
+    },
+    {
+      "n": 20,
+      "kind": "text",
+      "start": 5166,
+      "end": 5178,
+      "raw": "Discover the"
+    },
+    {
+      "n": 21,
+      "kind": "text",
+      "start": 5218,
+      "end": 5242,
+      "raw": "Beauty of Feminine Tango"
+    },
+    {
+      "n": 22,
+      "kind": "text",
+      "start": 5394,
+      "end": 5749,
+      "raw": "In regular group classes, there isn't always enough time to\n                  explore the beautiful details that make dancing truly elegant.\n                  Tango Barre was created to give women that time—a space\n                  dedicated to refining movement, expressing femininity and\n                  enjoying the artistic side of Argentine Tango."
+    },
+    {
+      "n": 23,
+      "kind": "text",
+      "start": 5810,
+      "end": 6216,
+      "raw": "Together we work on graceful walking, elegant posture,\n                  beautiful ochos, expressive boleos, delicate adornments and\n                  all the small details that bring confidence and sophistication\n                  to your dancing. Every movement is explored with care, helping\n                  you feel more comfortable, more expressive and more connected\n                  to your body."
+    },
+    {
+      "n": 24,
+      "kind": "text",
+      "start": 6277,
+      "end": 6613,
+      "raw": "Each class also includes creative choreographies that combine\n                  the elements of Argentine Tango in new and inspiring ways.\n                  It's an opportunity to move beautifully, develop your own\n                  style and simply enjoy time dedicated to yourself in a\n                  supportive community of women."
+    },
+    {
+      "n": 25,
+      "kind": "attr",
+      "key": "title",
+      "start": 7048,
+      "end": 7072,
+      "raw": "Tango Barre choreography"
+    },
+    {
+      "n": 26,
+      "kind": "text",
+      "start": 7603,
+      "end": 7622,
+      "raw": "What You'll Explore"
+    },
+    {
+      "n": 27,
+      "kind": "text",
+      "start": 7834,
+      "end": 7854,
+      "raw": "Discover the Details"
+    },
+    {
+      "n": 28,
+      "kind": "text",
+      "start": 7890,
+      "end": 7909,
+      "raw": "That Make You Shine"
+    },
+    {
+      "n": 29,
+      "kind": "text",
+      "start": 8088,
+      "end": 8222,
+      "raw": "Every Tango Barre class focuses on the beautiful details that\n              bring confidence, elegance and femininity to your dancing."
+    },
+    {
+      "n": 30,
+      "kind": "text",
+      "start": 8545,
+      "end": 8560,
+      "raw": "Elegant Walking"
+    },
+    {
+      "n": 31,
+      "kind": "text",
+      "start": 8678,
+      "end": 8801,
+      "raw": "Develop graceful posture, balance and the confidence to walk\n                with elegance both on and off the dance floor."
+    },
+    {
+      "n": 32,
+      "kind": "text",
+      "start": 9075,
+      "end": 9095,
+      "raw": "Beautiful Adornments"
+    },
+    {
+      "n": 33,
+      "kind": "text",
+      "start": 9213,
+      "end": 9325,
+      "raw": "Learn delicate embellishments that add personality, femininity\n                and expression to every movement."
+    },
+    {
+      "n": 34,
+      "kind": "text",
+      "start": 9599,
+      "end": 9613,
+      "raw": "Ochos & Boleos"
+    },
+    {
+      "n": 35,
+      "kind": "text",
+      "start": 9731,
+      "end": 9844,
+      "raw": "Refine your technique while making every ocho and boleo feel\n                softer, more elegant and expressive."
+    },
+    {
+      "n": 36,
+      "kind": "text",
+      "start": 10101,
+      "end": 10111,
+      "raw": "Musicality"
+    },
+    {
+      "n": 37,
+      "kind": "text",
+      "start": 10214,
+      "end": 10326,
+      "raw": "Discover how music inspires movement and learn to dance with\n                greater sensitivity and expression."
+    },
+    {
+      "n": 38,
+      "kind": "text",
+      "start": 10600,
+      "end": 10621,
+      "raw": "Creative Choreography"
+    },
+    {
+      "n": 39,
+      "kind": "text",
+      "start": 10739,
+      "end": 10863,
+      "raw": "Combine tango movements into beautiful choreographies that build\n                confidence, memory and artistic expression."
+    },
+    {
+      "n": 40,
+      "kind": "text",
+      "start": 11137,
+      "end": 11155,
+      "raw": "Confidence & Grace"
+    },
+    {
+      "n": 41,
+      "kind": "text",
+      "start": 11273,
+      "end": 11397,
+      "raw": "Feel stronger, more feminine and more comfortable in your own\n                body while enjoying every step of the journey."
+    },
+    {
+      "n": 42,
+      "kind": "text",
+      "start": 11716,
+      "end": 11731,
+      "raw": "Weekly Schedule"
+    },
+    {
+      "n": 43,
+      "kind": "text",
+      "start": 11943,
+      "end": 11954,
+      "raw": "Choose Your"
+    },
+    {
+      "n": 44,
+      "kind": "text",
+      "start": 11990,
+      "end": 12009,
+      "raw": "Tango Barre Journey"
+    },
+    {
+      "n": 45,
+      "kind": "text",
+      "start": 12188,
+      "end": 12367,
+      "raw": "From feminine technique to choreography, our weekly classes help\n              you build confidence, elegance and expressive movement at every\n              stage of your journey."
+    },
+    {
+      "n": 46,
+      "kind": "text",
+      "start": 12737,
+      "end": 12744,
+      "raw": "Tuesday"
+    },
+    {
+      "n": 47,
+      "kind": "text",
+      "start": 13036,
+      "end": 13054,
+      "raw": "Tango Barre Choreo"
+    },
+    {
+      "n": 48,
+      "kind": "text",
+      "start": 13175,
+      "end": 13198,
+      "raw": "Beginner / Intermediate"
+    },
+    {
+      "n": 49,
+      "kind": "text",
+      "start": 13453,
+      "end": 13464,
+      "raw": "Tango Barre"
+    },
+    {
+      "n": 50,
+      "kind": "text",
+      "start": 13566,
+      "end": 13580,
+      "raw": "Beginner Level"
+    },
+    {
+      "n": 51,
+      "kind": "text",
+      "start": 13856,
+      "end": 13880,
+      "raw": "Tango Barre Choreography"
+    },
+    {
+      "n": 52,
+      "kind": "text",
+      "start": 14001,
+      "end": 14015,
+      "raw": "Advanced Level"
+    },
+    {
+      "n": 53,
+      "kind": "text",
+      "start": 14290,
+      "end": 14314,
+      "raw": "Tango Barre Choreography"
+    },
+    {
+      "n": 54,
+      "kind": "text",
+      "start": 14435,
+      "end": 14449,
+      "raw": "Beginner Level"
+    },
+    {
+      "n": 55,
+      "kind": "text",
+      "start": 14870,
+      "end": 14876,
+      "raw": "Sunday"
+    },
+    {
+      "n": 56,
+      "kind": "text",
+      "start": 15058,
+      "end": 15069,
+      "raw": "Tango Barre"
+    },
+    {
+      "n": 57,
+      "kind": "text",
+      "start": 15172,
+      "end": 15186,
+      "raw": "Advanced Level"
+    },
+    {
+      "n": 58,
+      "kind": "attr",
+      "key": "alt",
+      "start": 15295,
+      "end": 15333,
+      "raw": "Advanced Tango Barre class in Helsinki"
+    },
+    {
+      "n": 59,
+      "kind": "attr",
+      "key": "title",
+      "start": 15606,
+      "end": 15630,
+      "raw": "Book a Tango Barre Class"
+    },
+    {
+      "n": 60,
+      "kind": "attr",
+      "key": "description",
+      "start": 15663,
+      "end": 15711,
+      "raw": "Join our weekly Tango Barre classes in Helsinki."
+    },
+    {
+      "n": 61,
+      "kind": "text",
+      "start": 15749,
+      "end": 15769,
+      "raw": "Book a Try Out Class"
+    },
+    {
+      "n": 62,
+      "kind": "attr",
+      "key": "alt",
+      "start": 16089,
+      "end": 16130,
+      "raw": "Anna Koroleva-Herlan teaching Tango Barre"
+    },
+    {
+      "n": 63,
+      "kind": "text",
+      "start": 16428,
+      "end": 16445,
+      "raw": "Meet Your Teacher"
+    },
+    {
+      "n": 64,
+      "kind": "text",
+      "start": 16596,
+      "end": 16606,
+      "raw": "Created by"
+    },
+    {
+      "n": 65,
+      "kind": "text",
+      "start": 16646,
+      "end": 16666,
+      "raw": "Anna Koroleva-Herlan"
+    },
+    {
+      "n": 66,
+      "kind": "text",
+      "start": 16818,
+      "end": 17055,
+      "raw": "Tango Barre was created by Anna Koroleva-Herlan to offer women\n                  a dedicated space to explore elegance, confidence and\n                  expressive movement beyond the structure of regular tango\n                  classes."
+    },
+    {
+      "n": 67,
+      "kind": "text",
+      "start": 17116,
+      "end": 17392,
+      "raw": "Her approach combines Argentine Tango technique with\n                  ballet-inspired training, helping students refine posture,\n                  graceful walking, adornments and musicality while developing\n                  strength, body awareness and artistic expression."
+    },
+    {
+      "n": 68,
+      "kind": "text",
+      "start": 17453,
+      "end": 17480,
+      "raw": "Anna is also the creator of"
+    },
+    {
+      "n": 69,
+      "kind": "text",
+      "start": 17489,
+      "end": 17501,
+      "raw": "Tango Queens"
+    },
+    {
+      "n": 70,
+      "kind": "text",
+      "start": 17510,
+      "end": 17743,
+      "raw": ", a\n                  unique performance project where students transform what they\n                  learn in class into beautiful choreographies, celebrating\n                  femininity, creativity and the joy of dancing together."
+    },
+    {
+      "n": 71,
+      "kind": "text",
+      "start": 18079,
+      "end": 18098,
+      "raw": "Everyone Is Welcome"
+    },
+    {
+      "n": 72,
+      "kind": "text",
+      "start": 18310,
+      "end": 18330,
+      "raw": "It's Never Too Early"
+    },
+    {
+      "n": 73,
+      "kind": "text",
+      "start": 18366,
+      "end": 18386,
+      "raw": "Or Too Late to Begin"
+    },
+    {
+      "n": 74,
+      "kind": "text",
+      "start": 18597,
+      "end": 18866,
+      "raw": "Tango Barre welcomes women of all ages, backgrounds and\n                experience levels. Whether you're taking your very first dance\n                class or have years of tango experience, every exercise can be\n                adapted to your own pace and abilities."
+    },
+    {
+      "n": 75,
+      "kind": "text",
+      "start": 18921,
+      "end": 19247,
+      "raw": "You don't need flexibility, previous dance experience or a\n                certain level of fitness to enjoy Tango Barre. The goal isn't\n                perfection—it's discovering elegant movement, feeling\n                comfortable in your body and enjoying the journey in a warm and\n                encouraging atmosphere."
+    },
+    {
+      "n": 76,
+      "kind": "text",
+      "start": 19302,
+      "end": 19488,
+      "raw": "Every woman deserves a space to move with confidence, express\n                herself and celebrate her own unique elegance. That's exactly\n                what Tango Barre is all about."
+    },
+    {
+      "n": 77,
+      "kind": "attr",
+      "key": "title",
+      "start": 19868,
+      "end": 19902,
+      "raw": "Tango Barre at Tango Club Helsinki"
+    },
+    {
+      "n": 78,
+      "kind": "attr",
+      "key": "title",
+      "start": 20203,
+      "end": 20229,
+      "raw": "Frequently Asked Questions"
+    },
+    {
+      "n": 79,
+      "kind": "attr",
+      "key": "description",
+      "start": 20254,
+      "end": 20409,
+      "raw": "Find answers to the most common questions about Tango Barre classes, Tango Queens and getting started. Women of all ages and experience levels are welcome."
+    },
+    {
+      "n": 80,
+      "kind": "attr",
+      "key": "buttonText",
+      "start": 20465,
+      "end": 20485,
+      "raw": "Book a Try Out Class"
+    },
+    {
+      "n": 81,
+      "kind": "attr",
+      "key": "ctaTitle",
+      "start": 20558,
+      "end": 20597,
+      "raw": "Discover Your Elegance with Tango Barre"
+    },
+    {
+      "n": 82,
+      "kind": "attr",
+      "key": "ctaDescription",
+      "start": 20625,
+      "end": 20763,
+      "raw": "Take time for yourself, move with confidence and join a welcoming community of women. No partner or previous dance experience is required."
+    }
+  ]
+}
