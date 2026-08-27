@@ -105,15 +105,15 @@ export default function HomeFI() {
               <div>
                 <AppearOnScroll delay={0}>
                   <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-8">
-                    Argentiinalainen Tango · Helsinki · Suomi
+                    Argentiinalainen tango · Helsinki · Suomi
                   </p>
                 </AppearOnScroll>
 
                 <AppearOnScroll delay={100}>
-                  <h1 className="text-[4.2rem] md:text-[6.2rem] lg:text-[7rem] font-semibold leading-[1.05] tracking-[-0.02em] mb-10">
+                  <h1 className="text-[4.2rem] md:text-[6.2rem] lg:text-[5.6rem] xl:text-[6.6rem] 2xl:text-[7rem] [overflow-wrap:normal] font-semibold leading-[1.05] tracking-[-0.02em] mb-10">
                     Argentiinalainen
                     <br />
-                    Tangoa
+                    tango
                     <br />
                     Helsingissä
                   </h1>
@@ -180,13 +180,13 @@ export default function HomeFI() {
         <div className="w-full max-w-[100rem]">
           <AppearOnScroll delay={0}>
             <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-6">
-              Argentiinalainen Tango · Helsinki · Suomi
+              Argentiinalainen tango · Helsinki · Suomi
             </p>
           </AppearOnScroll>
 
           <AppearOnScroll delay={100}>
             <h2 className="text-[3.6rem] md:text-[5.6rem] font-semibold leading-[1.15] tracking-[-0.01em] mb-10">
-              Helsingin Argentiinalainen Tangon Koti
+              Helsingin argentiinalaisen tangon koti
             </h2>
           </AppearOnScroll>
 
@@ -264,7 +264,7 @@ export default function HomeFI() {
             fontWeight: 600,
           }}
         >
-          Milongat & Argentiinalainen Tangon Tapahtumat Helsingissä
+          Milongat ja argentiinalaisen tangon tapahtumat Helsingissä
         </h2>
 
         <AppearOnScroll className="mb-14">
@@ -352,11 +352,11 @@ export default function HomeFI() {
           className={sectionTitle}
           style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}
         >
-          Viikoittaiset Argentiinalainen Tangon Kurssit Helsingissä
+          Viikoittaiset argentiinalaisen tangon kurssit Helsingissä
         </h2>
 
         <p>
-          Etsitkö Argentiinalainen tangon kursseja Helsingissä? Tango Club
+          Etsitkö argentiinalaisen tangon kursseja Helsingissä? Tango Club
           Helsinki tarjoaa viikoittaisia tunteja aloittelijoille, keskitason
           tanssijoille ja edistyneille. Opetuksessa keskitytään hyvään
           perustekniikkaan, musiikillisuuteen, pariyhteyteen ja luonnolliseen
@@ -472,7 +472,7 @@ export default function HomeFI() {
 
           <div className="rounded-2xl border p-8">
             <h3 className="text-2xl font-semibold mb-4">
-              Kansainväliset Opettajat
+              Kansainväliset opettajat
             </h3>
 
             <p className="text-muted-foreground leading-relaxed">
@@ -483,7 +483,7 @@ export default function HomeFI() {
 
           <div className="rounded-2xl border p-8">
             <h3 className="text-2xl font-semibold mb-4">
-              Aktiivinen Tangoyhteisö
+              Aktiivinen tangoyhteisö
             </h3>
 
             <p className="text-muted-foreground leading-relaxed">
@@ -503,7 +503,7 @@ export default function HomeFI() {
 
           <div className="rounded-2xl border p-8">
             <h3 className="text-2xl font-semibold mb-4">
-              Moderni Tanssistudio
+              Moderni tanssistudio
             </h3>
 
             <p className="text-muted-foreground leading-relaxed">
@@ -553,7 +553,7 @@ export default function HomeFI() {
           className={sectionTitle}
           style={{ letterSpacing: "0.2rem", fontSize: "1.4rem" }}
         >
-          Aloita Argentiinalainen Tango Tänään
+          Aloita argentiinalainen tango tänään
         </h2>
 
         <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -629,7 +629,7 @@ export default function HomeFI() {
             <div>
               <div className="text-center max-w-[70rem] mx-auto mb-[4rem]">
                 <h2 className="text-[3rem] md:text-[3.6rem] font-bold">
-                  Usein Kysytyt Kysymykset Argentiinalaisesta Tangosta
+                  Usein kysytyt kysymykset argentiinalaisesta tangosta
                   Helsingissä
                 </h2>
               </div>
