@@ -1,4 +1,4 @@
-import type { ImgHTMLAttributes } from "react";
+import { forwardRef, type ImgHTMLAttributes } from "react";
 import variants from "@/generated/image-variants.json";
 
 /**
@@ -24,6 +24,13 @@ import variants from "@/generated/image-variants.json";
  * `<picture>` va con `display: contents` para no meterse en el layout: el `<img>`
  * sigue siendo hijo directo de su contenedor y conserva sus clases, así que
  * cambiar `<img>` por `<Img>` no mueve nada en pantalla.
+ *
+ * POR QUÉ forwardRef NO ES OPCIONAL
+ *
+ * `AppearOnScroll` clona a su hijo y le pasa un `ref` para observarlo con
+ * IntersectionObserver. Si `Img` no expone ese ref con `forwardRef`, React lo
+ * descarta en silencio, el observer nunca dispara y la imagen se queda con
+ * `opacity: 0` para siempre, dejando un hueco blanco del alto de la foto.
  */
 
 type Props = Omit<ImgHTMLAttributes<HTMLImageElement>, "src"> & {
@@ -42,19 +49,25 @@ const MAP = variants as Record<string, number[]>;
 const webpFor = (src: string, width: number) =>
   `${src.replace(/\.[^./]+$/, "")}-${width}.webp`;
 
-export default function Img({ src, sizes, alt = "", ...rest }: Props) {
-  const widths = MAP[src];
+const Img = forwardRef<HTMLImageElement, Props>(
+  ({ src, sizes, alt = "", ...rest }, ref) => {
+    const widths = MAP[src];
 
-  if (!widths || widths.length === 0) {
-    return <img src={src} alt={alt} {...rest} />;
-  }
+    if (!widths || widths.length === 0) {
+      return <img ref={ref} src={src} alt={alt} {...rest} />;
+    }
 
-  const srcSet = widths.map((w) => `${webpFor(src, w)} ${w}w`).join(", ");
+    const srcSet = widths.map((w) => `${webpFor(src, w)} ${w}w`).join(", ");
 
-  return (
-    <picture className="contents">
-      <source type="image/webp" srcSet={srcSet} sizes={sizes} />
-      <img src={src} alt={alt} sizes={sizes} {...rest} />
-    </picture>
-  );
-}
+    return (
+      <picture className="contents">
+        <source type="image/webp" srcSet={srcSet} sizes={sizes} />
+        <img ref={ref} src={src} alt={alt} sizes={sizes} {...rest} />
+      </picture>
+    );
+  },
+);
+
+Img.displayName = "Img";
+
+export default Img;
