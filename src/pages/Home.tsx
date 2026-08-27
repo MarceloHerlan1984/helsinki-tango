@@ -179,8 +179,11 @@ const Home = () => {
               <div className="relative w-full aspect-[9/16] md:aspect-[16/9] overflow-hidden rounded-[var(--radius)] bg-muted">
                 <LazyVideo
                   src="/hero1.mp4"
+                  poster="/hero1-poster.jpg"
+                  loadOn="hover"
                   className="absolute inset-0 w-full h-full object-cover object-[50%_25%]"
                 />
+
               </div>
             </AppearOnScroll>
           </div>

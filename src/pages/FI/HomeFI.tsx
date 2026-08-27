@@ -16,6 +16,8 @@ import milonga3 from "/classes/g4.jpg";
 import image from "/og-image.jpg";
 import FooterFI from "./FooterFI";
 import Img from "@/components/Img";
+import LazyVideo from "@/components/LazyVideo";
+
 
 const homeJsonLd = [
   {
@@ -173,7 +175,23 @@ export default function HomeFI() {
             </div>
           </div>
         </div>
+
+        <div className="px-6 md:px-[calc(18vw-10rem)]">
+          <div className="max-w-[138rem] mx-auto">
+            <AppearOnScroll delay={400}>
+              <div className="relative w-full aspect-[9/16] md:aspect-[16/9] overflow-hidden rounded-[var(--radius)] bg-muted">
+                <LazyVideo
+                  src="/hero1.mp4"
+                  poster="/hero1-poster.jpg"
+                  loadOn="hover"
+                  className="absolute inset-0 w-full h-full object-cover object-[50%_25%]"
+                />
+              </div>
+            </AppearOnScroll>
+          </div>
+        </div>
       </section>
+
 
       {/* Home the argtine tango */}
       <Section className="pt-10 md:pt-18">
