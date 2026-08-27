@@ -10,7 +10,7 @@ function Historiamme() {
       <>
         <SEO
           title="Tietoa meistä | Argentiinalaisen tangon koulu Helsingissä"
-          description="Tutustu Tango Club Helsinkiin: argentiinalaisen tangon koulu Helsingissä, jossa opettavat kansainvälisesti tunnetut opettajat. Tunnit, tapahtumat ja lämmin yhteisö."
+          description="Tango Club Helsinki on argentiinalaisen tangon koulu Helsingissä. Kansainvälisesti tunnetut opettajat, viikoittaiset tunnit, tapahtumat ja lämmin yhteisö."
           path="/fi/historiamme"
         />
 

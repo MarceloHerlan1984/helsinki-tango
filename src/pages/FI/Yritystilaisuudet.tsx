@@ -16,7 +16,7 @@ function Yritystilaisuudet() {
     <>
       <SEO
         title="Ohjelmapalvelut yrityksille Helsingissä | Tangoesitykset yritystilaisuuksiin"
-        description="Argentiinalaisen tangon esityksiä, osallistavia tuokioita ja workshopeja yritystilaisuuksiin Helsingissä: pikkujoulut, gaalaillalliset, asiakastilaisuudet ja yritysjuhlat."
+        description="Argentiinalaisen tangon esityksiä ja workshopeja yritystilaisuuksiin Helsingissä: pikkujoulut, gaalaillalliset ja asiakastilaisuudet."
         path="/fi/yritystilaisuudet"
         jsonLd={[
           {

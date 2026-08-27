@@ -42,6 +42,7 @@ function FooterFI() {
                 className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
               >
                 <Instagram size={20} />
+                <span className="sr-only">Instagram</span>
               </a>
 
               <a
@@ -52,6 +53,7 @@ function FooterFI() {
                 className="transition-all duration-300 hover:text-blue-400 hover:scale-110"
               >
                 <Facebook size={20} />
+                <span className="sr-only">Facebook</span>
               </a>
 
               <a
@@ -62,6 +64,7 @@ function FooterFI() {
                 className="transition-all duration-300 hover:text-red-400 hover:scale-110"
               >
                 <Youtube size={20} />
+                <span className="sr-only">YouTube</span>
               </a>
 
               <a
@@ -72,6 +75,7 @@ function FooterFI() {
                 className="transition-all duration-300 hover:text-fuchsia-400 hover:scale-110"
               >
                 <Music2 size={20} />
+                <span className="sr-only">TikTok</span>
               </a>
 
               <a
@@ -80,6 +84,7 @@ function FooterFI() {
                 className="transition-all duration-300 hover:text-cyan-400 hover:scale-110"
               >
                 <Mail size={20} />
+                <span className="sr-only">Sähköposti</span>
               </a>
             </div>
           </div>

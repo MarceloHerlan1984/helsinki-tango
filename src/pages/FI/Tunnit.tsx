@@ -73,7 +73,7 @@ const Tunnit = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Argentiinalaisen tangon tunnit Helsingissä | Tango Club Helsinki"
-        description="Argentiinalaisen tangon tunnit aloittelijoille ja edistyneille tanssijoille Helsingissä. Viikoittaiset tunnit tangossa, milongassa, valsissa ja neotangossa. Tule kokeilemaan ensimmäiselle tunnille."
+        description="Argentiinalaisen tangon tunnit aloittelijoille ja edistyneille Helsingissä. Viikoittaiset tunnit tangossa, valssissa ja neotangossa."
         path="/fi/tunnit"
         jsonLd={classesJsonLd}
       />

@@ -81,7 +81,7 @@ function TangoBarreFI() {
     <>
       <SEO
         title="Tango Barre Helsingissä | Ryhti, liike ja argentiinalainen tango"
-        description="Tutustu Tango Barre -tunteihin Helsingissä. Naisille suunnattu liikuntamuoto, jossa keskitytään eleganttiin kävelyyn, musiikillisuuteen, koristeisiin, ryhtiin ja ilmaisuvoimaiseen argentiinalaiseen tangoon."
+        description="Tango Barre -tunnit Helsingissä. Naisille suunnattu liikuntamuoto, jossa keskitytään kävelyyn, ryhtiin, koristeisiin ja musiikillisuuteen."
         path="/fi/tango-barre"
         jsonLd={jsonLd}
       />

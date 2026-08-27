@@ -62,7 +62,7 @@ function StudionVuokraus() {
     <>
       <SEO
         title="Tanssistudio vuokralle Helsinki — 84 m² | Tango Club Helsinki"
-        description="84 m² tanssistudio vuokralle Helsingissä. Puulattia, suuret peilit ja LED-valaistus. Sopii tanssitunneille, harjoitteluun, joogaan, workshopeihin ja kuvauksiin."
+        description="84 m² tanssistudio vuokralle Helsingissä. Puulattia, suuret peilit ja LED-valaistus. Sopii tanssitunneille, harjoitteluun, joogaan ja kuvauksiin."
         path="/fi/studion-vuokraus"
         jsonLd={rentFiJsonLd}
       />

@@ -89,7 +89,7 @@ export default function HomeFI() {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Argentiinalainen tango Helsingissä | Tangokurssit | Tango Club Helsinki"
+        title="Argentiinalainen tango Helsingissä | Tango Club Helsinki"
         description="Opi argentiinalaista tangoa Helsingissä. Tango Club Helsinki tarjoaa alkeiskursseja, viikkotunteja, milongoja, työpajoja ja yksityistunteja kaikille tasoille."
         path="/fi"
         jsonLd={homeJsonLd}

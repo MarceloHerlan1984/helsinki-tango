@@ -82,7 +82,7 @@ const Milongat = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Perinteiset milongat Helsingissä | Tango Club Helsinki"
-        description="Tutustu perinteisiin milongoihin Helsingissä – argentiinalaista tangoa, vierailevia DJ:itä, lämminhenkisiä tanssijoita ja unohtumattomia tanssi-iltoja Tango Club Helsinki -studiolla."
+        description="Perinteiset milongat Helsingissä: argentiinalaista tangoa, vierailevia DJ:itä ja lämminhenkisiä tanssi-iltoja Tango Club Helsinki -studiolla."
         path="/fi/milongat"
       />
       <HeaderFI />
