@@ -176,10 +176,21 @@ export default function HomeFI() {
           </div>
         </div>
 
-        <div className="px-6 md:px-[calc(18vw-10rem)]">
+        {/*
+          El video no se muestra en celular a propósito: son 7 MB para un loop
+          decorativo, contra 519 kB que pesa toda la página. Además iOS bloquea
+          el autoplay en Modo de Bajo Consumo aunque el video vaya muted y
+          playsInline, así que en el peor caso se pagaban los datos para ver un
+          fotograma quieto.
+
+          `hidden` no es sólo cosmético: un elemento con display:none nunca
+          intersecta, así que el IntersectionObserver de LazyVideo no dispara y
+          el <source> no se monta. En móvil no se baja ni el mp4 ni el poster.
+        */}
+        <div className="hidden md:block px-6 md:px-[calc(18vw-10rem)]">
           <div className="max-w-[138rem] mx-auto">
             <AppearOnScroll delay={400}>
-              <div className="relative w-full aspect-[9/16] md:aspect-[16/9] overflow-hidden rounded-[var(--radius)] bg-muted">
+              <div className="relative w-full md:aspect-[16/9] overflow-hidden rounded-[var(--radius)] bg-muted">
                 <LazyVideo
                   src="/hero1.mp4"
                   poster="/hero1-poster.jpg"

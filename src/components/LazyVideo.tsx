@@ -65,8 +65,21 @@ export default function LazyVideo({ src, className, poster, label, loadOn = "vis
 
   useEffect(() => {
     if (!active) return;
-    // `autoPlay` no dispara solo cuando el <source> se agrega después del montaje.
-    ref.current?.play().catch(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    /*
+      El `load()` no es redundante. Según la especificación, agregar un <source>
+      a un <video> que ya corrió su algoritmo de selección de recurso no hace
+      nada hasta que se llama `load()`. Chrome lo levanta igual y por eso no se
+      notaba, pero Safari sigue la regla al pie de la letra y se queda en el
+      poster para siempre: exactamente el síntoma que se reportó en móvil.
+
+      Y `autoPlay` tampoco alcanza, porque no dispara solo cuando el <source>
+      aparece después del montaje.
+    */
+    el.load();
+    el.play().catch(() => {
       /* Si el navegador bloquea la reproducción, queda el poster. */
     });
   }, [active]);
