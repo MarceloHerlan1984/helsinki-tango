@@ -196,32 +196,20 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/events/neotango-intensive-course-5-hours</loc>
-    <lastmod>2026-08-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.tangoclubhelsinki.com/events/aurora-neotango-fesival</loc>
     <lastmod>2026-08-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.tangoclubhelsinki.com/events/vals-intensive-seminar</loc>
+    <lastmod>2026-09-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tangoclubhelsinki.com/events/helsinki-tango-encuentro-4th-edition</loc>
     <lastmod>2026-08-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.tangoclubhelsinki.com/events/vals-intensive-workshop</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.tangoclubhelsinki.com/events/mauro-and-maria-in-helsinki</loc>
-    <lastmod>2026-07-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -233,7 +221,7 @@
   </url>
   <url>
     <loc>https://www.tangoclubhelsinki.com/events/argentine-tango-try-out-1</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-09-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -244,20 +232,20 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/milongas/double-room-milonga-neo-vs-tradition</loc>
-    <lastmod>2026-07-21</lastmod>
+    <loc>https://www.tangoclubhelsinki.com/events/3-hours-milonga-intensive-workshop</loc>
+    <lastmod>2026-09-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/milongas/friday-neolonga</loc>
-    <lastmod>2026-07-21</lastmod>
+    <loc>https://www.tangoclubhelsinki.com/events/tango-salon-weekend-with-rocio-de-la-torre-and-dario-cieri</loc>
+    <lastmod>2026-09-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/milongas/milonga-tradicional-elegante-open-season</loc>
-    <lastmod>2026-07-21</lastmod>
+    <loc>https://www.tangoclubhelsinki.com/milongas/traditional-elegant-milonga-helsinki-tango-encuentro-4th-edition</loc>
+    <lastmod>2026-09-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
