@@ -108,21 +108,28 @@ const eventProjection = `
   status, categories, level, eventType
 `;
 
-export const eventsQuery = `*[_type == "event"] | order(startDate asc) { ${eventProjection} }`;
+/**
+ * Listing queries filter out events that have already ended.
+ * The source of truth is the date, not the manual `status` field:
+ * `coalesce(endDate, startDate) >= now()` keeps an event visible until it
+ * finishes (falling back to startDate for single-date events with no endDate).
+ */
+export const eventsQuery = `*[_type == "event" && coalesce(endDate, startDate) >= now()] | order(startDate asc) { ${eventProjection} }`;
 
 export const eventByIdQuery = `*[_type == "event" && _id == $id][0]{ ${eventProjection} }`;
 
 /** Resolve an event by slug first, falling back to document id (legacy links). */
 export const eventBySlugOrIdQuery = `*[_type == "event" && (slug.current == $key || _id == $key)][0]{ ${eventProjection} }`;
 
-export const eventsByCategoryQuery = `*[_type == "event" && $category in categories] | order(startDate asc) { ${eventProjection} }`;
+export const eventsByCategoryQuery = `*[_type == "event" && $category in categories && coalesce(endDate, startDate) >= now()] | order(startDate asc) { ${eventProjection} }`;
 
-/** Upcoming events filtered by level (defaults to "beginner" via $level param). */
+/** Upcoming events filtered by level (defaults to "beginner" via $level param).
+ *  Date-driven: drops the manual `status` requirement and keeps an event
+ *  visible until it actually ends (coalesce(endDate, startDate) >= now()). */
 export const eventsByLevelQuery = `*[
   _type == "event" &&
   level == $level &&
-  status == "upcoming" &&
-  startDate >= now()
+  coalesce(endDate, startDate) >= now()
 ] | order(startDate asc) { ${eventProjection} }`;
 
 export const beginnerEventsQuery = eventsByLevelQuery;
@@ -157,6 +164,14 @@ const milongaProjection = `
   coverImage, gallery
 `;
 
-export const milongasQuery = `*[_type == "milonga" && published == true] | order(date asc) { ${milongaProjection} }`;
+/**
+ * Milongas: `date` is a date-only string ("YYYY-MM-DD") and `endTime` is a
+ * free-text time, so we compare at day granularity. A naive `date >= now()`
+ * is lexicographic and hides a milonga ON its own date (the date string is a
+ * prefix of now()'s datetime string). Appending "T23:59:59Z" makes it a full
+ * datetime string, so the comparison keeps today's milonga visible until the
+ * end of its date and drops past ones.
+ */
+export const milongasQuery = `*[_type == "milonga" && published == true && (date + "T23:59:59Z") >= now()] | order(date asc) { ${milongaProjection} }`;
 
 export const milongaBySlugQuery = `*[_type == "milonga" && slug.current == $slug][0]{ ${milongaProjection} }`;
