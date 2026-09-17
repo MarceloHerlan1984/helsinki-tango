@@ -1,0 +1,46 @@
+# Tango Club Helsinki
+
+> One of Finland's leading centres for Argentine Tango and Neotango, led
+> by Head Teacher Alejandro Herlan. Offers weekly group classes, private
+> lessons, workshops, studio rental, corporate events, and wedding dance
+> choreography in Helsinki, Finland. Also available in Finnish at /fi.
+
+## Learning Argentine Tango
+- [Classes](/classes): Weekly group class schedule.
+- [Learn Argentine Tango](/learn-argentine-tango): Overview for new dancers.
+- [Beginners](/beginners): What beginners need to know.
+- [Beginner Classes](/beginner-classes): Beginner class schedule and
+  entry points.
+- [Neotango](/neotango): Neotango classes and style.
+- [Private Lessons](/private-tango-lesson): One-to-one coaching.
+
+## Events & Social Dancing
+- [Events](/events): Upcoming festivals, workshops and seminars — updated
+  regularly.
+- [Milongas](/milongas): Regular social dance nights.
+
+## Services
+- [Services](/services): Full list of offerings.
+- [Studio Rental](/rent): Renting the studio space.
+- [Corporate Entertainment](/corporate-entertainment-helsinki): Tango
+  experiences for companies and team events.
+- [Wedding Dance](/wedding-dance-helsinki): First dance choreography.
+- [Tango Barre](/tango-barre-helsinki): Tango-based barre fitness classes.
+
+## About
+- [Alejandro Herlan](/alejandro-herlan): Head Teacher biography.
+- [About](/about) / [Our Story](/our-story): About Tango Club Helsinki.
+- [Gallery](/gallery): Photos.
+- [Videos](/videos): Class and event videos.
+- [Contact](/contact): Get in touch.
+
+## Key facts
+- Location: Kuortaneenkatu 13, 2nd floor, 00520 Helsinki, Finland
+- Head Teacher: Alejandro Herlan
+- Available in English (default) and Finnish (/fi)
+- Event and milonga listings update automatically — check /events and
+  /milongas for the current schedule rather than relying on a fixed list.
+
+## Finnish version
+The full site is also available in Finnish starting at /fi, with the same
+structure (/fi/tunnit, /fi/tapahtumat, /fi/milongat, /fi/palvelut, etc.).
