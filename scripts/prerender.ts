@@ -1,12 +1,23 @@
 /**
- * Post-build prerendering for SEO landing pages.
+ * Post-build prerendering for EVERY public route.
  *
- * Serves the just-built `dist/` folder locally, uses Puppeteer to render
- * each SEO route with react-helmet-async metadata applied, then writes
- * the resulting HTML to `dist/<slug>/index.html`.
+ * Serves the just-built `dist/` folder locally, uses Puppeteer to render each
+ * route (waiting for the network to go idle so client-side Sanity fetches have
+ * resolved), then writes the resulting HTML to `dist/<route>/index.html`.
  *
- * Vercel serves static files before applying SPA rewrites, so Googlebot
- * gets fully-populated <head> without executing JavaScript.
+ * Vercel serves static files before applying SPA rewrites, so crawlers that do
+ * not execute JavaScript — Googlebot, GPTBot, ClaudeBot, PerplexityBot,
+ * OAI-SearchBot — get real content instead of an empty root div.
+ *
+ * DE DÓNDE SALEN LAS RUTAS
+ *
+ * De las mismas dos fuentes que alimentan el sitemap:
+ *   1. `public/sitemap.xml`, que `scripts/generate-sitemap.ts` escribe en el
+ *      prebuild a partir de la lista estática + ROUTE_PAIRS (EN y FI).
+ *   2. Una consulta en vivo a Sanity por cada slug de `event` y `milonga`.
+ *
+ * Nada de snapshots hardcodeados: un evento nuevo obtiene su entrada en el
+ * sitemap y su página prerenderizada en el mismo build, sin tocar este archivo.
  */
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
@@ -15,32 +26,53 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import puppeteer from "puppeteer-core";
 import chromium from "@sparticuz/chromium";
+import { createClient } from "@sanity/client";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.resolve(__dirname, "../dist");
+const PORT = 4321;
+const CONCURRENCY = 4;
+
+const SANITY_PROJECT_ID = process.env.VITE_SANITY_PROJECT_ID || "zos8z5hl";
+const SANITY_DATASET = process.env.VITE_SANITY_DATASET || "production";
+const SANITY_API_VERSION = process.env.VITE_SANITY_API_VERSION || "2024-01-01";
 
 /**
- * SÓLO rutas que existen de verdad en App.tsx.
+ * Landings que existen en App.tsx pero quedan fuera del sitemap por ser finas o
+ * `noindex`. Se prerenderizan igual para que su HTML no sea un div vacío.
  *
- * Acá había cinco slugs más —/private-tango-lessons-helsinki, /neotango-helsinki,
- * /milonga-helsinki, /tango-festival-helsinki y /corporate-tango-workshops-helsinki—
- * que nunca se rutearon. El prerender los visitaba igual, el router devolvía la
- * página 404 y ese 404 quedaba escrito como `dist/<slug>/index.html`.
- *
- * Eso es peor que no prerenderizar nada: Vercel sirve los archivos estáticos
- * antes de aplicar los rewrites, así que esas URLs respondían HTTP 200 con una
- * página de "no encontrado" adentro. Un soft-404 de manual. No llegaron a
- * indexarse porque salen con `noindex,nofollow`, pero se desplegaban igual.
- *
- * Antes de agregar un slug acá, verificá que tenga su <Route> en App.tsx.
+ * Antes de agregar un slug acá, verificá que tenga su <Route> en App.tsx: si no
+ * existe, el router devuelve el 404 y ese 404 queda escrito como HTML estático,
+ * que Vercel sirve con HTTP 200. Un soft-404 de manual.
  */
-const ROUTES = [
-  "/argentine-tango-helsinki",
-  "/tango-classes-helsinki",
-  "/beginner-tango-helsinki",
-  "/tango-barre-helsinki",
-  "/wedding-dance-helsinki",
-];
+const EXTRA_ROUTES = ["/tango-classes-helsinki", "/beginner-tango-helsinki"];
+
+async function routesFromSitemap(): Promise<string[]> {
+  const file = path.resolve(__dirname, "../public/sitemap.xml");
+  if (!existsSync(file)) return [];
+  const xml = await readFile(file, "utf8");
+  return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map((m) => m[1].replace(/^https?:\/\/[^/]+/, ""))
+    .map((p) => (p === "" ? "/" : p));
+}
+
+async function routesFromSanity(): Promise<string[]> {
+  const client = createClient({
+    projectId: SANITY_PROJECT_ID,
+    dataset: SANITY_DATASET,
+    apiVersion: SANITY_API_VERSION,
+    useCdn: false,
+  });
+  const [events, milongas] = await Promise.all([
+    client.fetch<Array<{ path: string }>>(
+      `*[_type == "event" && defined(slug.current)]{ "path": "/events/" + slug.current }`,
+    ),
+    client.fetch<Array<{ path: string }>>(
+      `*[_type == "milonga" && defined(slug.current)]{ "path": "/milongas/" + slug.current }`,
+    ),
+  ]);
+  return [...events, ...milongas].map((r) => r.path);
+}
 
 const MIME: Record<string, string> = {
   ".html": "text/html; charset=utf-8",
@@ -90,15 +122,43 @@ async function startStaticServer(port: number) {
   return server;
 }
 
+async function renderRoute(browser: any, route: string) {
+  const page = await browser.newPage();
+  try {
+    await page.goto(`http://localhost:${PORT}${route}`, {
+      waitUntil: "networkidle0",
+      timeout: 60000,
+    });
+    // Give helmet a tick to flush any late head mutations.
+    await new Promise((r) => setTimeout(r, 250));
+    const html = await page.evaluate(
+      () => "<!doctype html>\n" + document.documentElement.outerHTML,
+    );
+    const outDir =
+      route === "/" ? DIST : path.join(DIST, route.replace(/^\//, ""));
+    await mkdir(outDir, { recursive: true });
+    await writeFile(path.join(outDir, "index.html"), html, "utf8");
+    console.log(`[prerender] ✓ ${route}`);
+  } finally {
+    await page.close();
+  }
+}
+
 async function main() {
   if (!existsSync(path.join(DIST, "index.html"))) {
     console.error("[prerender] dist/index.html missing — run `vite build` first.");
     process.exit(1);
   }
 
-  const port = 4321;
-  const server = await startStaticServer(port);
-  console.log(`[prerender] static server on http://localhost:${port}`);
+  const [sitemapRoutes, sanityRoutes] = await Promise.all([
+    routesFromSitemap(),
+    routesFromSanity(),
+  ]);
+  const routes = [...new Set([...sitemapRoutes, ...sanityRoutes, ...EXTRA_ROUTES])];
+  console.log(`[prerender] ${routes.length} routes to render`);
+
+  const server = await startStaticServer(PORT);
+  console.log(`[prerender] static server on http://localhost:${PORT}`);
 
   let browser;
   try {
@@ -109,36 +169,44 @@ async function main() {
       headless: true,
     });
   } catch (err) {
-    console.warn("[prerender] skipping — Chromium unavailable in this environment:", (err as Error).message);
+    console.warn(
+      "[prerender] skipping — Chromium unavailable in this environment:",
+      (err as Error).message,
+    );
     server.close();
     return;
   }
 
+  const queue = [...routes];
+  const failures: Array<{ route: string; error: string }> = [];
+
   try {
-    for (const route of ROUTES) {
-      const page = await browser.newPage();
-      const url = `http://localhost:${port}${route}`;
-      console.log(`[prerender] → ${route}`);
-      await page.goto(url, { waitUntil: "networkidle0", timeout: 45000 });
-      // Give helmet a tick to flush any late head mutations.
-      await new Promise((r) => setTimeout(r, 250));
-
-      const html = await page.evaluate(() => {
-        // Mark head tags injected client-side so hydration can dedupe if needed.
-        return "<!doctype html>\n" + document.documentElement.outerHTML;
-      });
-
-      const outDir = path.join(DIST, route.replace(/^\//, ""));
-      await mkdir(outDir, { recursive: true });
-      await writeFile(path.join(outDir, "index.html"), html, "utf8");
-      await page.close();
-    }
+    // Limited concurrency: 48+ pages at once tumba la máquina de build.
+    await Promise.all(
+      Array.from({ length: CONCURRENCY }, async () => {
+        for (;;) {
+          const route = queue.shift();
+          if (!route) return;
+          try {
+            await renderRoute(browser, route);
+          } catch (err) {
+            failures.push({ route, error: (err as Error).message });
+            console.error(`[prerender] ✗ ${route}: ${(err as Error).message}`);
+          }
+        }
+      }),
+    );
   } finally {
     await browser.close();
     server.close();
   }
 
-  console.log(`[prerender] done — ${ROUTES.length} routes written.`);
+  if (failures.length) {
+    console.error(`[prerender] FAILED — ${failures.length} route(s) could not be rendered.`);
+    process.exit(1);
+  }
+
+  console.log(`[prerender] done — ${routes.length} routes written.`);
 }
 
 main().catch((err) => {
