@@ -150,6 +150,20 @@ async function main() {
     process.exit(1);
   }
 
+  /**
+   * `dist/index.html` deja de ser el shell del SPA: se sobrescribe con la home
+   * ya renderizada. Por eso se guarda una copia intacta en `dist/app.html`, que
+   * es a donde apunta el rewrite de Vercel para cualquier URL sin archivo
+   * estático propio. Si el rewrite siguiera apuntando a `/index.html`, una URL
+   * inexistente respondería 200 con el contenido de la home.
+   */
+  await writeFile(
+    path.join(DIST, "app.html"),
+    await readFile(path.join(DIST, "index.html")),
+  );
+
+
+
   const [sitemapRoutes, sanityRoutes] = await Promise.all([
     routesFromSitemap(),
     routesFromSanity(),
