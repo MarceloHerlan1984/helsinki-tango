@@ -162,12 +162,16 @@ async function main() {
 
   let browser;
   try {
+    // PUPPETEER_EXECUTABLE_PATH permite usar un Chromium ya instalado
+    // (útil para probar el prerender fuera de Vercel).
     browser = await puppeteer.launch({
       args: chromium.args,
-      executablePath: await chromium.executablePath(),
+      executablePath:
+        process.env.PUPPETEER_EXECUTABLE_PATH || (await chromium.executablePath()),
       defaultViewport: chromium.defaultViewport,
       headless: true,
     });
+
   } catch (err) {
     console.warn(
       "[prerender] skipping — Chromium unavailable in this environment:",
