@@ -23,3 +23,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.tangoclubhelsinki.com/sitemap.xml
+
+User-agent: *
+Disallow: /app.html
