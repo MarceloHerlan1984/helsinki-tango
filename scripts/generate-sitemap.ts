@@ -56,6 +56,8 @@ const staticEntries: SitemapEntry[] = [
   // SEO landing pages (only those with real, publish-ready content)
   ...[
     "argentine-tango-helsinki",
+    "tango-classes-helsinki",
+    "beginner-tango-helsinki",
     "tango-barre-helsinki",
     "wedding-dance-helsinki",
   ].map((slug) => ({
@@ -77,15 +79,14 @@ const staticEntries: SitemapEntry[] = [
  */
 const englishPriority = new Map(staticEntries.map((e) => [e.path, e]));
 
-const finnishEntries: SitemapEntry[] = ROUTE_PAIRS.filter((pair) =>
-  englishPriority.has(pair.en),
-).map((pair) => {
-  const twin = englishPriority.get(pair.en)!;
-  return {
+const finnishEntries: SitemapEntry[] = ROUTE_PAIRS.flatMap((pair) => {
+  const twin = englishPriority.get(pair.en);
+  if (!twin) return [];
+  return [{
     path: pair.fi,
     changefreq: twin.changefreq,
     priority: twin.priority,
-  };
+  }];
 });
 
 async function fetchEventEntries(): Promise<SitemapEntry[]> {
@@ -95,10 +96,11 @@ async function fetchEventEntries(): Promise<SitemapEntry[]> {
       projectId: SANITY_PROJECT_ID,
       dataset: SANITY_DATASET,
       apiVersion: SANITY_API_VERSION,
-      useCdn: true,
+      useCdn: false,
+      perspective: "published",
     });
     const events = await client.fetch<Array<{ _id: string; _updatedAt?: string; slug?: { current?: string } }>>(
-      `*[_type == "event" && defined(slug.current)]{ _id, _updatedAt, slug }`,
+      `*[_type == "event" && defined(slug.current) && coalesce(endDate, startDate) >= now()] | order(startDate asc) { _id, _updatedAt, slug }`,
     );
     return events.map((e) => ({
       path: `/events/${e.slug?.current ?? e._id}`,
@@ -119,19 +121,19 @@ async function fetchMilongaEntries(): Promise<SitemapEntry[]> {
       projectId: SANITY_PROJECT_ID,
       dataset: SANITY_DATASET,
       apiVersion: SANITY_API_VERSION,
-      useCdn: true,
+      useCdn: false,
+      perspective: "published",
     });
     const milongas = await client.fetch<Array<{ _id: string; _updatedAt?: string; slug?: { current?: string } }>>(
-      `*[_type == "milonga" && published == true && defined(slug.current)]{ _id, _updatedAt, slug }`,
+      `*[_type == "milonga" && published == true && defined(slug.current) && (date + "T23:59:59Z") >= now()] | order(date asc) { _id, _updatedAt, slug }`,
     );
     return milongas
-      .filter((m) => m.slug?.current)
-      .map((m) => ({
-        path: `/milongas/${m.slug!.current}`,
+      .flatMap((m) => m.slug?.current ? [{
+        path: `/milongas/${m.slug.current}`,
         lastmod: m._updatedAt ? m._updatedAt.slice(0, 10) : undefined,
         changefreq: "weekly" as const,
         priority: "0.7",
-      }));
+      }] : []);
   } catch (err) {
     console.warn("[sitemap] Sanity milongas fetch failed:", err);
     return [];
