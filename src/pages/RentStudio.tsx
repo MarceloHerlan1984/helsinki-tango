@@ -25,8 +25,7 @@ const rentJsonLd = {
   name: "Helsinki — Dance Studio Rental",
   description:
     "A bright and fully equipped 84 m² dance studio with a professional wooden floor, mirrors, programmable LED lighting and a welcoming atmosphere. Perfect for dance classes, rehearsals, yoga, workshops, photography, filming and private events.",
-  url: "/rent",
-  telephone: "",
+  url: "https://www.tangoclubhelsinki.com/rent",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Kuortaneenkatu 13, 2nd Floor",
