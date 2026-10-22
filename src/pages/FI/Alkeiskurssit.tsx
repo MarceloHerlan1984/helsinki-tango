@@ -38,8 +38,8 @@ function Alkeiskurssit() {
   return (
     <>
       <SEO
-        title="Alkeiskurssit ja työpajat Helsingissä | Tango Club Helsinki"
-        description="Tulevat argentiinalaisen tangon alkeistunnit, tutustumistuntien päivämäärät, kurssit ja intensiivit Helsingissä sekä ohjeet ilmoittautumiseen."
+        title="Argentiinalainen tango kurssi Helsinki – alkeiskurssit ja intensiivit"
+        description="Argentiinalaisen tangon alkeiskurssit, tutustumistunnit ja intensiivit Helsingissä. Tulevat päivämäärät ja ilmoittautuminen. Ei paria eikä kokemusta tarvita."
         path="/fi/alkeiskurssit"
         jsonLd={alkeistunnitJsonLd}
       />
@@ -80,7 +80,7 @@ function Alkeiskurssit() {
               sinulle.
             </p>
 
-            <EditorialLink to="/events">Katso tutustumistunnit →</EditorialLink>
+            <EditorialLink to="/fi/tapahtumat">Katso tutustumistunnit →</EditorialLink>
           </EditorialCard>
 
           <EditorialCard>
@@ -112,7 +112,7 @@ function Alkeiskurssit() {
               oppimiseen tai nopeampaan kehittymiseen.
             </p>
 
-            <EditorialLink to="/events">
+            <EditorialLink to="/fi/tapahtumat">
               Tulevat intensiivikurssit →
             </EditorialLink>
           </EditorialCard>
@@ -175,7 +175,7 @@ function Alkeiskurssit() {
 
           <div className="flex justify-center gap-6 flex-wrap">
             <a
-              href="/events"
+              href="/fi/tapahtumat"
               className="rounded-full bg-foreground text-background px-10 py-5 text-[1.7rem] transition-all hover:-translate-y-1"
             >
               Varaa tutustumistunti

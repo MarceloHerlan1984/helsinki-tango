@@ -1,0 +1,2 @@
+# Project rules
+- The sitemap generator queries published Sanity content without CDN caching and filters dynamic entries by their end dates, matching the public listings; this prevents expired or stale events returning on subsequent builds.

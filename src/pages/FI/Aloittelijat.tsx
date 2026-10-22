@@ -33,7 +33,7 @@ const beginnersJsonLd = {
     url: "https://www.tangoclubhelsinki.com",
   },
   areaServed: "Helsinki, Finland",
-  inLanguage: "en",
+  inLanguage: "fi",
   educationalLevel: "Beginner",
   teaches: [
     "Argentine Tango",
@@ -50,8 +50,8 @@ export default function () {
   return (
     <>
       <SEO
-        title="Argentiinalainen tango aloittelijoille Helsingissä"
-        description="Aloita argentiinalainen tango Helsingissä alkeiskursseilla, tutustumistunneilla, intensiiveillä ja yksityistunneilla. Et tarvitse paria etkä kokemusta."
+        title="Argentiinalainen tango alkeet Helsingissä | Tango Club Helsinki"
+        description="Argentiinalaisen tangon alkeet Helsingissä: tutustumistunnit, alkeiskurssit ja viikonloppuintensiivit. Et tarvitse paria etkä kokemusta. Tunnit englanniksi."
         path="/fi/aloittelijat"
         jsonLd={beginnersJsonLd}
       />
@@ -67,7 +67,7 @@ export default function () {
 
           <AppearOnScroll delay={100}>
             <h1 className="text-[4rem] md:text-[5.8rem] font-semibold leading-[1.08] tracking-[-0.02em] mb-10">
-              Opi argentiinalainen tango alusta alkaen Helsingissä
+              Argentiinalaisen tangon alkeet Helsingissä – opi tango alusta alkaen
             </h1>
           </AppearOnScroll>
 
@@ -919,39 +919,39 @@ export default function () {
           {[
             {
               title: "Tutustumistunti",
-              date: "Check Upcoming Dates",
+              date: "Katso tulevat päivämäärät",
               description:
                 "Rento johdatus argentiinalaiseen tangoon. Täydellinen valinta, jos olet utelias ja haluat kokea ensimmäisen tuntisi ennen kurssille ilmoittautumista.",
               price: "Alkaen 15 €",
               link: "/fi/alkeiskurssit",
-              button: "View Try Out Classes",
+              button: "Katso tutustumistunnit",
             },
             {
               title: "Alkeiskurssi",
-              date: "New Courses Every Month",
+              date: "Uudet kurssit joka kuukausi",
               description:
                 "Kattava alkeisohjelmamme opettaa argentiinalaisen tangon perusteet askel askeleelta lämminhenkisessä ja kannustavassa ympäristössä.",
               price: "Alkaen 69 €",
               link: "/fi/tunnit",
-              button: "Explore Beginner Courses",
+              button: "Tutustu alkeiskursseihin",
             },
             {
               title: "Kuukausi-intensiivi",
-              date: "One Saturday per Month",
+              date: "Kuukausittainen intensiivi",
               description:
                 "Tiivis työpaja aloittelijoille, jotka pitävät pidemmistä oppimisjaksoista tai haluavat edetä nopeammin.",
               price: "Katso tapahtuma",
               link: "/fi/tapahtumat",
-              button: "See Upcoming Intensives",
+              button: "Katso tulevat intensiivit",
             },
             {
               title: "Yksityistunnit",
-              date: "Flexible Schedule",
+              date: "Joustava aikataulu",
               description:
                 "Opi omaan tahtiisi henkilökohtaisessa ohjauksessa. Ihanteellinen täysille aloittelijoille, pariskunnille tai kenelle tahansa, joka kaipaa yksilöllistä opetusta.",
               price: "Varaa milloin tahansa",
               link: "/fi/yksityistunnit",
-              button: "Book Private Lessons",
+              button: "Varaa yksityistunti",
             },
           ].map((item) => (
             <EditorialCard key={item.title}>
