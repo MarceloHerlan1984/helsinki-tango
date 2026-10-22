@@ -14,7 +14,7 @@ function PrivateTangoLessons() {
       <Header />
       <SEO
         title="Private Argentine Tango Lessons in Helsinki | Tango Club Helsinki"
-        description="Private Argentine Tango lessons in Helsinki beginners. Personalised one-to-one coaching with experienced international teachers."
+        description="Private Argentine Tango lessons in Helsinki for beginners and advanced dancers. Personalised one-to-one coaching with experienced international teachers."
         path="/private-tango-lesson"
       />
       <Section className="pt-20 md:pt-32 pb-16">

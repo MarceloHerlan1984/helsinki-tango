@@ -186,6 +186,7 @@ function BeginnerClasses() {
           </div>
         </div>
       </Section>
+      <Footer />
     </>
   );
 }

@@ -26,7 +26,7 @@ const homeJsonLd = [
     name: "Tango Club Helsinki",
     url: "https://www.tangoclubhelsinki.com/fi",
     description:
-      "Argentiinalainen tangon koulu Helsingissä. Viikoittaiset tangokurssit, alkeiskurssit, milongat, työpajat ja yksityistunnit kaiken tasoisille tanssijoille.",
+      "Argentiinalaisen tangon koulu Helsingissä. Viikoittaiset tangokurssit, alkeiskurssit, milongat, työpajat ja yksityistunnit kaiken tasoisille tanssijoille.",
     image: "https://www.tangoclubhelsinki.com/og-image.jpg",
     email: "tangoclubhelsinki@gmail.com",
     address: {
@@ -141,7 +141,7 @@ export default function HomeFI() {
                     </Link>
 
                     <Link
-                      to="/events"
+                      to="/fi/tapahtumat"
                       className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
                     >
                       Tapahtumat
@@ -303,7 +303,7 @@ export default function HomeFI() {
               neotango-iltoja, työpajoja ja kansainvälisiä tangotapahtumia
               ympäri vuoden. Tapahtumamme kokoavat yhteen tanssijoita
               Helsingistä, muualta Suomesta ja eri puolilta maailmaa. Koe aito
-              Argentiinalainen tangon tunnelma, huippuluokan DJ:t, vierailevat
+              argentiinalaisen tangon tunnelma, huippuluokan DJ:t, vierailevat
               opettajat ja lämmin tanssiyhteisö.
             </h3>
           </div>
@@ -353,7 +353,7 @@ export default function HomeFI() {
 
         <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
           <Link
-            to="/milongas"
+            to="/fi/milongat"
             className="
          inline-flex items-center justify-center
          w-full sm:w-auto
@@ -422,7 +422,7 @@ export default function HomeFI() {
             <h4 className="text-xl font-semibold">Musiikillisuus</h4>
 
             <p className="mt-3 text-muted-foreground leading-relaxed">
-              Opi tulkitsemaan Argentiinalainen tangon musiikkia ja tanssimaan
+              Opi tulkitsemaan argentiinalaisen tangon musiikkia ja tanssimaan
               itsevarmasti erilaisiin orkestereihin.
             </p>
           </div>
@@ -505,7 +505,7 @@ export default function HomeFI() {
             </h3>
 
             <p className="text-muted-foreground leading-relaxed">
-              Opettajillamme on vuosien kokemus Argentiinalainen tangon
+              Opettajillamme on vuosien kokemus argentiinalaisen tangon
               opettamisesta Suomessa ja kansainvälisesti.
             </p>
           </div>
@@ -588,7 +588,7 @@ export default function HomeFI() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div>
             <h3 className="mb-8">
-              Jokainen voi oppia tanssimaan Argentiinalainen tangoa.
+              Jokainen voi oppia tanssimaan argentiinalaista tangoa.
             </h3>
 
             <p className="mb-6">
@@ -670,7 +670,7 @@ export default function HomeFI() {
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
-                    Et tarvitse. Voit osallistua Argentiinalainen tangon
+                    Et tarvitse. Voit osallistua argentiinalaisen tangon
                     kursseille myös ilman omaa paria. Vaihdamme pareja tunneilla
                     tarvittaessa, jotta kaikki pääsevät harjoittelemaan rennossa
                     ja kannustavassa ilmapiirissä.
@@ -703,7 +703,7 @@ export default function HomeFI() {
 
                 <AccordionItem value="faq-4" className="border-b border-border">
                   <AccordionTrigger className="text-[1.8rem] md:text-[2rem] font-medium text-left hover:no-underline py-6">
-                    Mikä on Argentiinalainen tangon ja suomalaisen tangon ero?
+                    Mikä on argentiinalaisen tangon ja suomalaisen tangon ero?
                   </AccordionTrigger>
 
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">

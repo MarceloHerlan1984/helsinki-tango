@@ -72,8 +72,8 @@ const Tunnit = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Argentiinalaisen tangon tunnit Helsingissä | Tango Club Helsinki"
-        description="Argentiinalaisen tangon tunnit aloittelijoille ja edistyneille Helsingissä. Viikoittaiset tunnit tangossa, valssissa ja neotangossa."
+        title="Tangokurssi Helsingissä – argentiinalaisen tangon tunnit"
+        description="Etsitkö tangokurssia Helsingissä? Viikoittaiset argentiinalaisen tangon tunnit aloittelijoille ja edistyneille: tango, vals, milonga ja neotango. Hinnat ja ilmoittautuminen."
         path="/fi/tunnit"
         jsonLd={classesJsonLd}
       />
@@ -89,7 +89,7 @@ const Tunnit = () => {
 
           <AppearOnScroll delay={100}>
             <h1 className="text-[4rem] md:text-[5.6rem] font-semibold leading-[1.1] tracking-[-0.01em] mb-12">
-              Opi argentiinalaista tangoa Helsingissä
+              Tangokurssi Helsingissä – opi argentiinalaista tangoa
             </h1>
           </AppearOnScroll>
         </div>
@@ -498,7 +498,7 @@ const Tunnit = () => {
 
             {/* Anna */}
             <a
-              href="/about"
+              href="/fi/tietoa-meista"
               className="group overflow-hidden rounded-[var(--radius)] border border-border bg-card transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl"
             >
               <div className="relative aspect-[4/5] overflow-hidden">
