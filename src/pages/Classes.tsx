@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import { pricing } from "@/data/classes";
+import { pricing, youthDiscount } from "@/data/classes";
 import { Link } from "react-router-dom";
 import FAQ from "./FAQ";
 import {

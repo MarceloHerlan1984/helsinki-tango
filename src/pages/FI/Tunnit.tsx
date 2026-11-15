@@ -4,7 +4,7 @@ import FooterFI from "@/pages/FI/FooterFI";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import { pricing } from "@/data/classesFI";
+import { pricing, youthDiscount } from "@/data/classesFI";
 import { Link } from "react-router-dom";
 import UseinKysytyt from "@/pages/FI/UseinKysytyt";
 import {

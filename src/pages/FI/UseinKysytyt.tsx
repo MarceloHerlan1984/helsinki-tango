@@ -19,7 +19,7 @@ const UseinKysytyt = () => {
       question:
         "Voinko osallistua useampaan kuin yhteen viikoittaiseen ryhmään?",
       answer:
-        "Kyllä! Voit ilmoittautua kahdelle tai kolmelle viikoittain kokoontuvalle ryhmälle. Useamman kuukausikortin ostajille tarjoamme alennettuja hintoja. Kahdessa ryhmässä on yleensä 8–10 tuntia kuukaudessa ja kolmessa ryhmässä 12–15 tuntia kuukaudessa kuukauden aikataulusta riippuen.",
+        "Kyllä! 150 euron kuukausikortti sisältää 8 tuntia kahdessa viikkoryhmässä ja on voimassa 2 kuukautta.",
     },
     {
       question: "Mitä jos en pääse tunnille?",

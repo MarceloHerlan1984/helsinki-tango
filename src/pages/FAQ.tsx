@@ -18,7 +18,7 @@ const FAQ = () => {
     {
       question: "Can I join more than one weekly group?",
       answer:
-        "Yes! You can enroll in two or three weekly group courses. We offer discounted rates for multiple monthly packages. Two groups typically include 8–10 lessons per month, while three groups include 12–15 lessons, depending on the month's schedule.",
+        "Yes! The €150 monthly package includes 8 classes across two weekly groups and is valid for 2 months.",
     },
     {
       question: "What happens if I miss a class?",
