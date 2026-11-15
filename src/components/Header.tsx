@@ -19,6 +19,7 @@ const navLinks = [
   { to: "/neotango", label: "Neotango" },
   { to: "/tango-barre-helsinki", label: "Tango Barre" },
   { to: "/services", label: "More Services" },
+  { to: "/rent", label: "Rent Studio" },
   { to: "/contact", label: "Contact" },
 ];
 

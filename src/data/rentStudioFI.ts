@@ -1,4 +1,5 @@
 import type { StickyFeature } from "@/components/StickyFeatureShowcase";
+import { rentalHourlyRates } from "./rentStudio";
 
 export const studioFeatures: StickyFeature[] = [
   {
@@ -47,7 +48,7 @@ export const faqs = [
   {
     question: "Kuinka paljon studion vuokraus maksaa?",
     answer:
-      "Arkisin ryhmävuokrauksen hinta on 20 € tunnilta. Yksilöharjoittelun ja yksityistuntien hinta on 10 € tunnilta. Viikonloppuvarauksilla ja yksityistilaisuuksilla on eri hinnat. Ota yhteyttä ja pyydä tarjous.",
+      `Arkisin ryhmävuokrauksen hinta on ${rentalHourlyRates.group} € tunnilta tanssitunneille, harjoituksiin, työpajoihin ja muuhun ryhmätoimintaan. Studion käyttö yksilöharjoitteluun tai tangon yksityistunneille maksaa arkisin ${rentalHourlyRates.individual} € tunnilta. Viikonloppuvaraukset, yksityistilaisuudet ja erityistoiveet hinnoitellaan varauksen tyypin ja keston mukaan.`,
   },
   {
     question: "Kuinka monta henkilöä studioon mahtuu?",
@@ -62,7 +63,7 @@ export const faqs = [
   {
     question: "Voinko vuokrata studion yksityistunteja varten?",
     answer:
-      "Kyllä. Yksilöharjoittelua ja yksityistunteja voi varata studion vapaiden vuokrausaikojen puitteissa. Yksilöharjoittelun hinta arkisin on 10 € tunnilta.",
+      `Kyllä. Yksilöharjoittelua ja yksityistunteja voi varata studion vapaiden vuokrausaikojen puitteissa. Studion käyttö yksilöharjoitteluun tai tangon yksityistunneille maksaa arkisin ${rentalHourlyRates.individual} € tunnilta.`,
   },
   {
     question: "Voinko käyttää studiota valokuvaukseen tai videokuvaukseen?",
@@ -72,7 +73,7 @@ export const faqs = [
   {
     question: "Voinko vuokrata studion viikonloppuisin?",
     answer:
-      "Kyllä, viikonloppuvuokrauksia voi olla saatavilla aikataulun mukaan. Viikonloppuvarauksilla ja yksityistilaisuuksilla on eri hinnat. Ota yhteyttä ja pyydä saatavuus sekä tarjous.",
+      "Kyllä, viikonloppuvuokrauksia voi olla saatavilla aikataulun mukaan. Viikonloppuvaraukset, yksityistilaisuudet ja erityistoiveet hinnoitellaan varauksen tyypin ja keston mukaan. Ota yhteyttä ja pyydä saatavuus sekä tarjous.",
   },
   {
     question: "Voinko peruuttaa varaukseni?",
