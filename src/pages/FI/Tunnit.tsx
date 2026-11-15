@@ -4,7 +4,7 @@ import FooterFI from "@/pages/FI/FooterFI";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import { pricing } from "@/data/classesFI";
+import { pricing, youthDiscount } from "@/data/classesFI";
 import { Link } from "react-router-dom";
 import UseinKysytyt from "@/pages/FI/UseinKysytyt";
 import {
@@ -292,7 +292,7 @@ const Tunnit = () => {
         <div className="grid w-full gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {pricing.map((plan) => (
             <div
-              key={plan.name}
+              key={`${plan.name}-${plan.price}`}
               className="
           group
           relative
@@ -358,6 +358,19 @@ const Tunnit = () => {
               </p>
             </div>
           ))}
+        </div>
+        <div className="mt-8 flex justify-center">
+          <div className="inline-flex flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-full border border-accent/40 bg-accent/10 px-8 py-4 text-center">
+            <p className="text-[1.4rem] font-semibold uppercase tracking-[0.16rem] text-accent">
+              {youthDiscount.name}
+            </p>
+            <p className="text-[2rem] font-semibold text-accent">
+              {youthDiscount.price}
+            </p>
+            <p className="text-[1.6rem] text-muted-foreground">
+              {youthDiscount.note}
+            </p>
+          </div>
         </div>
         <AppearOnScroll delay={300} className="mt-9">
           <div className="flex flex-wrap gap-4 ">

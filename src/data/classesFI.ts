@@ -73,7 +73,7 @@ export const pricing = [
   },
   {
     name: "Kertamaksu",
-    price: "22 €",
+    price: "25 €",
     note: "Yksittäinen tunti, kaikille tasoille",
   },
   {
@@ -81,33 +81,23 @@ export const pricing = [
     price: "30 €",
     note: "90 minuuttia",
   },
-
   {
     name: "Kuukausikortti",
     price: "80 €",
-    note: "Yksi viikkoryhmä (4–5 tuntia)",
+    note: "Yksi viikkoryhmä (4 tuntia, voimassa 1 kuukausi)",
   },
   {
     name: "Kuukausikortti",
     price: "150 €",
-    note: "Kaksi viikkoryhmää (8–10 tuntia)",
-  },
-  {
-    name: "Parikortti",
-    price: "150 €",
-    note: "Parille · yksi viikkoryhmä",
-  },
-  {
-    name: "Parikortti",
-    price: "290 €",
-    note: "Parille · kaksi viikkoryhmää",
-  },
-  {
-    name: "Nuorisoalennus",
-    price: "-50 %",
-    note: "Alle 23-vuotiaat opiskelijat",
+    note: "Kaksi viikkoryhmää (8 tuntia, voimassa 2 kuukautta)",
   },
 ];
+
+export const youthDiscount = {
+  name: "Nuorisoalennus",
+  price: "-50 %",
+  note: "Alle 23-vuotiaat opiskelijat",
+};
 
 export const galleryImages = [
   "/src/assets/blog-1.avif",

@@ -13,12 +13,12 @@ const FAQ = () => {
     {
       question: "What is a monthly package?",
       answer:
-        "A monthly package is a one-month enrollment for one specific weekly group course. It includes all scheduled lessons for that course during the selected month (typically 4–5 classes, depending on the calendar). The package is valid from the first to the last day of the month. It is designed for one specific group and cannot be used as flexible or private lesson hours.",
+        "The €80 monthly package includes 4 classes in one specific weekly group and is valid for 1 month. It is designed for one specific group and cannot be used as flexible or private lesson hours.",
     },
     {
       question: "Can I join more than one weekly group?",
       answer:
-        "Yes! You can enroll in two or three weekly group courses. We offer discounted rates for multiple monthly packages. Two groups typically include 8–10 lessons per month, while three groups include 12–15 lessons, depending on the month's schedule.",
+        "Yes! The €150 monthly package includes 8 classes across two weekly groups and is valid for 2 months.",
     },
     {
       question: "What happens if I miss a class?",
