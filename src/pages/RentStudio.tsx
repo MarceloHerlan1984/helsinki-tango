@@ -6,7 +6,7 @@ import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import { useState } from "react";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
-import { studioFeatures } from "@/data/rentStudio";
+import { studioFeatures, rentalHourlyRates } from "@/data/rentStudio";
 import StudioGallery from "@/components/StudioGallery";
 import { studioGallery } from "@/data/rentStudio";
 import LocationSection from "@/components/LocationSection";
@@ -34,7 +34,7 @@ const rentJsonLd = {
     addressCountry: "FI",
   },
   geo: { "@type": "GeoCoordinates", latitude: 60.1963, longitude: 24.9388 },
-  priceRange: "€10–€20 / hour",
+  priceRange: `€${rentalHourlyRates.individual}–€${rentalHourlyRates.group} / hour on weekdays; custom pricing for weekends & events`,
   areaServed: "Helsinki",
   amenityFeature: [
     { "@type": "LocationFeatureSpecification", name: "Wooden dance floor" },
@@ -348,7 +348,7 @@ function RentStudio() {
 
               <div className="mb-8">
                 <span className="font-serif text-[4.5rem] md:text-[5rem] leading-none">
-                  €20
+                  €{rentalHourlyRates.group}
                 </span>
 
                 <span className="text-[1.6rem] text-muted-foreground ml-2">
@@ -370,7 +370,7 @@ function RentStudio() {
 
               <div className="mb-8">
                 <span className="font-serif text-[4.5rem] md:text-[5rem] leading-none">
-                  €10
+                  €{rentalHourlyRates.individual}
                 </span>
 
                 <span className="text-[1.6rem] text-muted-foreground ml-2">

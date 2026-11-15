@@ -1,5 +1,7 @@
 import type { StickyFeature } from "@/components/StickyFeatureShowcase";
 
+export const rentalHourlyRates = { group: 30, individual: 20 };
+
 export const studioFeatures: StickyFeature[] = [
   {
     number: "01",
@@ -47,7 +49,7 @@ export const faqs = [
   {
     question: "How much does it cost to rent the studio?",
     answer:
-      "During weekdays, group rentals are €20 per hour. Individual training and private lessons are €10 per hour. Weekend bookings and private events have different pricing, so please contact us for a quote.",
+      `During weekdays, group rentals are €${rentalHourlyRates.group} per hour for dance classes, rehearsals, workshops and other group activities. Studio use for individual training or private tango lessons is €${rentalHourlyRates.individual} per hour on weekdays. Weekend bookings, private events and special requests are priced according to the type and duration of the booking.`,
   },
   {
     question: "How many people can the studio accommodate?",
@@ -62,7 +64,7 @@ export const faqs = [
   {
     question: "Can I use the studio for private lessons?",
     answer:
-      "Yes. Individual training and private lessons can be booked during the available rental hours. The rate for individual training is €10 per hour on weekdays.",
+      `Yes. Individual training and private lessons can be booked during the available rental hours. The rate for individual training or private tango lessons is €${rentalHourlyRates.individual} per hour on weekdays.`,
   },
   {
     question: "Can I use the studio for photography or filming?",
@@ -72,7 +74,7 @@ export const faqs = [
   {
     question: "Can I rent the studio on weekends?",
     answer:
-      "Yes, weekend rentals may be available depending on our schedule. Weekend bookings and private events have different pricing, so please contact us to request availability and a quote.",
+      "Yes, weekend rentals may be available depending on our schedule. Weekend bookings, private events and special requests are priced according to the type and duration of the booking. Please contact us to request availability and a quote.",
   },
   {
     question: "Can I cancel my booking?",

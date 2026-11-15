@@ -1,6 +1,15 @@
 import { test, expect } from "@playwright/test";
 import { pricing, youthDiscount } from "../src/data/classes";
 import { pricing as pricingFI, youthDiscount as youthDiscountFI } from "../src/data/classesFI";
+import { rentalHourlyRates } from "../src/data/rentStudio";
+
+test("weekday group studio rental costs €30 per hour", () => {
+  expect(rentalHourlyRates.group).toBe(30);
+});
+
+test("weekday individual and private studio rental costs €20 per hour", () => {
+  expect(rentalHourlyRates.individual).toBe(20);
+});
 
 test("try-out lesson costs €15 for new students", () => {
   expect(pricing[0]).toEqual({

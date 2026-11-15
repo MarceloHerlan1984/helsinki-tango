@@ -5,6 +5,7 @@ import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
 import { studioFeatures } from "@/data/rentStudioFI";
+import { rentalHourlyRates } from "@/data/rentStudio";
 import StudioGallery from "@/components/StudioGallery";
 import { studioGallery } from "@/data/rentStudioFI";
 import { faqs } from "@/data/rentStudioFI";
@@ -36,7 +37,7 @@ const rentFiJsonLd = {
     latitude: 60.1963,
     longitude: 24.9388,
   },
-  priceRange: "€10–€20 / hour",
+  priceRange: `${rentalHourlyRates.individual}–${rentalHourlyRates.group} € / tunti arkisin; viikonloput ja tapahtumat hinnoitellaan tapauskohtaisesti`,
   areaServed: "Helsinki",
   amenityFeature: [
     {
@@ -326,7 +327,7 @@ function StudionVuokraus() {
 
             <div className="mb-8">
               <span className="font-serif text-[4.5rem] md:text-[5rem] leading-none">
-                €20
+                €{rentalHourlyRates.group}
               </span>
 
               <span className="text-[1.6rem] text-muted-foreground ml-2">
@@ -335,7 +336,7 @@ function StudionVuokraus() {
             </div>
 
             <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
-              Arkisin tanssitunneille, harjoituksiin, workshopeihin ja muuhun
+              Studion vuokraus arkisin tanssitunneille, harjoituksiin, työpajoihin ja muuhun
               ryhmätoimintaan.
             </p>
           </div>
@@ -348,7 +349,7 @@ function StudionVuokraus() {
 
             <div className="mb-8">
               <span className="font-serif text-[4.5rem] md:text-[5rem] leading-none">
-                €10
+                €{rentalHourlyRates.individual}
               </span>
 
               <span className="text-[1.6rem] text-muted-foreground ml-2">
@@ -357,7 +358,7 @@ function StudionVuokraus() {
             </div>
 
             <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
-              Arkisin yksilöharjoitteluun tai yksityiseen tangotuntiin.
+              Studion käyttö arkisin yksilöharjoitteluun tai tangon yksityistunneille.
             </p>
           </div>
 
@@ -378,7 +379,7 @@ function StudionVuokraus() {
             </div>
 
             <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
-              Viikonloppuvaraukset, yksityistilaisuudet ja erikoistoiveet
+              Viikonloppuvaraukset, yksityistilaisuudet ja erityistoiveet
               hinnoitellaan varauksen tyypin ja keston mukaan.
             </p>
           </div>

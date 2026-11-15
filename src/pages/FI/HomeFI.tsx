@@ -17,6 +17,7 @@ import image from "/og-image.jpg";
 import FooterFI from "./FooterFI";
 import Img from "@/components/Img";
 import LazyVideo from "@/components/LazyVideo";
+import { rentalHourlyRates } from "@/data/rentStudio";
 
 
 const homeJsonLd = [
@@ -63,7 +64,7 @@ const homeJsonLd = [
       addressCountry: "FI",
     },
     areaServed: "Helsinki",
-    priceRange: "€10–€20/hour",
+    priceRange: `${rentalHourlyRates.individual}–${rentalHourlyRates.group} € / tunti arkisin; viikonloput ja tapahtumat hinnoitellaan tapauskohtaisesti`,
   },
   {
     "@context": "https://schema.org",

@@ -27,6 +27,7 @@ const navLinks = [
   { to: "/fi/neotango", label: "Neotango" },
   { to: "/fi/tango-barre", label: "Tango Barre" },
   { to: "/fi/palvelut", label: "Lisää palveluita" },
+  { to: "/fi/studion-vuokraus", label: "Vuokraa studio" },
   { to: "/fi/yhteystiedot", label: "Yhteystiedot" },
 ];
 
