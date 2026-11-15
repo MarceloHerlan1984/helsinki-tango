@@ -13,7 +13,7 @@ const UseinKysytyt = () => {
     {
       question: "Mikä on kuukausikortti?",
       answer:
-        "Kuukausikortti on yhden kuukauden ilmoittautuminen tietylle viikoittain kokoontuvalle ryhmälle. Se sisältää kaikki valitun kuukauden aikana kyseisen kurssin aikataulun mukaiset tunnit (yleensä 4–5 tuntia kuukauden kalenterista riippuen). Kuukausikortti on voimassa kuukauden ensimmäisestä viimeiseen päivään. Se on tarkoitettu yhdelle tietylle ryhmälle, eikä sitä voi käyttää joustavasti muiden tuntien tai yksityistuntien korvaamiseen.",
+        "80 euron kuukausikortti sisältää 4 tuntia yhdessä tietyssä viikkoryhmässä ja on voimassa 1 kuukauden. Se on tarkoitettu yhdelle tietylle ryhmälle, eikä sitä voi käyttää joustavasti muiden tuntien tai yksityistuntien korvaamiseen.",
     },
     {
       question:

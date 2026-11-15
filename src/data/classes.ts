@@ -73,7 +73,7 @@ export const pricing = [
   },
   {
     name: "Single Class",
-    price: "€22",
+    price: "€25",
     note: "Drop-in, all levels",
   },
   {
@@ -81,33 +81,23 @@ export const pricing = [
     price: "€30",
     note: "90 minutes",
   },
-
   {
     name: "Monthly Package",
     price: "€80",
-    note: "1 weekly group (4–5 classes)",
+    note: "1 weekly group (4 classes, valid 1 month)",
   },
   {
     name: "Monthly Package",
     price: "€150",
-    note: "2 weekly groups (8–10 classes)",
-  },
-  {
-    name: "Couple Package",
-    price: "€150",
-    note: "Per couple · 1 weekly group",
-  },
-  {
-    name: "Couple Package",
-    price: "€290",
-    note: "Per couple · 2 weekly groups",
-  },
-  {
-    name: "Youth Discount",
-    price: "-50%",
-    note: "Students under 23",
+    note: "2 weekly groups (8 classes, valid 2 months)",
   },
 ];
+
+export const youthDiscount = {
+  name: "Youth Discount",
+  price: "-50%",
+  note: "Students under 23",
+};
 
 export const galleryImages = [
   "/src/assets/blog-1.avif",

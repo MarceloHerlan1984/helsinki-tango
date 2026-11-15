@@ -1,4 +1,4 @@
-## Finnish beginner-page fixes
-- [x] Update requested Finnish metadata, heading, card labels, and links without design or numeric changes.
-- [x] Refresh sitemap from current Sanity dates and add both missing landing routes.
-- [x] Verify the Finnish pages and sitemap, then report changed files.
+## Pricing update
+- [x] Replace the English and Finnish pricing items with the five requested options.
+- [ ] Show the youth discount as a separate highlighted note below both pricing grids.
+- [ ] Align English and Finnish FAQ package details and verify the build and pricing tests.
