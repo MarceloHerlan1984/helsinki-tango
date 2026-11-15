@@ -206,44 +206,20 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/events/helsinki-neotango-festival-2026</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.tangoclubhelsinki.com/events/neotango-bootcamp-helsinki</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.tangoclubhelsinki.com/events/argentine-tango-try-out-05-11</loc>
-    <lastmod>2026-10-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.tangoclubhelsinki.com/events/tango-salon-weekend-with-rocio-de-la-torre-and-dario-cieri</loc>
-    <lastmod>2026-09-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.tangoclubhelsinki.com/events/argentine-tango-try-out-12-11</loc>
-    <lastmod>2026-10-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.tangoclubhelsinki.com/events/argentine-tango-try-out-19-11</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.tangoclubhelsinki.com/events/tango-weekend-helsinki-eduardo-bozzo-20-22-11</loc>
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tangoclubhelsinki.com/events/tango-beginners-intensive-21-22-11</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -254,20 +230,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/milongas/neolonga-helsinki-neotango-festival-2026</loc>
-    <lastmod>2026-09-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.tangoclubhelsinki.com/milongas/double-room-50-50-night-helsinki-neotango-festival-2026</loc>
-    <lastmod>2026-09-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.tangoclubhelsinki.com/milongas/milonga-traditional-elegante-2026-11-07</loc>
-    <lastmod>2026-09-23</lastmod>
+    <loc>https://www.tangoclubhelsinki.com/milongas/milonga-dj-eduardo-bozzo-tango-weekend-2026-11-21</loc>
+    <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
