@@ -16,6 +16,7 @@ import {
 } from "@/components/ui/accordion";
 import InviteFriend from "@/components/InviteFriend";
 import Img from "@/components/Img";
+import { rentalHourlyRates } from "@/data/rentStudio";
 
 const homeJsonLd = [
   {
@@ -61,7 +62,7 @@ const homeJsonLd = [
       addressCountry: "FI",
     },
     areaServed: "Helsinki",
-    priceRange: "€10–€20/hour",
+    priceRange: `€${rentalHourlyRates.individual}–€${rentalHourlyRates.group} / hour on weekdays; custom pricing for weekends & events`,
   },
   {
     "@context": "https://schema.org",
