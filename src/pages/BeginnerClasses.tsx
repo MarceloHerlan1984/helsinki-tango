@@ -4,7 +4,7 @@ import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import EditorialCard from "@/components/editorial/EditorialCard";
 import EditorialLink from "@/components/editorial/EditorialLink";
-import BeginnerEvents from "@/components/BeginnerEvents";
+import FeaturedBeginnerCourse from "@/components/FeaturedBeginnerCourse";
 
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
@@ -59,7 +59,7 @@ function BeginnerClasses() {
           workshops. No previous experience needed and no partner required.
         </p>
       </Section>
-      <BeginnerEvents />
+      <FeaturedBeginnerCourse />
       <Section>
         <h2 className={sectionTitle}>Beginner Classes & Workshops</h2>
 

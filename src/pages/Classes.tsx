@@ -17,6 +17,7 @@ import {
 import { Quote, Star } from "lucide-react";
 import CTA from "@/components/CTA";
 import Img from "@/components/Img";
+import FeaturedBeginnerCourse from "@/components/FeaturedBeginnerCourse";
 
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
@@ -107,6 +108,8 @@ const Classes = () => {
           />
         </AppearOnScroll>
       </Section>
+
+      <FeaturedBeginnerCourse />
 
       {/* Calendar */}
       {/* Weekly Schedule */}

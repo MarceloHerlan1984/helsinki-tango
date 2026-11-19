@@ -20,6 +20,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { faqs } from "@/data/events";
+import { beginnerCourse, beginnerCourseEvent } from "@/data/beginnerCourse";
 
 type EventCard = {
   id: string;
@@ -27,6 +28,7 @@ type EventCard = {
   title: string;
   description: string | null;
   date: string; // ISO
+  endDate?: string; // ISO
   time: string | null;
   location: string | null;
   image: string | null;
@@ -40,6 +42,7 @@ function fromSanity(e: SanityEvent): EventCard {
     title: e.title,
     description: e.shortDescription ?? e.description ?? null,
     date: e.startDate,
+    endDate: e.endDate,
     time: format(start, "HH:mm"),
     location: e.location ?? e.venue ?? null,
     image: e.coverImage
@@ -59,15 +62,29 @@ const Events = () => {
 
   useEffect(() => {
     (async () => {
+      const fallbackEvents =
+        new Date(beginnerCourse.endDate).getTime() >= Date.now()
+          ? [beginnerCourseEvent]
+          : [];
+
       if (sanityEnabled && sanityClient) {
         try {
           const data = await sanityClient.fetch<SanityEvent[]>(eventsQuery);
-          if (data && data.length > 0) {
-            setEvents(data.map(fromSanity));
-          }
+          const sanityEvents = (data ?? []).map(fromSanity);
+          const hasPublishedCourse = sanityEvents.some(
+            (event) => event.title === beginnerCourse.title,
+          );
+          setEvents(
+            [...sanityEvents, ...(hasPublishedCourse ? [] : fallbackEvents)].sort(
+              (a, b) => new Date(a.date).getTime() - new Date(b.date).getTime(),
+            ),
+          );
         } catch (err) {
           console.warn("Sanity fetch failed:", err);
+          setEvents(fallbackEvents);
         }
+      } else {
+        setEvents(fallbackEvents);
       }
       setLoading(false);
     })();
