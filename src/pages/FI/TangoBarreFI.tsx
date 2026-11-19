@@ -351,11 +351,11 @@ function TangoBarreFI() {
                   </p>
 
                   <h3 className="text-[2.6rem] font-semibold">
-                    Tango Barre -koreografia
+                    Naisten tekniikka
                   </h3>
 
                   <p className="text-[1.7rem] text-muted-foreground mt-2">
-                    Alkeis- / jatkotaso
+                    Alkeistaso–jatkotaso
                   </p>
                 </div>
 
@@ -384,19 +384,6 @@ function TangoBarreFI() {
                     Edistyneiden taso
                   </p>
                 </div>
-                <div>
-                  <p className="text-[1.8rem] font-medium mb-2">
-                    19:30 – 21:00
-                  </p>
-
-                  <h3 className="text-[2.6rem] font-semibold">
-                    Tango Barre -koreografia
-                  </h3>
-
-                  <p className="text-[1.7rem] text-muted-foreground mt-2">
-                    Alkeistaso
-                  </p>
-                </div>
               </div>
             </div>
           </AppearOnScroll>
@@ -410,7 +397,7 @@ function TangoBarreFI() {
               </p>
 
               <div>
-                <p className="text-[1.8rem] font-medium mb-2">14:00 – 15:30</p>
+                <p className="text-[1.8rem] font-medium mb-2">13:30 – 15:00</p>
 
                 <h3 className="text-[2.6rem] font-semibold">Tango Barre</h3>
 

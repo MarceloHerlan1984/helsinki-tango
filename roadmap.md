@@ -12,3 +12,8 @@
 - [x] Add the featured eight-week course to Classes and /beginner-classes.
 - [x] Show the course on Events while preferring the published Sanity document and hiding ended events.
 - [x] Verify course content, event filtering, tests, and preview build without publishing.
+
+## January 2027 weekly schedule
+- [ ] Replace the Classes schedule with the requested Tuesday, Thursday and Sunday sessions.
+- [ ] Link both eight-week course sessions and align schedules on related pages.
+- [ ] Verify schedule content, navigation, tests and preview build without publishing.

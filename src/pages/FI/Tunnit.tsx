@@ -4,7 +4,7 @@ import FooterFI from "@/pages/FI/FooterFI";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import { pricing, youthDiscount } from "@/data/classesFI";
+import { pricing, weeklyClasses, youthDiscount } from "@/data/classesFI";
 import { Link } from "react-router-dom";
 import UseinKysytyt from "@/pages/FI/UseinKysytyt";
 import {
@@ -129,146 +129,54 @@ const Tunnit = () => {
           erikoistapahtumissa.
         </p>
         <div className="mt-12 inline-flex rounded-full border border-border px-6 py-3 text-[1.4rem] uppercase tracking-[0.2rem] text-muted-foreground">
-          Syyskausi · 1.9.–13.12.2026
+          Talvikausi · Alkaen tammikuusta 2027
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 w-full mt-10">
-          {/* Tuesday */}
-          <div className="rounded-[2rem] border border-border p-10 bg-card">
-            <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
-              Tiistai
-            </h3>
+          {["Tiistai", "Torstai", "Sunnuntai"].map((weekday) => (
+            <div
+              key={weekday}
+              className="rounded-[2rem] border border-border p-10 bg-card"
+            >
+              <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
+                {weekday}
+              </h3>
 
-            <div className="space-y-6">
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  klo 16.00–17.00
-                </p>
+              <div className="space-y-6">
+                {weeklyClasses
+                  .filter((danceClass) => danceClass.weekday === weekday)
+                  .map((danceClass) => {
+                    const details = (
+                      <>
+                        <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
+                          {danceClass.time}
+                        </p>
+                        <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
+                          {danceClass.title}
+                        </h4>
+                        <p className="mt-2 text-[1.4rem] text-muted-foreground">
+                          {danceClass.level}
+                        </p>
+                      </>
+                    );
 
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Naisten tekniikka
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Alkeistaso–jatkotaso
-                </p>
-              </div>
-
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  klo 17.00–18.00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Barre
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Alkeistaso
-                </p>
-              </div>
-
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  klo 18.00–19.30
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Barre -koreografia
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Edistyneet
-                </p>
+                    return (
+                      <div
+                        key={danceClass.id}
+                        className="border-t border-border pt-5"
+                      >
+                        {danceClass.href ? (
+                          <Link to={danceClass.href} className="block">
+                            {details}
+                          </Link>
+                        ) : (
+                          details
+                        )}
+                      </div>
+                    );
+                  })}
               </div>
             </div>
-          </div>
-
-          {/* Thursday */}
-          <div className="rounded-[2rem] border border-border p-10 bg-card">
-            <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
-              Torstai
-            </h3>
-
-            <div className="space-y-6">
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  klo 18.00–19.00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Argentino
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Alkeistaso
-                </p>
-              </div>
-
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  klo 19.00–20.00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Neotango
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Jatkotaso
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Sunday */}
-          <div className="rounded-[2rem] border border-border p-10 bg-card">
-            <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
-              Sunnuntai
-            </h3>
-
-            <div className="space-y-6">
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  klo 14.00–15.30
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Barre
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Edistyneet
-                </p>
-              </div>
-
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  klo 16.00–17.00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Neotango{" "}
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Alkeistaso
-                </p>
-              </div>
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  klo 17.00–18.00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Argentino
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Keskitaso–edistyneet
-                </p>
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
       </Section>
       <Section>

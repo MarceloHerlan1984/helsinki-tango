@@ -343,11 +343,11 @@ function TangoBarre() {
                   </p>
 
                   <h3 className="text-[2.6rem] font-semibold">
-                    Tango Barre Choreo
+                    Women Technique
                   </h3>
 
                   <p className="text-[1.7rem] text-muted-foreground mt-2">
-                    Beginner / Intermediate
+                    Beg/Int level
                   </p>
                 </div>
 
@@ -376,19 +376,6 @@ function TangoBarre() {
                     Advanced Level
                   </p>
                 </div>
-                <div>
-                  <p className="text-[1.8rem] font-medium mb-2">
-                    19:30 – 21:00
-                  </p>
-
-                  <h3 className="text-[2.6rem] font-semibold">
-                    Tango Barre Choreography
-                  </h3>
-
-                  <p className="text-[1.7rem] text-muted-foreground mt-2">
-                    Beginner Level
-                  </p>
-                </div>
               </div>
             </div>
           </AppearOnScroll>
@@ -402,7 +389,7 @@ function TangoBarre() {
               </p>
 
               <div>
-                <p className="text-[1.8rem] font-medium mb-2">14:00 – 15:30</p>
+                <p className="text-[1.8rem] font-medium mb-2">13:30 – 15:00</p>
 
                 <h3 className="text-[2.6rem] font-semibold">Tango Barre</h3>
 

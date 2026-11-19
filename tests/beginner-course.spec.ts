@@ -1,5 +1,7 @@
 import { test, expect } from "@playwright/test";
 import { beginnerCourse } from "../src/data/beginnerCourse";
+import { weeklyClasses } from "../src/data/classes";
+import { weeklyClasses as weeklyClassesFI } from "../src/data/classesFI";
 
 test("the featured beginner course has eight weekly 60-minute classes and no prerequisites", () => {
   expect(beginnerCourse.title).toBe("Tango Beginners Course – 8 weeks");
@@ -51,5 +53,81 @@ test("registration and location use the supplied contact details", () => {
   expect(beginnerCourse.registrationEmail).toBe("tangoclubhelsinki@gmail.com");
   expect(beginnerCourse.location).toBe(
     "Kuortaneenkatu 13, 2nd floor, 00520 Helsinki",
+  );
+});
+
+const scheduleFor = (weekday: string) =>
+  weeklyClasses
+    .filter((danceClass) => danceClass.weekday === weekday)
+    .map(({ title, time, level }) => ({ title, time, level }));
+
+test("the January Tuesday schedule has technique and both Tango Barre sessions", () => {
+  expect(scheduleFor("Tuesday")).toEqual([
+    { title: "Women Technique", time: "16:00–17:00", level: "Beg/Int level" },
+    { title: "Tango Barre", time: "17:00–18:00", level: "Beginner level" },
+    {
+      title: "Tango Barre Choreography",
+      time: "18:00–19:30",
+      level: "Advanced level",
+    },
+  ]);
+});
+
+test("the January Thursday schedule includes the eight-week course and improvers Neotango", () => {
+  expect(scheduleFor("Thursday")).toEqual([
+    {
+      title: "Tango Argentino Beginners – 8-week course",
+      time: "18:00–19:00",
+      level: "Starts 7 January 2027",
+    },
+    { title: "Neotango", time: "19:00–20:00", level: "Improvers" },
+  ]);
+});
+
+test("the January Sunday schedule has advanced Barre at 13:30 and the second course group", () => {
+  expect(scheduleFor("Sunday")).toEqual([
+    { title: "Tango Barre", time: "13:30–15:00", level: "Advanced" },
+    {
+      title: "Tango Argentino Beginners – 8-week course",
+      time: "15:00–16:00",
+      level: "Starts 10 January 2027",
+    },
+    { title: "Neotango", time: "16:00–17:00", level: "Beginner" },
+    { title: "Tango Argentino", time: "17:00–18:00", level: "Int/Adv" },
+  ]);
+});
+
+test("both weekly course slots link to the beginner course details", () => {
+  const courseSlots = weeklyClasses.filter((danceClass) =>
+    danceClass.title.includes("8-week course"),
+  );
+  expect(courseSlots).toHaveLength(2);
+  expect(courseSlots.map((danceClass) => danceClass.href)).toEqual([
+    "/beginner-classes",
+    "/beginner-classes",
+  ]);
+});
+
+test("the Finnish schedule mirrors the new course slots and Sunday Barre time", () => {
+  expect(
+    weeklyClassesFI
+      .filter((danceClass) => danceClass.href)
+      .map(({ weekday, time, level, href }) => ({ weekday, time, level, href })),
+  ).toEqual([
+    {
+      weekday: "Torstai",
+      time: "klo 18.00–19.00",
+      level: "Alkaa 7.1.2027",
+      href: "/beginner-classes",
+    },
+    {
+      weekday: "Sunnuntai",
+      time: "klo 15.00–16.00",
+      level: "Alkaa 10.1.2027",
+      href: "/beginner-classes",
+    },
+  ]);
+  expect(weeklyClassesFI.find((danceClass) => danceClass.id === "c6")?.time).toBe(
+    "klo 13.30–15.00",
   );
 });

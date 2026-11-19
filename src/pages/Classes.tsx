@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
-import { pricing, youthDiscount } from "@/data/classes";
+import { pricing, weeklyClasses, youthDiscount } from "@/data/classes";
 import { Link } from "react-router-dom";
 import FAQ from "./FAQ";
 import {
@@ -131,146 +131,54 @@ const Classes = () => {
           and special events.
         </p>
         <div className="mt-12 inline-flex rounded-full border border-border px-6 py-3 text-[1.4rem] uppercase tracking-[0.2rem] text-muted-foreground">
-          Autumn Season · September 1 – December 13, 2026
+          Winter Season · From January 2027
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 w-full mt-10">
-          {/* Tuesday */}
-          <div className="rounded-[2rem] border border-border p-10 bg-card">
-            <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
-              Tuesday
-            </h3>
+          {["Tuesday", "Thursday", "Sunday"].map((weekday) => (
+            <div
+              key={weekday}
+              className="rounded-[2rem] border border-border p-10 bg-card"
+            >
+              <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
+                {weekday}
+              </h3>
 
-            <div className="space-y-6">
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  16:00 – 17:00
-                </p>
+              <div className="space-y-6">
+                {weeklyClasses
+                  .filter((danceClass) => danceClass.weekday === weekday)
+                  .map((danceClass) => {
+                    const details = (
+                      <>
+                        <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
+                          {danceClass.time}
+                        </p>
+                        <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
+                          {danceClass.title}
+                        </h4>
+                        <p className="mt-2 text-[1.4rem] text-muted-foreground">
+                          {danceClass.level}
+                        </p>
+                      </>
+                    );
 
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Women Technique
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Beg/Int level
-                </p>
-              </div>
-
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  17:00 – 18:00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Barre
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Beginner level
-                </p>
-              </div>
-
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  18:00 – 19:30
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Barre Choreography
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Advance level
-                </p>
+                    return (
+                      <div
+                        key={danceClass.id}
+                        className="border-t border-border pt-5"
+                      >
+                        {danceClass.href ? (
+                          <Link to={danceClass.href} className="block">
+                            {details}
+                          </Link>
+                        ) : (
+                          details
+                        )}
+                      </div>
+                    );
+                  })}
               </div>
             </div>
-          </div>
-
-          {/* Thursday */}
-          <div className="rounded-[2rem] border border-border p-10 bg-card">
-            <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
-              Thursday
-            </h3>
-
-            <div className="space-y-6">
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  18:00 – 19:00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Argentino
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Beginners
-                </p>
-              </div>
-
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  19:00 – 20:00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Neotango
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Improvers
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Sunday */}
-          <div className="rounded-[2rem] border border-border p-10 bg-card">
-            <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
-              Sunday
-            </h3>
-
-            <div className="space-y-6">
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  14:00 – 15:30
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Barre
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Advance
-                </p>
-              </div>
-
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  16:00 – 17:00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Neotango{" "}
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Begginer
-                </p>
-              </div>
-              <div className="border-t border-border pt-5">
-                <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                  17:00 – 18:00
-                </p>
-
-                <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                  Tango Argentino
-                </h4>
-
-                <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                  Int/adv
-                </p>
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
       </Section>
       <Section>
