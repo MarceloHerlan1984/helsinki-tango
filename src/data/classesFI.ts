@@ -7,6 +7,7 @@ export type DanceClass = {
   level: string;
   image: string;
   href?: string;
+  note?: string;
 };
 
 const classLocation = "Kuortaneenkatu 13, 2. krs, 00520 Helsinki";
@@ -45,7 +46,8 @@ export const weeklyClasses: DanceClass[] = [
     weekday: "Torstai",
     time: "klo 18.00–19.00",
     location: classLocation,
-    level: "Alkaa 7.1.2027",
+    level: "Alkeistaso",
+    note: "Alkaa 7.1.2027",
     image: "/classes/g10.jpg",
     href: "/beginner-classes",
   },
@@ -73,7 +75,8 @@ export const weeklyClasses: DanceClass[] = [
     weekday: "Sunnuntai",
     time: "klo 15.00–16.00",
     location: classLocation,
-    level: "Alkaa 10.1.2027",
+    level: "Alkeistaso",
+    note: "Alkaa 10.1.2027",
     image: "/classes/g10.jpg",
     href: "/beginner-classes",
   },

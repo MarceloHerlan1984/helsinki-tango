@@ -156,6 +156,11 @@ const Tunnit = () => {
                         <p className="mt-2 text-[1.4rem] text-muted-foreground">
                           {danceClass.level}
                         </p>
+                        {danceClass.note ? (
+                          <p className="mt-1 text-[1.4rem] font-medium text-accent">
+                            {danceClass.note}
+                          </p>
+                        ) : null}
                       </>
                     );
 

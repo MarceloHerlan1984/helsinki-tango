@@ -14,6 +14,6 @@
 - [x] Verify course content, event filtering, tests, and preview build without publishing.
 
 ## January 2027 weekly schedule
-- [ ] Replace the Classes schedule with the requested Tuesday, Thursday and Sunday sessions.
-- [ ] Link both eight-week course sessions and align schedules on related pages.
-- [ ] Verify schedule content, navigation, tests and preview build without publishing.
+- [x] Replace the Classes schedule with the requested Tuesday, Thursday and Sunday sessions.
+- [x] Link both eight-week course sessions and align schedules on related pages.
+- [x] Verify schedule content, navigation, tests and preview build without publishing.

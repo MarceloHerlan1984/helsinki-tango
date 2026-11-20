@@ -76,9 +76,9 @@ test("the January Tuesday schedule has technique and both Tango Barre sessions",
 test("the January Thursday schedule includes the eight-week course and improvers Neotango", () => {
   expect(scheduleFor("Thursday")).toEqual([
     {
-      title: "Tango Argentino Beginners – 8-week course",
+      title: "Tango Beginners Course (8 weeks)",
       time: "18:00–19:00",
-      level: "Starts 7 January 2027",
+      level: "Beginners",
     },
     { title: "Neotango", time: "19:00–20:00", level: "Improvers" },
   ]);
@@ -88,9 +88,9 @@ test("the January Sunday schedule has advanced Barre at 13:30 and the second cou
   expect(scheduleFor("Sunday")).toEqual([
     { title: "Tango Barre", time: "13:30–15:00", level: "Advanced" },
     {
-      title: "Tango Argentino Beginners – 8-week course",
+      title: "Tango Beginners Course (8 weeks)",
       time: "15:00–16:00",
-      level: "Starts 10 January 2027",
+      level: "Beginners",
     },
     { title: "Neotango", time: "16:00–17:00", level: "Beginner" },
     { title: "Tango Argentino", time: "17:00–18:00", level: "Int/Adv" },
@@ -99,12 +99,29 @@ test("the January Sunday schedule has advanced Barre at 13:30 and the second cou
 
 test("both weekly course slots link to the beginner course details", () => {
   const courseSlots = weeklyClasses.filter((danceClass) =>
-    danceClass.title.includes("8-week course"),
+    danceClass.title.includes("Tango Beginners Course"),
   );
   expect(courseSlots).toHaveLength(2);
-  expect(courseSlots.map((danceClass) => danceClass.href)).toEqual([
-    "/beginner-classes",
-    "/beginner-classes",
+  expect(
+    courseSlots.map(({ time, level, note, href }) => ({
+      time,
+      level,
+      note,
+      href,
+    })),
+  ).toEqual([
+    {
+      time: "18:00–19:00",
+      level: "Beginners",
+      note: "Starts 7 January 2027",
+      href: "/beginner-classes",
+    },
+    {
+      time: "15:00–16:00",
+      level: "Beginners",
+      note: "Starts 10 January 2027",
+      href: "/beginner-classes",
+    },
   ]);
 });
 
@@ -112,18 +129,26 @@ test("the Finnish schedule mirrors the new course slots and Sunday Barre time", 
   expect(
     weeklyClassesFI
       .filter((danceClass) => danceClass.href)
-      .map(({ weekday, time, level, href }) => ({ weekday, time, level, href })),
+      .map(({ weekday, time, level, note, href }) => ({
+        weekday,
+        time,
+        level,
+        note,
+        href,
+      })),
   ).toEqual([
     {
       weekday: "Torstai",
       time: "klo 18.00–19.00",
-      level: "Alkaa 7.1.2027",
+      level: "Alkeistaso",
+      note: "Alkaa 7.1.2027",
       href: "/beginner-classes",
     },
     {
       weekday: "Sunnuntai",
       time: "klo 15.00–16.00",
-      level: "Alkaa 10.1.2027",
+      level: "Alkeistaso",
+      note: "Alkaa 10.1.2027",
       href: "/beginner-classes",
     },
   ]);

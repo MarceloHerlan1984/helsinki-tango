@@ -7,6 +7,7 @@ export type DanceClass = {
   level: string;
   image: string;
   href?: string;
+  note?: string;
 };
 
 const classLocation = "Kuortaneenkatu 13, 2nd floor, 00520 Helsinki";
@@ -41,11 +42,12 @@ export const weeklyClasses: DanceClass[] = [
   },
   {
     id: "c4",
-    title: "Tango Argentino Beginners – 8-week course",
+    title: "Tango Beginners Course (8 weeks)",
     weekday: "Thursday",
     time: "18:00–19:00",
     location: classLocation,
-    level: "Starts 7 January 2027",
+    level: "Beginners",
+    note: "Starts 7 January 2027",
     image: "/classes/g10.jpg",
     href: "/beginner-classes",
   },
@@ -69,11 +71,12 @@ export const weeklyClasses: DanceClass[] = [
   },
   {
     id: "c7",
-    title: "Tango Argentino Beginners – 8-week course",
+    title: "Tango Beginners Course (8 weeks)",
     weekday: "Sunday",
     time: "15:00–16:00",
     location: classLocation,
-    level: "Starts 10 January 2027",
+    level: "Beginners",
+    note: "Starts 10 January 2027",
     image: "/classes/g10.jpg",
     href: "/beginner-classes",
   },
