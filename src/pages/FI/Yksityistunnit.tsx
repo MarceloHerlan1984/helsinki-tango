@@ -13,7 +13,7 @@ function Yksityistunnit() {
     <div className="min-h-screen bg-background">
       <HeaderFI />
       <SEO
-        title="Argentiinalaisen tangon yksityistunnit Helsingissä | Tango Club Helsinki"
+        title="Argentiinalaisen tangon yksityistunnit Helsingissä"
         description="Argentiinalaisen tangon yksityistunnit Helsingissä myös aloittelijoille. Henkilökohtaista ohjausta kokeneilta kansainvälisiltä tanssinopettajilta."
         path="/fi/yksityistunnit"
       />

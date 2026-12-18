@@ -38,7 +38,7 @@ function Alkeiskurssit() {
   return (
     <>
       <SEO
-        title="Argentiinalainen tango kurssi Helsinki – alkeiskurssit ja intensiivit"
+        title="Argentiinalainen tango kurssi Helsinki – alkeiskurssit"
         description="Argentiinalaisen tangon alkeiskurssit, tutustumistunnit ja intensiivit Helsingissä. Tulevat päivämäärät ja ilmoittautuminen. Ei paria eikä kokemusta tarvita."
         path="/fi/alkeiskurssit"
         jsonLd={alkeistunnitJsonLd}
