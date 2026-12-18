@@ -1,4 +1,4 @@
-// Single source of truth for private lesson prices (private lessons for two people, 60 min each,
+// Single source of truth for private lesson prices (one or two people, same price, 60 min each,
 // studio rental included). Used by both language versions, FAQs and structured data.
 export const privateLessonSingle = 90;
 
@@ -14,13 +14,13 @@ const perLesson = (p: { lessons: number; price: number }) =>
 export const privateLessonsEN = {
   heading: "Private Tango Lesson Prices in Helsinki",
   intro:
-    "Private lessons for two people, 60 minutes each, studio rental included.",
+    "Private lessons for one or two people, same price. 60 minutes each, studio rental included.",
   singleLabel: "Single lesson",
   packageLabel: (n: number) => `${n} lessons`,
   perLesson: (p: { lessons: number; price: number }) =>
     `€${perLesson(p)} per lesson`,
   valid: (m: number) => `Valid for ${m} months`,
-  singleNote: "60 minutes, for two people",
+  singleNote: "60 minutes, for one or two people",
   cta: "Book a Private Lesson",
   ctaTitle: "Book a Private Tango Lesson",
   ctaDescription:
@@ -29,7 +29,7 @@ export const privateLessonsEN = {
   faqs: [
     {
       question: "How much do private tango lessons cost in Helsinki?",
-      answer: `A single private lesson for two people costs €${privateLessonSingle} for 60 minutes, studio rental included. Packages: ${privateLessonPackages
+      answer: `A single private lesson costs €${privateLessonSingle} for 60 minutes, studio rental included. The price is the same for one or two people. Packages: ${privateLessonPackages
         .map((p) => `${p.lessons} lessons €${p.price}`)
         .join(", ")}.`,
     },
@@ -64,13 +64,13 @@ export const privateLessonsEN = {
 export const privateLessonsFI = {
   heading: "Tangon yksityistuntien hinnat Helsingissä",
   intro:
-    "Yksityistunnit kahdelle hengelle, 60 minuuttia per tunti, studion vuokra sisältyy hintaan.",
+    "Yksityistunnit yhdelle tai kahdelle, sama hinta. 60 minuuttia per tunti, studion vuokra sisältyy hintaan.",
   singleLabel: "Yksittäinen tunti",
   packageLabel: (n: number) => `${n} tuntia`,
   perLesson: (p: { lessons: number; price: number }) =>
     `${perLesson(p)} € / tunti`,
   valid: (m: number) => `Voimassa ${m} kuukautta`,
-  singleNote: "60 minuuttia, kahdelle hengelle",
+  singleNote: "60 minuuttia, yhdelle tai kahdelle",
   cta: "Varaa yksityistunti",
   ctaTitle: "Varaa tangon yksityistunti",
   ctaDescription:
@@ -79,7 +79,7 @@ export const privateLessonsFI = {
   faqs: [
     {
       question: "Paljonko tangon yksityistunnit maksavat Helsingissä?",
-      answer: `Yksittäinen yksityistunti kahdelle hengelle maksaa ${privateLessonSingle} € / 60 minuuttia, studion vuokra sisältyy hintaan. Paketit: ${privateLessonPackages
+      answer: `Yksittäinen yksityistunti maksaa ${privateLessonSingle} € / 60 minuuttia, studion vuokra sisältyy hintaan. Hinta on sama yhdelle tai kahdelle. Paketit: ${privateLessonPackages
         .map((p) => `${p.lessons} tuntia ${p.price} €`)
         .join(", ")}.`,
     },
