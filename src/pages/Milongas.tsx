@@ -81,8 +81,8 @@ const Milongas = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Traditional Milongas in Helsinki | Tango Club Helsinki"
-        description="Discover traditional milongas in Helsinki with Argentine tango, guest DJs, welcoming dancers and unforgettable social dancing at Tango Club Helsinki."
+        title="Milongas in Helsinki – Argentine Tango Social Nights"
+        description="Upcoming milongas in Helsinki: traditional Argentine tango nights with guest DJs at Tango Club Helsinki, Kuortaneenkatu 13. See dates and entry prices."
         path="/milongas"
       />
       <Header />

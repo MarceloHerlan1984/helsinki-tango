@@ -13,7 +13,7 @@ function PrivateTangoLessons() {
     <div className="min-h-screen bg-background">
       <Header />
       <SEO
-        title="Private Argentine Tango Lessons in Helsinki | Tango Club Helsinki"
+        title="Private Tango Lessons in Helsinki | Tango Club Helsinki"
         description="Private Argentine Tango lessons in Helsinki for beginners and advanced dancers. Personalised one-to-one coaching with experienced international teachers."
         path="/private-tango-lesson"
       />

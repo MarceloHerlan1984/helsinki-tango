@@ -93,8 +93,8 @@ const Events = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Tango Events, Workshops & Milongas in Helsinki"
-        description="Discover Argentine tango events, traditional milongas, neotango nights, workshops and international tango festivals in Helsinki."
+        title="Tango Events in Helsinki – Workshops, Milongas & Festivals"
+        description="Upcoming tango events in Helsinki: workshops, milongas, neotango nights and international festivals. See dates, programme and tickets."
         path="/events"
       />
       <Header />
