@@ -73,8 +73,8 @@ const Classes = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Argentine Tango Classes in Helsinki — Tango Club Helsinki"
-        description="Argentine tango classes for beginners and advanced dancers in Helsinki. Weekly classes in tango, milonga, vals and neotango. Try your first class today."
+        title="Tango Classes Helsinki – Beginners Course from 7 Jan"
+        description="Learn Argentine tango in Helsinki. 8-week beginners course starts 7 and 10 Jan 2027, no partner needed. Try a first class for €15."
         path="/classes"
         jsonLd={classesJsonLd}
       />

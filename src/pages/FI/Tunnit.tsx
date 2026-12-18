@@ -72,8 +72,8 @@ const Tunnit = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Tangokurssi Helsingissä – argentiinalaisen tangon tunnit"
-        description="Etsitkö tangokurssia Helsingissä? Viikoittaiset argentiinalaisen tangon tunnit aloittelijoille ja edistyneille: tango, vals, milonga ja neotango. Hinnat ja ilmoittautuminen."
+        title="Tangokurssi Helsinki – alkeiskurssi alkaa 7.1."
+        description="Argentiinalaisen tangon alkeiskurssi alkaa 7.1. ja 10.1.2027. 8 viikkoa, paria ei tarvita. Kokeiletunti 15 €. Varaa paikkasi!"
         path="/fi/tunnit"
         jsonLd={classesJsonLd}
       />

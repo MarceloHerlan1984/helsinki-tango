@@ -82,8 +82,8 @@ function RentStudio() {
   return (
     <>
       <SEO
-        title="Dance Studio Hire Helsinki – 84 m², from €20/h"
-        description="Rent an 84 m² dance studio in Pasila, Helsinki: wooden floor, mirrors, LED lighting. From €20/h on weekdays. Classes, rehearsals, filming. Request a booking."
+        title={`Dance Studio Hire Helsinki – 84 m², from €${rentalHourlyRates.individual}/h`}
+        description={`Rent an 84 m² dance studio in Pasila, Helsinki: wooden floor, mirrors, LED lighting. From €${rentalHourlyRates.individual}/h on weekdays. Classes, rehearsals, filming. Request a booking.`}
         path="/rent"
         jsonLd={[rentJsonLd, faqPageJsonLd]}
       />
