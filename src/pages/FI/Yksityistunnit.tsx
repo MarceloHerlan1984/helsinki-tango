@@ -7,6 +7,8 @@ import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import { Link } from "react-router-dom";
 import Img from "@/components/Img";
+import PrivateLessonPricing from "@/components/PrivateLessonPricing";
+import { privateLessonsEN, privateLessonsFI, privateLessonsFaqJsonLd } from "@/data/privateLessons";
 
 function Yksityistunnit() {
   return (
@@ -16,6 +18,7 @@ function Yksityistunnit() {
         title="Argentiinalaisen tangon yksityistunnit Helsingissä"
         description="Argentiinalaisen tangon yksityistunnit Helsingissä myös aloittelijoille. Henkilökohtaista ohjausta kokeneilta kansainvälisiltä tanssinopettajilta."
         path="/fi/yksityistunnit"
+        jsonLd={privateLessonsFaqJsonLd(privateLessonsFI.faqs)}
       />
       <Section className="pt-20 md:pt-32 pb-16">
         <AppearOnScroll>
@@ -56,6 +59,7 @@ function Yksityistunnit() {
           </div>
         </AppearOnScroll>
       </Section>
+      <PrivateLessonPricing lang="fi" />
       <Section className="pb-16">
         <AppearOnScroll>
           <div className="overflow-hidden rounded-[36px]">

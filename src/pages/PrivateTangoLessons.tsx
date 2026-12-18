@@ -7,6 +7,8 @@ import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import { Link } from "react-router-dom";
 import Img from "@/components/Img";
+import PrivateLessonPricing from "@/components/PrivateLessonPricing";
+import { privateLessonsEN, privateLessonsFI, privateLessonsFaqJsonLd } from "@/data/privateLessons";
 
 function PrivateTangoLessons() {
   return (
@@ -16,6 +18,7 @@ function PrivateTangoLessons() {
         title="Private Tango Lessons in Helsinki | Tango Club Helsinki"
         description="Private Argentine Tango lessons in Helsinki for beginners and advanced dancers. Personalised one-to-one coaching with experienced international teachers."
         path="/private-tango-lesson"
+        jsonLd={privateLessonsFaqJsonLd(privateLessonsEN.faqs)}
       />
       <Section className="pt-20 md:pt-32 pb-16">
         <AppearOnScroll>
@@ -57,6 +60,7 @@ function PrivateTangoLessons() {
           </div>
         </AppearOnScroll>
       </Section>
+      <PrivateLessonPricing lang="en" />
       <Section className="pb-16">
         <AppearOnScroll>
           <div className="overflow-hidden rounded-[36px]">
