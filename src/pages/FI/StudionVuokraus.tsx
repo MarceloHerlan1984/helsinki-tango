@@ -76,8 +76,8 @@ function StudionVuokraus() {
   return (
     <>
       <SEO
-        title="Tanssisali vuokralle Helsinki, Pasila – alk. 20 €/h"
-        description="Vuokraa 84 m² tanssisali Pasilassa: puulattia, peilit ja LED-valot. Arkisin alk. 20 €/h. Tunnit, harjoitukset, kuvaukset. Pyydä varaus!"
+        title={`Tanssisali vuokralle Helsinki, Pasila – alk. ${rentalHourlyRates.individual} €/h`}
+        description={`Vuokraa 84 m² tanssisali Pasilassa: puulattia, peilit ja LED-valot. Arkisin alk. ${rentalHourlyRates.individual} €/h. Tunnit, harjoitukset, kuvaukset. Pyydä varaus!`}
         path="/fi/studion-vuokraus"
         jsonLd={[rentFiJsonLd, faqPageJsonLd]}
       />

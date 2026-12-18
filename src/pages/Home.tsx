@@ -101,7 +101,7 @@ const Home = () => {
 
                 <AppearOnScroll delay={100}>
                   <h1 className="text-[4.4rem] md:text-[7rem] lg:text-[8.5rem] font-semibold leading-[1.05] tracking-[-0.02em] mb-10">
-                    Tango Argentino In Helsinki
+                    Argentine Tango in Helsinki
                   </h1>
                 </AppearOnScroll>
 
