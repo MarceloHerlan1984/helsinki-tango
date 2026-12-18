@@ -44,6 +44,19 @@ const rentJsonLd = {
   ],
 };
 
+const faqPageJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+};
+
 const photos = [
   "/classes/g9.jpg",
   "/classes/g17.jpg",
@@ -69,10 +82,10 @@ function RentStudio() {
   return (
     <>
       <SEO
-        title="Dance Studio For Rent Helsinki — 84m² | Tango Club Helsinki"
-        description="84 m² dance studio for rent in Helsinki with wooden floor, mirrors and LED lighting. Ideal for dance classes, rehearsals, yoga, workshops and filming."
+        title="Dance Studio Hire Helsinki – 84 m², from €20/h"
+        description="Rent an 84 m² dance studio in Pasila, Helsinki: wooden floor, mirrors, LED lighting. From €20/h on weekdays. Classes, rehearsals, filming. Request a booking."
         path="/rent"
-        jsonLd={rentJsonLd}
+        jsonLd={[rentJsonLd, faqPageJsonLd]}
       />
       <Header />
       <section className="relative h-[70vh] min-h-[520px] md:h-[75vh] md:min-h-[650px] overflow-hidden w-full">
@@ -90,15 +103,15 @@ function RentStudio() {
         <div className="relative h-full max-w-7xl mx-auto px-6 md:px-8 flex items-center">
           <div className="max-w-2xl text-white pt-10 md:pt-16">
             <h1 className="font-semibold tracking-tight leading-[0.9] text-[6.15rem]    max-w-[300px] md:max-w-none">
-              Dance Studio
+              Dance Studio Hire
               <br />
-              For Rent
+              & Rental in
               <br />
               Helsinki
             </h1>
 
             <p className="mt-5 md:mt-6 text-[1.05rem] sm:text-[2.15rem] md:text-[1.6rem] text-white/90 leading-7 md:leading-[1.6] max-w-[320px] md:max-w-xl">
-              Looking for a dance studio in Helsinki? Rent our bright 84 m²
+              Looking for dance studio hire in Helsinki? Rent our bright 84 m²
               studio with a professional wooden floor, large mirrors,
               programmable LED lighting. Perfect for dance classes, workshops,
               rehearsals, yoga, pilates and private events.
@@ -127,7 +140,7 @@ function RentStudio() {
             </p>
 
             <h2 className="font-serif text-[4.5rem] md:text-[7rem] leading-[1.05] tracking-tight">
-              A flexible space
+              Flexible studio hire
               <br />
               for your work.
             </h2>
@@ -790,9 +803,14 @@ function RentStudio() {
                     {faq.question}
                   </AccordionTrigger>
 
-                  <AccordionContent className="text-[1.8rem] leading-[1.9] text-muted-foreground pb-8 w-full">
-                    {faq.answer}
-                  </AccordionContent>
+                  <div className="[&>[data-state=closed]]:hidden">
+                    <AccordionContent
+                      forceMount
+                      className="text-[1.8rem] leading-[1.9] text-muted-foreground pb-8 w-full"
+                    >
+                      {faq.answer}
+                    </AccordionContent>
+                  </div>
                 </AccordionItem>
               ))}
             </Accordion>
