@@ -80,7 +80,7 @@ const Home = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Tango Helsinki | Argentine Tango Classes, Milongas & Events"
-        description="Learn Argentine tango in Helsinki with Tango Club Helsinki. Weekly classes, milongas, workshops, private lessons and international tango events."
+        description="Learn Argentine tango in Helsinki. Weekly classes, milongas, workshops and a beginners course starting in January. Try a class for €15."
         path="/"
         jsonLd={homeJsonLd}
         image={image}

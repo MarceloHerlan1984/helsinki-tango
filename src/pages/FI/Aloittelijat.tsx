@@ -50,8 +50,8 @@ export default function () {
   return (
     <>
       <SEO
-        title="Argentiinalainen tango alkeet Helsingissä | Tango Club Helsinki"
-        description="Argentiinalaisen tangon alkeet Helsingissä: tutustumistunnit, alkeiskurssit ja viikonloppuintensiivit. Et tarvitse paria etkä kokemusta. Tunnit englanniksi."
+        title="Argentiinalainen tango alkeet Helsingissä – ei paria tarvita"
+        description="Aloita argentiinalainen tango: alkeiskurssi alkaa 7.1. ja 10.1., kokeiletunti 15 €. Ei paria eikä kokemusta. Tunnit englanniksi."
         path="/fi/aloittelijat"
         jsonLd={beginnersJsonLd}
       />

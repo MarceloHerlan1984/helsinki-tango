@@ -16,7 +16,7 @@ const TietoaMeista = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Tietoa meistä — Tango Club Helsinki | Argentiinalainen tango Helsingissä"
+        title="Tietoa meistä – Tango Club Helsinki, tangokoulu Helsingissä"
         description="Anna Noutere perusti Tango Club Helsinki -studion vuonna 2018. Tutustu argentiinalaisen tangon ja neotangon opettajiimme Helsingissä."
         path="/fi/tietoa-meista"
       />

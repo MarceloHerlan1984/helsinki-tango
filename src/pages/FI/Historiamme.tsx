@@ -9,7 +9,7 @@ function Historiamme() {
     <>
       <>
         <SEO
-          title="Tietoa meistä | Argentiinalaisen tangon koulu Helsingissä"
+          title="Historiamme – Tango Club Helsinki vuodesta 2018"
           description="Tango Club Helsinki on argentiinalaisen tangon koulu Helsingissä. Kansainvälisesti tunnetut opettajat, viikoittaiset tunnit, tapahtumat ja lämmin yhteisö."
           path="/fi/historiamme"
         />
