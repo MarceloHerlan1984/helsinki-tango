@@ -58,14 +58,28 @@ const rentFiJsonLd = {
     },
   ],
 };
+
+const faqPageJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+};
+
 function StudionVuokraus() {
   return (
     <>
       <SEO
-        title="Tanssistudio vuokralle Helsinki — 84 m² | Tango Club Helsinki"
-        description="84 m² tanssistudio vuokralle Helsingissä. Puulattia, suuret peilit ja LED-valaistus. Sopii tanssitunneille, harjoitteluun, joogaan ja kuvauksiin."
+        title="Tanssisali vuokralle Helsinki, Pasila – alk. 20 €/h"
+        description="Vuokraa 84 m² tanssisali Pasilassa: puulattia, peilit ja LED-valot. Arkisin alk. 20 €/h. Tunnit, harjoitukset, kuvaukset. Pyydä varaus!"
         path="/fi/studion-vuokraus"
-        jsonLd={rentFiJsonLd}
+        jsonLd={[rentFiJsonLd, faqPageJsonLd]}
       />
       <HeaderFI />
       <Section className="relative h-[70vh] min-h-[520px] md:h-[75vh] md:min-h-[650px] overflow-hidden w-full">
@@ -83,15 +97,15 @@ function StudionVuokraus() {
         <div className="relative z-10 h-full max-w-7xl mx-auto px-6 md:px-8 flex items-center">
           <div className="max-w-2xl text-white pt-10 md:pt-16">
             <h1 className="font-semibold tracking-tight leading-[0.9] text-[6.15rem] max-w-[300px] md:max-w-none">
-              Tanssistudio
+              Tanssisali ja
               <br />
-              vuokralle
+              tanssistudio
               <br />
-              Helsinki
+              vuokralle Helsingissä
             </h1>
 
             <p className="mt-5 md:mt-6 text-[2.05rem] sm:text-[3.15rem] md:text-[1.7rem] text-white/90 leading-[1.1] md:leading-[1.6] max-w-[320px] md:max-w-xl">
-              Etsitkö tanssistudiota Helsingissä? Vuokraa valoisa 84 m² studio,
+              Etsitkö tanssisalia tai tanssistudiota Helsingistä? Vuokraa valoisa 84 m² studio,
               jossa on ammattitason puulattia, suuret peilit ja ohjelmoitava
               LED-valaistus. Sopii tanssitunneille, workshopeihin,
               harjoitteluun, joogaan, pilatekseen ja yksityistilaisuuksiin.
@@ -119,7 +133,7 @@ function StudionVuokraus() {
             </p>
 
             <h2 className="font-serif text-[4.5rem] md:text-[7rem] leading-[1.05] tracking-tight">
-              Monipuolinen tila
+              Monipuolinen tanssisali
               <br />
               tanssiin ja liikkeeseen.
             </h2>
@@ -738,9 +752,14 @@ function StudionVuokraus() {
                     {faq.question}
                   </AccordionTrigger>
 
-                  <AccordionContent className="text-[1.8rem] leading-[1.9] text-muted-foreground pb-8 w-full">
-                    {faq.answer}
-                  </AccordionContent>
+                  <div className="[&>[data-state=closed]]:hidden">
+                    <AccordionContent
+                      forceMount
+                      className="text-[1.8rem] leading-[1.9] text-muted-foreground pb-8 w-full"
+                    >
+                      {faq.answer}
+                    </AccordionContent>
+                  </div>
                 </AccordionItem>
               ))}
             </Accordion>
