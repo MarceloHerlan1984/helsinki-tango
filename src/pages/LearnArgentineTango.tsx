@@ -246,7 +246,7 @@ const LearnArgentineTango = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Learn Argentine Tango in Helsinki — Beginner Classes & Workshops"
+        title="Learn Argentine Tango in Helsinki – Try-Out & Workshops"
         description="Start learning Argentine tango in Helsinki. Try-out classes, weekend workshops and a weekly beginner course. No partner or experience needed."
         path="/learn-argentine-tango"
         jsonLd={jsonLd}

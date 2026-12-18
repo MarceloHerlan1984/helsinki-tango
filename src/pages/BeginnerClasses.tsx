@@ -38,7 +38,7 @@ function BeginnerClasses() {
   return (
     <>
       <SEO
-        title="Beginner Tango Classes & Workshops in Helsinki"
+        title="Beginner Tango Course Helsinki – Dates & Registration"
         description="Upcoming beginner Argentine Tango classes, Try Out dates, courses and intensives in Helsinki, and how to register for each of them."
         path="/beginner-classes"
         jsonLd={beginnersJsonLd}

@@ -77,7 +77,7 @@ function Neotango() {
     <>
       <SEO
         title="Neotango Helsinki | Modern Argentine Tango Classes & Events"
-        description="Discover Neotango in Helsinki. Learn modern Argentine tango with electronic music, creative movement, classes, workshops and social events."
+        description="Neotango in Helsinki: modern Argentine tango to electronic music. 5-week Sunday intensive from 10 Jan 2027, plus classes, workshops and social nights."
         path="/neotango"
         jsonLd={jsonLd}
       />
