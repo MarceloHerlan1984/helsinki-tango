@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import BeginnerCoursePromo from "@/components/BeginnerCoursePromo";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
@@ -106,7 +107,7 @@ const Home = () => {
                 </AppearOnScroll>
 
                 <AppearOnScroll delay={200}>
-                  <p className="text-[1.8rem] md:text-[2rem] leading-[1.6] text-muted-foreground max-w-[58rem] mb-16">
+                  <p className="text-[1.8rem] md:text-[2rem] leading-[1.6] text-muted-foreground max-w-[58rem] mb-10">
                     Tango Club Helsinki is the home of Argentine tango in
                     Helsinki, offering weekly tango classes, milongas,
                     workshops, private lessons and special events for beginner,
@@ -114,11 +115,13 @@ const Home = () => {
                   </p>
                 </AppearOnScroll>
 
+                <BeginnerCoursePromo locale="en" />
+
                 <AppearOnScroll delay={300}>
                   <div className="flex flex-wrap gap-4">
                     <Link
                       to="/classes"
-                      className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full bg-foreground text-background hover:opacity-90 transition-opacity"
+                      className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
                     >
                       Classes
                     </Link>

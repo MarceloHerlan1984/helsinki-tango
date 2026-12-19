@@ -12,7 +12,7 @@ import LanguageToggle from "@/components/LanguageToggle";
 
 const navLinks = [
   { to: "/classes", label: "Tango Classes" },
-  { to: "/beginners", label: "Beginners" },
+  { to: "/beginner-classes", label: "Beginners" },
   { to: "/private-tango-lesson", label: "Private Lessons" },
   { to: "/milongas", label: "Milongas" },
   { to: "/events", label: "Events" },
@@ -44,20 +44,23 @@ const Header = () => {
           {/* LOGO */}
           <Link
             to="/"
-            className="font-sans text-[21px] font-bold text-foreground tracking-tight flex items-center"
+            className="font-sans text-[16px] leading-[1.15] sm:text-[21px] font-bold text-foreground tracking-tight flex items-center"
           >
             TANGO CLUB HELSINKI
             <span className="ml-2 w-2.5 h-2.5 bg-red-500 rounded-full translate-y-1"></span>
           </Link>
 
           {/* RIGHT ACTIONS */}
-          <div className="flex items-center gap-3 md:gap-5">
-            <ThemeToggle />
+          <div className="flex items-center gap-2 sm:gap-3 md:gap-5">
+            <div className="hidden sm:flex">
+              <ThemeToggle />
+            </div>
             <LanguageToggle />
-            <Link to="/rent">
-              <button className="hidden sm:inline-flex items-center text-[1.4rem] md:text-[1.5rem] font-medium px-5 h-[40px] rounded-full border border-border text-foreground hover:bg-foreground hover:text-background transition-colors">
-                Rent Studio
-              </button>
+            <Link
+              to="/registration"
+              className="inline-flex items-center whitespace-nowrap text-[1.4rem] md:text-[1.5rem] font-medium px-5 h-[40px] rounded-full bg-foreground text-background hover:opacity-90 transition-opacity"
+            >
+              Register
             </Link>
 
             {/* MOBILE MENU */}
@@ -67,7 +70,7 @@ const Header = () => {
                   className="flex items-center gap-2 p-2 text-foreground hover:text-muted-foreground transition-colors"
                   aria-label="Open menu"
                 >
-                  <span className="text-[18px] md:text-[21px] font-medium leading-none">
+                  <span className="hidden sm:inline text-[18px] md:text-[21px] font-medium leading-none">
                     Menu
                   </span>
 
@@ -85,7 +88,10 @@ const Header = () => {
               >
                 <div className="h-full flex flex-col px-8 py-8 overflow-y-auto overscroll-contain">
                   {/* CLOSE BUTTON */}
-                  <div className="flex justify-end">
+                  <div className="flex items-center justify-between sm:justify-end">
+                    <div className="sm:hidden">
+                      <ThemeToggle />
+                    </div>
                     <SheetClose asChild>
                       <button className="text-[1.6rem] text-foreground hover:text-muted-foreground transition-colors">
                         ✕

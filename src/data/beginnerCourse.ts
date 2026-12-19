@@ -11,6 +11,7 @@ export const beginnerCourse = {
       startLabel: "7 January 2027",
       lastClassLabel: "25 February 2027",
       earlyBirdDeadline: "24 December 2026",
+      earlyBirdEnds: "2026-12-24T23:59:59+02:00",
     },
     {
       label: "Group 2",
@@ -20,6 +21,7 @@ export const beginnerCourse = {
       startLabel: "10 January 2027",
       lastClassLabel: "28 February 2027",
       earlyBirdDeadline: "27 December 2026",
+      earlyBirdEnds: "2026-12-27T23:59:59+02:00",
     },
   ],
   endDate: "2027-02-28T16:00:00+02:00",
@@ -40,6 +42,12 @@ export const beginnerCourse = {
   registrationEmail: "tangoclubhelsinki@gmail.com",
   location: "Kuortaneenkatu 13, 2nd floor, 00520 Helsinki",
 } as const;
+
+export type CourseGroup = (typeof beginnerCourse.groups)[number];
+
+/** The early bird price disappears from the site by itself after its deadline. */
+export const isEarlyBird = (group: CourseGroup, now = Date.now()) =>
+  now <= new Date(group.earlyBirdEnds).getTime();
 
 export const beginnerCourseEvent = {
   id: "local-tango-beginners-course-8-weeks",

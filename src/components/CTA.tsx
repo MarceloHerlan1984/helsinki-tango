@@ -1,5 +1,6 @@
 import Section from "./Section";
-import { Link } from "react-router-dom";
+import BookingButton from "@/components/BookingButton";
+import { BOOKING_SERVICES } from "@/config/booking";
 import Img from "@/components/Img";
 
 function CTA() {
@@ -37,12 +38,17 @@ function CTA() {
           </p>
 
           <div className="mt-16 flex flex-col sm:flex-row gap-5">
-            <Link
-              to="https://forms.gle/RXhw8EQu8okhKJcu8"
-              className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full bg-background text-foreground hover:opacity-90 transition-opacity"
-            >
-              Book Your First Class
-            </Link>
+            <BookingButton
+              service={BOOKING_SERVICES.tryOut}
+              trigger={
+                <button
+                  type="button"
+                  className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full bg-background text-foreground hover:opacity-90 transition-opacity"
+                >
+                  Book Your First Class
+                </button>
+              }
+            />
           </div>
         </div>
       </div>

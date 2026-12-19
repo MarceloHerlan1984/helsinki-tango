@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { beginnerCourse } from "../src/data/beginnerCourse";
+import { beginnerCourse, isEarlyBird } from "../src/data/beginnerCourse";
 import { weeklyClasses } from "../src/data/classes";
 import { weeklyClasses as weeklyClassesFI } from "../src/data/classesFI";
 
@@ -142,17 +142,26 @@ test("the Finnish schedule mirrors the new course slots and Sunday Barre time", 
       time: "klo 18.00–19.00",
       level: "Alkeistaso",
       note: "Alkaa 7.1.2027",
-      href: "/beginner-classes",
+      href: "/fi/alkeiskurssit",
     },
     {
       weekday: "Sunnuntai",
       time: "klo 15.00–16.00",
       level: "Alkeistaso",
       note: "Alkaa 10.1.2027",
-      href: "/beginner-classes",
+      href: "/fi/alkeiskurssit",
     },
   ]);
   expect(weeklyClassesFI.find((danceClass) => danceClass.id === "c6")?.time).toBe(
     "klo 13.30–15.00",
   );
+});
+
+test("each early bird price ends after its own deadline day in Helsinki", () => {
+  const [thursday, sunday] = beginnerCourse.groups;
+  const at = (iso: string) => new Date(iso).getTime();
+  expect(isEarlyBird(thursday, at("2026-12-24T23:00:00+02:00"))).toBe(true);
+  expect(isEarlyBird(thursday, at("2026-12-25T00:00:00+02:00"))).toBe(false);
+  expect(isEarlyBird(sunday, at("2026-12-27T23:00:00+02:00"))).toBe(true);
+  expect(isEarlyBird(sunday, at("2026-12-28T00:00:00+02:00"))).toBe(false);
 });

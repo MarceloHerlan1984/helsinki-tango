@@ -4,6 +4,9 @@ import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import EditorialCard from "@/components/editorial/EditorialCard";
 import EditorialLink from "@/components/editorial/EditorialLink";
+import BookingButton from "@/components/BookingButton";
+import { BOOKING_SERVICES } from "@/config/booking";
+import FeaturedBeginnerCourse from "@/components/FeaturedBeginnerCourse";
 import BeginnerEvents from "@/components/BeginnerEvents";
 
 const sectionTitle =
@@ -60,6 +63,7 @@ function Alkeiskurssit() {
           paria.
         </p>
       </Section>
+      <FeaturedBeginnerCourse locale="fi" />
       <BeginnerEvents />
       <Section>
         <h2 className={sectionTitle}>Alkeiskurssit ja workshopit</h2>
@@ -116,6 +120,9 @@ function Alkeiskurssit() {
               Tulevat intensiivikurssit →
             </EditorialLink>
           </EditorialCard>
+        </div>
+        <div className="mt-12 w-full text-left">
+          <EditorialLink to="/fi/aloittelijat">Uusi tangon parissa? Lue aloittelijan opas</EditorialLink>
         </div>
       </Section>
       <Section>
@@ -174,12 +181,21 @@ function Alkeiskurssit() {
           </p>
 
           <div className="flex justify-center gap-6 flex-wrap">
-            <a
-              href="/fi/tapahtumat"
-              className="rounded-full bg-foreground text-background px-10 py-5 text-[1.7rem] transition-all hover:-translate-y-1"
-            >
-              Varaa tutustumistunti
-            </a>
+            <BookingButton
+              service={BOOKING_SERVICES.tryOut}
+              eventTitle="Try Out Class"
+              eventId="try-out-class"
+              title="Varaa tutustumistunti"
+              description="Et tarvitse paria tai aiempaa kokemusta. Kerro viimeisessä kentässä, mikä päivä sopii sinulle, niin vahvistamme paikkasi."
+              trigger={
+                <button
+                  type="button"
+                  className="rounded-full bg-foreground text-background px-10 py-5 text-[1.7rem] transition-all hover:-translate-y-1"
+                >
+                  Varaa tutustumistunti
+                </button>
+              }
+            />
 
             <a
               href="/fi/tunnit"

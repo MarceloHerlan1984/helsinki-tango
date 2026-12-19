@@ -2,6 +2,7 @@ import HeaderFI from "@/pages/FI/HeaderFI";
 import SEO from "@/components/SEO";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import { Link } from "react-router-dom";
+import BeginnerCoursePromo from "@/components/BeginnerCoursePromo";
 import Section from "@/components/Section";
 import InviteFriend from "@/components/InviteFriend";
 import {
@@ -123,7 +124,7 @@ export default function HomeFI() {
                 </AppearOnScroll>
 
                 <AppearOnScroll delay={200}>
-                  <p className="text-[1.8rem] md:text-[2rem] leading-[1.6] text-muted-foreground max-w-[58rem] mb-12">
+                  <p className="text-[1.8rem] md:text-[2rem] leading-[1.6] text-muted-foreground max-w-[58rem] mb-10">
                     Tango Club Helsinki tarjoaa viikoittaisia Argentiinalainen
                     tangon kursseja, alkeiskursseja, milongoja, työpajoja ja
                     yksityistunteja Helsingin sydämessä. Opi tanssimaan
@@ -132,11 +133,13 @@ export default function HomeFI() {
                   </p>
                 </AppearOnScroll>
 
+                <BeginnerCoursePromo locale="fi" />
+
                 <AppearOnScroll delay={300}>
                   <div className="flex flex-wrap gap-4">
                     <Link
                       to="/fi/tunnit"
-                      className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full bg-foreground text-background hover:opacity-90 transition-opacity"
+                      className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
                     >
                       Tangokurssit
                     </Link>

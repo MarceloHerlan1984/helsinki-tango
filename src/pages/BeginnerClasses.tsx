@@ -115,6 +115,9 @@ function BeginnerClasses() {
             <EditorialLink to="/events">Upcoming Intensives →</EditorialLink>
           </EditorialCard>
         </div>
+        <div className="mt-12 w-full text-left">
+          <EditorialLink to="/beginners">New to tango? Read our beginner's guide</EditorialLink>
+        </div>
       </Section>
       <Section>
         <h2 className={sectionTitle}>How to Register</h2>

@@ -66,7 +66,7 @@ const EN_COPY: Record<BookingService, BookingCopy> = {
   [BOOKING_SERVICES.tryOut]: {
     title: "Book a Try Out Class",
     description:
-      "No partner and no previous experience needed. Pick a class and we'll confirm your place.",
+      "No partner and no previous experience needed. Tell us in the last field which day suits you, and we'll confirm your place.",
   },
   [BOOKING_SERVICES.beginnerCourse]: {
     title: "Sign Up for the Beginner Course",
@@ -111,7 +111,7 @@ const FI_COPY: Record<BookingService, BookingCopy> = {
   [BOOKING_SERVICES.tryOut]: {
     title: "Varaa tutustumistunti",
     description:
-      "Et tarvitse paria tai aiempaa kokemusta. Valitse tunti, niin vahvistamme paikkasi.",
+      "Et tarvitse paria tai aiempaa kokemusta. Kerro viimeisessä kentässä, mikä päivä sopii sinulle, niin vahvistamme paikkasi.",
   },
   [BOOKING_SERVICES.beginnerCourse]: {
     title: "Ilmoittaudu alkeiskurssille",
@@ -179,7 +179,10 @@ export const buildTallyEmbedUrl = (
     params.set("interest", service);
   }
 
-  if (eventTitle) params.set("event", eventTitle);
+  // Every answer names what it is for, also from the general try-out buttons.
+  const event =
+    eventTitle ?? (service === BOOKING_SERVICES.tryOut && "Try Out Class");
+  if (event) params.set("event", event);
   if (eventDate) params.set("date", eventDate);
   if (eventTime) params.set("time", eventTime);
   if (eventId) params.set("eventId", eventId);
