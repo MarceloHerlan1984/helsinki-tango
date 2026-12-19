@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
+import BookingButton from "@/components/BookingButton";
+import { BOOKING_SERVICES } from "@/config/booking";
 import EditorialCard from "@/components/editorial/EditorialCard";
 import EditorialLink from "@/components/editorial/EditorialLink";
 import FeaturedBeginnerCourse from "@/components/FeaturedBeginnerCourse";
@@ -170,12 +172,21 @@ function BeginnerClasses() {
           </p>
 
           <div className="flex justify-center gap-6 flex-wrap">
-            <a
-              href="/events"
-              className="rounded-full bg-foreground text-background px-10 py-5 text-[1.7rem] transition-all hover:-translate-y-1"
-            >
-              Book a Try Out
-            </a>
+            <BookingButton
+              service={BOOKING_SERVICES.tryOut}
+              eventTitle="Try Out Class"
+              eventId="try-out-class"
+              title="Book a Try Out Class"
+              description="No partner and no previous experience needed. Tell us in the last field which day suits you, and we'll confirm your place."
+              trigger={
+                <button
+                  type="button"
+                  className="rounded-full bg-foreground text-background px-10 py-5 text-[1.7rem] transition-all hover:-translate-y-1"
+                >
+                  Book a Try Out
+                </button>
+              }
+            />
 
             <a
               href="/classes"
