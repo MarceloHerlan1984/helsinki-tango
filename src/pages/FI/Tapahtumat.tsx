@@ -249,7 +249,7 @@ const Tapahtumat = () => {
           </p>
 
           <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
-            Järjestämme ympäri vuoden viikoittaisia tanssi-iltoja,
+            Järjestämme ympäri vuoden tanssi-iltoja,
             teemamilongoja, kansainvälisiä työpajoja, esityksiä ja festivaaleja,
             joissa esiintyy tunnettuja tango-opettajia ja DJ:itä Argentiinasta
             ja Euroopasta. Jokaisessa tapahtumassa panostamme laadukkaaseen
@@ -282,7 +282,7 @@ const Tapahtumat = () => {
 
           <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
             Olitpa vierailemassa Helsingissä tai yhteisömme vakituinen jäsen,
-            viikoittaiset milongamme tarjoavat erinomaisen mahdollisuuden
+            säännölliset milongamme tarjoavat erinomaisen mahdollisuuden
             harjoitella, kehittää musikaalisuutta, tavata uusia tanssipareja ja
             kokea argentiinalaisen tangon todellinen henki.
           </p>

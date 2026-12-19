@@ -33,7 +33,7 @@ const homeJsonLd = [
     email: "tangoclubhelsinki@gmail.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Kuortaneenkatu 13, 2nd Floor",
+      streetAddress: "Kuortaneenkatu 13B, 2nd Floor",
       postalCode: "00520",
       addressLocality: "Helsinki",
       addressCountry: "FI",
@@ -59,7 +59,7 @@ const homeJsonLd = [
       "Tanssistudion vuokraus Helsingissä harjoitteluun, tanssitunneille, työpajoihin, yksityistunteihin ja tapahtumiin.",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Kuortaneenkatu 13, 2nd Floor",
+      streetAddress: "Kuortaneenkatu 13B, 2nd Floor",
       postalCode: "00520",
       addressLocality: "Helsinki",
       addressCountry: "FI",

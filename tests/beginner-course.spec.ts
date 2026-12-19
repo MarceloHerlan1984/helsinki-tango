@@ -52,7 +52,7 @@ test("the course teaches the requested curriculum for social dancing", () => {
 test("registration and location use the supplied contact details", () => {
   expect(beginnerCourse.registrationEmail).toBe("tangoclubhelsinki@gmail.com");
   expect(beginnerCourse.location).toBe(
-    "Kuortaneenkatu 13, 2nd floor, 00520 Helsinki",
+    "Kuortaneenkatu 13B, 2nd floor, 00520 Helsinki",
   );
 });
 

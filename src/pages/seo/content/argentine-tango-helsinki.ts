@@ -225,7 +225,7 @@ Whether someone joins for fitness, music, social connection or a personal challe
       body: `
 The Argentine Tango community in Helsinki continues to grow every year, attracting dancers from Finland and around the world.
 
-Regular classes, weekly milongas, international workshops and festivals create opportunities for dancers of every level to meet, practice and improve together. This international atmosphere makes Helsinki an exciting place to learn Argentine Tango, whether you are a local resident, an expatriate or simply visiting Finland.
+Regular classes, regular milongas, international workshops and festivals create opportunities for dancers of every level to meet, practice and improve together. This international atmosphere makes Helsinki an exciting place to learn Argentine Tango, whether you are a local resident, an expatriate or simply visiting Finland.
 
 At Tango Club Helsinki, we are proud to contribute to this vibrant community by organizing classes, social dance events and international festivals that bring people together through music and movement.
 

@@ -35,7 +35,7 @@
 - [Contact](/contact): Get in touch.
 
 ## Key facts
-- Location: Kuortaneenkatu 13, 2nd floor, 00520 Helsinki, Finland
+- Location: Kuortaneenkatu 13B, 2nd floor, 00520 Helsinki, Finland
 - Head Teacher: Alejandro Herlan
 - Available in English (default) and Finnish (/fi)
 - Event and milonga listings update automatically — check /events and

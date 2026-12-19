@@ -265,7 +265,7 @@ const Events = () => {
           </p>
 
           <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
-            Throughout the year we organize weekly social dances, themed
+            Throughout the year we organize regular social dances, themed
             milongas, international workshops, performances and festivals
             featuring renowned tango teachers and DJs from Argentina and Europe.
             Every event focuses on quality teaching, great music and creating
@@ -296,7 +296,7 @@ const Events = () => {
 
           <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
             Whether you're visiting Helsinki or you're a regular member of our
-            community, our weekly milongas are a perfect opportunity to
+            community, our regular milongas are a perfect opportunity to
             practice, improve your musicality, meet new dance partners and
             experience the true spirit of Argentine tango.
           </p>

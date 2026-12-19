@@ -93,9 +93,9 @@ export const seoLandingPages: SEOLandingMeta[] = [
     slug: "milonga-helsinki",
     title: "Milongas in Helsinki",
     subtitle: "Where the Helsinki tango community dances.",
-    seoTitle: "Milonga Helsinki — Weekly Milongas & Tango Dance Nights",
+    seoTitle: "Milonga Helsinki — Traditional & Neotango Dance Nights",
     metaDescription:
-      "Weekly milongas and tango dance nights in Helsinki. Traditional and neotango milongas hosted by Tango Club Helsinki.",
+      "Regular milongas and tango dance nights in Helsinki. Traditional and neotango milongas hosted by Tango Club Helsinki.",
   },
   {
     slug: "tango-barre-helsinki",

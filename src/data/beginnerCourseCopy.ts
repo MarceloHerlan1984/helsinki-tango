@@ -94,7 +94,7 @@ export const beginnerCourseCopy: Record<Locale, CourseCopy> = {
       "Sisältää edistymisen seurannan ja viikoittaiset harjoituskerrat (practicat).",
     registration: "Ilmoittautuminen",
     locationLabel: "Paikka",
-    location: "Kuortaneenkatu 13, 2. krs, 00520 Helsinki",
+    location: "Kuortaneenkatu 13B, 2. krs, 00520 Helsinki",
     groups: {
       Thursdays: {
         label: "Ryhmä 1",

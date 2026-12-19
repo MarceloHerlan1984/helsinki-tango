@@ -28,7 +28,7 @@ const rentJsonLd = {
   url: "https://www.tangoclubhelsinki.com/rent",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Kuortaneenkatu 13, 2nd Floor",
+    streetAddress: "Kuortaneenkatu 13B, 2nd Floor",
     postalCode: "00520",
     addressLocality: "Helsinki",
     addressCountry: "FI",

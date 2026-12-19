@@ -605,7 +605,7 @@ const Classes = () => {
               </div>
 
               <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
-                Weekly milongas, international guest teachers, festivals and
+                Regular milongas, international guest teachers, festivals and
                 regular social events give every student the opportunity to
                 practice, improve and become part of one of Finland's most
                 active Argentine Tango communities.

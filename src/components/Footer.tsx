@@ -30,7 +30,7 @@ const Footer = () => {
             </p>
 
             <p className="text-[1.4rem] leading-[1.8] text-muted-foreground text-center lg:text-left">
-              Kuortaneenkatu 13, 2nd Floor
+              Kuortaneenkatu 13B, 2nd Floor
               <br />
               00520 Helsinki, Finland
             </p>

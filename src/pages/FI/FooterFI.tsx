@@ -27,7 +27,7 @@ function FooterFI() {
             </p>
 
             <p className="text-[1.4rem] leading-[1.8] text-muted-foreground text-center lg:text-left">
-              Kuortaneenkatu 13, 2. krs
+              Kuortaneenkatu 13B, 2. krs
               <br />
               00520 Helsinki, Suomi
             </p>

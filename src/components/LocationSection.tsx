@@ -59,7 +59,7 @@ function LocationSection() {
                 </p>
 
                 <h3 className="font-serif text-[3.5rem] md:text-[4rem] leading-tight">
-                  Kuortaneenkatu 13
+                  Kuortaneenkatu 13B
                 </h3>
 
                 <p className="mt-4 text-[1.8rem] leading-[1.8] text-muted-foreground">
