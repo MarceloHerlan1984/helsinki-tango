@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { format } from "date-fns";
+import { fromHelsinki, toHelsinki } from "@/lib/helsinkiTime";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
@@ -107,7 +108,7 @@ const MilongaDetail = () => {
         title={`${milonga.title} — Milonga in Helsinki`}
         description={
           milonga.shortDescription ??
-          `Milonga on ${format(new Date(milonga.date), "MMMM d, yyyy")}${milonga.venueName ? ` at ${milonga.venueName}` : ""}.`
+          `Milonga on ${format(toHelsinki(milonga.date), "MMMM d, yyyy")}${milonga.venueName ? ` at ${milonga.venueName}` : ""}.`
         }
         path={`/milongas/${milonga.slug?.current ?? ""}`}
         image={cover ?? undefined}
@@ -119,7 +120,7 @@ const MilongaDetail = () => {
         <div className="w-full text-left mb-12">
           <AppearOnScroll>
             <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-6">
-              {format(new Date(milonga.date), "EEEE, MMMM d")}
+              {format(toHelsinki(milonga.date), "EEEE, MMMM d")}
               {timeRange ? ` · ${timeRange}` : ""}
               {milonga.venueName ? ` · ${milonga.venueName}` : ""}
             </p>
@@ -141,13 +142,19 @@ const MilongaDetail = () => {
             <div className="mt-8">
               {(() => {
                 const [sh, sm] = (milonga.startTime ?? "20:00").split(":");
-                const start = new Date(milonga.date);
-                start.setHours(Number(sh) || 20, Number(sm) || 0, 0, 0);
+                const start = fromHelsinki(
+                  milonga.date,
+                  Number(sh) || 20,
+                  Number(sm) || 0,
+                );
                 let end: Date | undefined;
                 if (milonga.endTime) {
                   const [eh, em] = milonga.endTime.split(":");
-                  end = new Date(start);
-                  end.setHours(Number(eh) || 0, Number(em) || 0, 0, 0);
+                  end = fromHelsinki(
+                    milonga.date,
+                    Number(eh) || 0,
+                    Number(em) || 0,
+                  );
                   if (end <= start) end.setDate(end.getDate() + 1);
                 }
                 return (
@@ -214,7 +221,7 @@ const MilongaDetail = () => {
                 <dt className="text-muted-foreground text-[1.3rem] uppercase tracking-[0.15rem] mb-1">
                   Date
                 </dt>
-                <dd>{format(new Date(milonga.date), "EEEE, MMMM d, yyyy")}</dd>
+                <dd>{format(toHelsinki(milonga.date), "EEEE, MMMM d, yyyy")}</dd>
               </div>
               {timeRange && (
                 <div>

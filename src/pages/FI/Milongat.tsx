@@ -13,6 +13,7 @@ import {
   type SanityMilonga,
 } from "@/lib/sanity";
 import { format } from "date-fns";
+import { toHelsinki } from "@/lib/helsinkiTime";
 import {
   Accordion,
   AccordionContent,
@@ -128,7 +129,7 @@ const Milongat = () => {
                   new Date(a.date).getTime() - new Date(b.date).getTime(),
               )
               .forEach((m) => {
-                const d = new Date(m.date);
+                const d = toHelsinki(m.date);
                 const key = format(d, "MMMM yyyy");
                 if (!monthMap.has(key)) {
                   monthMap.set(key, new Date(d.getFullYear(), d.getMonth(), 1));
@@ -141,7 +142,7 @@ const Milongat = () => {
                 ? items
                 : items.filter(
                     (m) =>
-                      format(new Date(m.date), "MMMM yyyy") === selectedMonth,
+                      format(toHelsinki(m.date), "MMMM yyyy") === selectedMonth,
                   );
 
             // Group filtered milongas by month (chronological)
@@ -152,7 +153,7 @@ const Milongat = () => {
                   new Date(a.date).getTime() - new Date(b.date).getTime(),
               )
               .forEach((m) => {
-                const key = format(new Date(m.date), "MMMM yyyy");
+                const key = format(toHelsinki(m.date), "MMMM yyyy");
                 if (!grouped.has(key)) grouped.set(key, []);
                 grouped.get(key)!.push(m);
               });
@@ -169,7 +170,7 @@ const Milongat = () => {
                   )}
                 </div>
                 <p className="text-[1.3rem] uppercase tracking-[0.2rem] text-muted-foreground mb-3">
-                  {format(new Date(m.date), "EEEE, MMMM d")}
+                  {format(toHelsinki(m.date), "EEEE, MMMM d")}
                   {m.time ? ` · ${m.time}` : ""}
                 </p>
                 <h2 className="text-[3rem] md:text-[3.6rem] font-semibold leading-[1.15] mb-3">

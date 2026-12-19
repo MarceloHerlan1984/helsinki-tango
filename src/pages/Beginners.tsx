@@ -1,6 +1,7 @@
 import { BOOKING_SERVICES } from "@/config/booking";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { beginnerCourse } from "@/data/beginnerCourse";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
@@ -915,7 +916,7 @@ export default function () {
               date: "New Courses Every Month",
               description:
                 "Our complete beginner program teaches the foundations of Argentine Tango step by step in a welcoming and supportive environment.",
-              price: "From €69",
+              price: `€${beginnerCourse.regularPrice} · early bird €${beginnerCourse.earlyBirdPrice}`,
               link: "/classes",
               button: "Explore Beginner Courses",
             },

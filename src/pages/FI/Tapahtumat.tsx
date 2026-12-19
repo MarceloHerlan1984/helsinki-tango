@@ -13,6 +13,7 @@ import {
   type SanityEvent,
 } from "@/lib/sanity";
 import { format } from "date-fns";
+import { helsinkiTime, toHelsinki } from "@/lib/helsinkiTime";
 import {
   Accordion,
   AccordionContent,
@@ -33,14 +34,13 @@ type EventCard = {
 };
 
 function fromSanity(e: SanityEvent): EventCard {
-  const start = new Date(e.startDate);
   return {
     id: e._id,
     href: `/events/${e.slug?.current ?? e._id}`,
     title: e.title,
     description: e.shortDescription ?? e.description ?? null,
     date: e.startDate,
-    time: format(start, "HH:mm"),
+    time: helsinkiTime(e.startDate),
     location: e.location ?? e.venue ?? null,
     image: e.coverImage
       ? urlFor(e.coverImage).width(1200).fit("max").auto("format").url()
@@ -122,7 +122,7 @@ const Tapahtumat = () => {
                   new Date(a.date).getTime() - new Date(b.date).getTime(),
               )
               .forEach((e) => {
-                const d = new Date(e.date);
+                const d = toHelsinki(e.date);
                 const key = format(d, "MMMM yyyy");
                 if (!monthMap.has(key)) {
                   monthMap.set(key, new Date(d.getFullYear(), d.getMonth(), 1));
@@ -135,7 +135,7 @@ const Tapahtumat = () => {
                 ? events
                 : events.filter(
                     (e) =>
-                      format(new Date(e.date), "MMMM yyyy") === selectedMonth,
+                      format(toHelsinki(e.date), "MMMM yyyy") === selectedMonth,
                   );
 
             // Group filtered events by month (chronological)
@@ -146,7 +146,7 @@ const Tapahtumat = () => {
                   new Date(a.date).getTime() - new Date(b.date).getTime(),
               )
               .forEach((e) => {
-                const key = format(new Date(e.date), "MMMM yyyy");
+                const key = format(toHelsinki(e.date), "MMMM yyyy");
                 if (!grouped.has(key)) grouped.set(key, []);
                 grouped.get(key)!.push(e);
               });
@@ -164,7 +164,7 @@ const Tapahtumat = () => {
                   )}
                 </div>
                 <p className="text-[1.3rem] uppercase tracking-[0.2rem] text-muted-foreground mb-3">
-                  {format(new Date(e.date), "EEEE, MMMM d")}
+                  {format(toHelsinki(e.date), "EEEE, MMMM d")}
                   {e.time ? ` · ${e.time}` : ""}
                 </p>
                 <h2 className="text-[3rem] md:text-[3.6rem] font-semibold leading-[1.15] mb-3">

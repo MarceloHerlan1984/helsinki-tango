@@ -521,10 +521,10 @@ function NeotangoFI() {
 
               <div className="mt-12">
                 <Link
-                  to="/events/aurora-neotango-fesival"
+                  to="/fi/tapahtumat"
                   className="inline-flex items-center justify-center text-[1.6rem] font-medium px-8 h-[50px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
                 >
-                  Tutustu Aurora-festivaaliin
+                  Katso tulevat tapahtumat
                 </Link>
               </div>
             </div>

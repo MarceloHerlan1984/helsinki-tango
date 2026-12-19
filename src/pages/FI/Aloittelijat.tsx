@@ -1,6 +1,7 @@
 import { BOOKING_SERVICES } from "@/config/booking";
 import HeaderFI from "@/pages/FI/HeaderFI";
 import FooterFI from "@/pages/FI/FooterFI";
+import { beginnerCourse } from "@/data/beginnerCourse";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
@@ -931,7 +932,7 @@ export default function () {
               date: "Uudet kurssit joka kuukausi",
               description:
                 "Kattava alkeisohjelmamme opettaa argentiinalaisen tangon perusteet askel askeleelta lämminhenkisessä ja kannustavassa ympäristössä.",
-              price: "Alkaen 69 €",
+              price: `${beginnerCourse.regularPrice} € · ennakkohinta ${beginnerCourse.earlyBirdPrice} €`,
               link: "/fi/tunnit",
               button: "Tutustu alkeiskursseihin",
             },
