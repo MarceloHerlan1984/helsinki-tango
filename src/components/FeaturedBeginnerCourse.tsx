@@ -1,5 +1,7 @@
 import Section from "@/components/Section";
+import BookingButton from "@/components/BookingButton";
 import EditorialCard from "@/components/editorial/EditorialCard";
+import { BOOKING_SERVICES } from "@/config/booking";
 import { beginnerCourse } from "@/data/beginnerCourse";
 
 const sectionTitle =
@@ -45,6 +47,18 @@ export default function FeaturedBeginnerCourse() {
             <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
               Regular price €{beginnerCourse.regularPrice}
             </p>
+            <BookingButton
+              service={BOOKING_SERVICES.beginnerCourse}
+              eventTitle={`${beginnerCourse.title} (${group.day})`}
+              eventDate={group.startLabel}
+              eventTime={group.time}
+              eventId={`beginner-course-${group.day.toLowerCase()}`}
+              price={`Early bird €${beginnerCourse.earlyBirdPrice} until ${group.earlyBirdDeadline}, then €${beginnerCourse.regularPrice}`}
+              description={`${group.day} ${group.time}, starts ${group.startLabel}. Complete the form below to register.`}
+              className="mt-8 w-full sm:w-auto px-8 border-foreground bg-foreground text-background hover:bg-foreground hover:opacity-90 transition-opacity"
+            >
+              Register – {group.day}
+            </BookingButton>
           </EditorialCard>
         ))}
       </div>
