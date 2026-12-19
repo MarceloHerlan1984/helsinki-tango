@@ -21,6 +21,7 @@ export const BOOKING_SERVICES = {
   tryOut: "Argentine Tango Try Out",
   beginnerCourse: "Beginner Course",
   intensive: "Beginner Intensive",
+  weeklyClass: "Weekly Class",
 } as const;
 
 export type BookingService =
@@ -76,6 +77,10 @@ const EN_COPY: Record<BookingService, BookingCopy> = {
     title: "Book a Beginner Intensive",
     description: "Reserve your place in the next monthly intensive workshop.",
   },
+  [BOOKING_SERVICES.weeklyClass]: {
+    title: "Register for a Weekly Class",
+    description: "Complete the form below to reserve your place.",
+  },
 };
 
 const FI_COPY: Record<BookingService, BookingCopy> = {
@@ -118,6 +123,10 @@ const FI_COPY: Record<BookingService, BookingCopy> = {
     description:
       "Varaa paikkasi seuraavasta kuukausittaisesta intensiiviworkshopista.",
   },
+  [BOOKING_SERVICES.weeklyClass]: {
+    title: "Ilmoittaudu viikkotunnille",
+    description: "Täytä lomake, niin varaamme paikkasi.",
+  },
 };
 
 const GENERIC_COPY: Record<Locale, BookingCopy> = {
@@ -153,7 +162,8 @@ export const buildTallyEmbedUrl = (
   const isBeginnerForm =
     service === BOOKING_SERVICES.tryOut ||
     service === BOOKING_SERVICES.beginnerCourse ||
-    service === BOOKING_SERVICES.intensive;
+    service === BOOKING_SERVICES.intensive ||
+    service === BOOKING_SERVICES.weeklyClass;
 
   const baseUrl = isBeginnerForm ? BEGINNER_FORM_URL : REQUEST_BOOKING_FORM_URL;
 

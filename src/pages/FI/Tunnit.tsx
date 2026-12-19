@@ -17,6 +17,7 @@ import {
 import { Quote, Star } from "lucide-react";
 import CTAFI from "@/pages/FI/CTAFI";
 import Img from "@/components/Img";
+import WeeklyClassSlot from "@/components/WeeklyClassSlot";
 
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
@@ -144,41 +145,13 @@ const Tunnit = () => {
               <div className="space-y-6">
                 {weeklyClasses
                   .filter((danceClass) => danceClass.weekday === weekday)
-                  .map((danceClass) => {
-                    const details = (
-                      <>
-                        <p className="text-[1.2rem] uppercase tracking-[0.15rem] text-muted-foreground mb-2">
-                          {danceClass.time}
-                        </p>
-                        <h4 className="text-[2.4rem] font-semibold leading-[1.3]">
-                          {danceClass.title}
-                        </h4>
-                        <p className="mt-2 text-[1.4rem] text-muted-foreground">
-                          {danceClass.level}
-                        </p>
-                        {danceClass.note ? (
-                          <p className="mt-1 text-[1.4rem] font-medium text-accent">
-                            {danceClass.note}
-                          </p>
-                        ) : null}
-                      </>
-                    );
-
-                    return (
-                      <div
-                        key={danceClass.id}
-                        className="border-t border-border pt-5"
-                      >
-                        {danceClass.href ? (
-                          <Link to={danceClass.href} className="block">
-                            {details}
-                          </Link>
-                        ) : (
-                          details
-                        )}
-                      </div>
-                    );
-                  })}
+                  .map((danceClass) => (
+                    <WeeklyClassSlot
+                      key={danceClass.id}
+                      danceClass={danceClass}
+                      registerLabel="Ilmoittaudu"
+                    />
+                  ))}
               </div>
             </div>
           ))}
