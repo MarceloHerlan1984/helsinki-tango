@@ -14,6 +14,7 @@ import {
   type SanityEvent,
 } from "@/lib/sanity";
 import { format } from "date-fns";
+import { helsinkiTime, toHelsinki } from "@/lib/helsinkiTime";
 import {
   Footprints,
   Users,
@@ -43,14 +44,13 @@ type EventCard = {
 };
 
 function fromSanity(e: SanityEvent): EventCard {
-  const start = new Date(e.startDate);
   return {
     id: e._id,
     href: `/events/${e._id}`,
     title: e.title,
     description: e.shortDescription ?? e.description ?? null,
     date: e.startDate,
-    time: format(start, "HH:mm"),
+    time: helsinkiTime(e.startDate),
     location: e.location ?? e.venue ?? null,
     image: e.coverImage
       ? urlFor(e.coverImage).width(1200).fit("max").auto("format").url()
@@ -140,7 +140,7 @@ const renderCard = (e: EventCard) => (
       )}
     </div>
     <p className="text-[1.3rem] uppercase tracking-[0.2rem] text-muted-foreground mb-3">
-      {format(new Date(e.date), "EEEE, MMMM d")}
+      {format(toHelsinki(e.date), "EEEE, MMMM d")}
       {e.time ? ` · ${e.time}` : ""}
     </p>
     <h3 className="text-[2.4rem] md:text-[3rem] font-semibold leading-[1.15] mb-3">

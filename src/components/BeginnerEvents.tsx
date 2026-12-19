@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { format } from "date-fns";
+import { toHelsinki } from "@/lib/helsinkiTime";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import EditorialCard from "@/components/editorial/EditorialCard";
@@ -27,9 +28,9 @@ const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
 
 function formatDate(startDate: string, endDate?: string) {
-  const start = new Date(startDate);
+  const start = toHelsinki(startDate);
   if (!endDate) return format(start, "EEEE d MMMM yyyy");
-  const end = new Date(endDate);
+  const end = toHelsinki(endDate);
   if (format(start, "yyyy-MM-dd") === format(end, "yyyy-MM-dd")) {
     return format(start, "EEEE d MMMM yyyy");
   }
@@ -37,10 +38,10 @@ function formatDate(startDate: string, endDate?: string) {
 }
 
 function formatTime(startDate: string, endDate?: string) {
-  const start = new Date(startDate);
+  const start = toHelsinki(startDate);
   const startTime = format(start, "HH:mm");
   if (!endDate) return startTime;
-  const end = new Date(endDate);
+  const end = toHelsinki(endDate);
   if (format(start, "yyyy-MM-dd") !== format(end, "yyyy-MM-dd")) return startTime;
   return `${startTime} – ${format(end, "HH:mm")}`;
 }

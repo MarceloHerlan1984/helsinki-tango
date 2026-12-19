@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { z } from "zod";
 import { format, differenceInSeconds } from "date-fns";
+import { helsinkiTime, toHelsinki } from "@/lib/helsinkiTime";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Section from "@/components/Section";
@@ -136,13 +137,12 @@ const EventDetail = () => {
             { key: id },
           );
           if (s) {
-            const start = new Date(s.startDate);
             const mapped: EventRow = {
               id: s._id,
               title: s.title,
               description: s.description ?? null,
               date: s.startDate,
-              time: format(start, "HH:mm"),
+              time: helsinkiTime(s.startDate),
               location: s.location ?? s.venue ?? null,
               image: s.coverImage
                 ? urlFor(s.coverImage)
@@ -381,7 +381,7 @@ const EventDetail = () => {
         <div className="w-full text-left mb-12">
           <AppearOnScroll>
             <p className="text-[1.4rem] tracking-[0.3rem] uppercase text-muted-foreground mb-6">
-              {format(new Date(event.date), "EEEE, MMMM d")}
+              {format(toHelsinki(event.date), "EEEE, MMMM d")}
               {event.time ? ` · ${event.time}` : ""}
               {event.location ? ` · ${event.location}` : ""}
               {statusText ? ` · ${statusText}` : ""}
