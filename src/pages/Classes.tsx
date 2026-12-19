@@ -18,7 +18,7 @@ import { Quote, Star } from "lucide-react";
 import CTA from "@/components/CTA";
 import Img from "@/components/Img";
 import FeaturedBeginnerCourse from "@/components/FeaturedBeginnerCourse";
-import WeeklyClassSlot from "@/components/WeeklyClassSlot";
+import WeeklySchedule from "@/components/WeeklySchedule";
 
 const sectionTitle =
   "text-[hsl(var(--editorial-text))] w-full mb-12 pb-6 border-b border-border text-left text-[3.6rem] md:text-[4rem] font-semibold leading-[1.2] tracking-[-0.01em]";
@@ -134,30 +134,7 @@ const Classes = () => {
         <div className="mt-12 inline-flex rounded-full border border-border px-6 py-3 text-[1.4rem] uppercase tracking-[0.2rem] text-muted-foreground">
           Winter Season · From January 2027
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 w-full mt-10">
-          {["Tuesday", "Thursday", "Sunday"].map((weekday) => (
-            <div
-              key={weekday}
-              className="rounded-[2rem] border border-border p-10 bg-card"
-            >
-              <h3 className="text-[3.2rem] font-semibold mb-10 text-center leading-[1.2]">
-                {weekday}
-              </h3>
-
-              <div className="space-y-6">
-                {weeklyClasses
-                  .filter((danceClass) => danceClass.weekday === weekday)
-                  .map((danceClass) => (
-                    <WeeklyClassSlot
-                      key={danceClass.id}
-                      danceClass={danceClass}
-                      registerLabel="Register"
-                    />
-                  ))}
-              </div>
-            </div>
-          ))}
-        </div>
+        <WeeklySchedule classes={weeklyClasses} registerLabel="Register" />
       </Section>
       <Section>
         <AppearOnScroll className="w-full mt-12 mb-16">

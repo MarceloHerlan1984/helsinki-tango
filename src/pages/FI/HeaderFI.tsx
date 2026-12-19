@@ -20,7 +20,7 @@ import LanguageToggle from "@/components/LanguageToggle";
  */
 const navLinks = [
   { to: "/fi/tunnit", label: "Tangotunnit" },
-  { to: "/fi/aloittelijat", label: "Aloittelijoille" },
+  { to: "/fi/alkeiskurssit", label: "Aloittelijoille" },
   { to: "/fi/yksityistunnit", label: "Yksityistunnit" },
   { to: "/fi/milongat", label: "Milongat" },
   { to: "/fi/tapahtumat", label: "Tapahtumat" },
@@ -52,20 +52,23 @@ const HeaderFI = () => {
           {/* LOGO */}
           <Link
             to="/fi"
-            className="font-sans text-[21px] font-bold text-foreground tracking-tight flex items-center"
+            className="font-sans text-[16px] leading-[1.15] sm:text-[21px] font-bold text-foreground tracking-tight flex items-center"
           >
             TANGO CLUB HELSINKI
             <span className="ml-2 w-2.5 h-2.5 bg-red-500 rounded-full translate-y-1"></span>
           </Link>
 
           {/* RIGHT ACTIONS */}
-          <div className="flex items-center gap-3 md:gap-5">
-            <ThemeToggle />
+          <div className="flex items-center gap-2 sm:gap-3 md:gap-5">
+            <div className="hidden sm:flex">
+              <ThemeToggle />
+            </div>
             <LanguageToggle />
-            <Link to="/fi/studion-vuokraus">
-              <button className="hidden sm:inline-flex items-center text-[1.4rem] md:text-[1.5rem] font-medium px-5 h-[40px] rounded-full border border-border text-foreground hover:bg-foreground hover:text-background transition-colors">
-                Vuokraa studio
-              </button>
+            <Link
+              to="/fi/ilmoittautuminen"
+              className="inline-flex items-center whitespace-nowrap text-[1.4rem] md:text-[1.5rem] font-medium px-5 h-[40px] rounded-full bg-foreground text-background hover:opacity-90 transition-opacity"
+            >
+              Ilmoittaudu
             </Link>
 
             {/* MOBILE MENU */}
@@ -75,7 +78,7 @@ const HeaderFI = () => {
                   className="flex items-center gap-2 p-2 text-foreground hover:text-muted-foreground transition-colors"
                   aria-label="Avaa valikko"
                 >
-                  <span className="text-[18px] md:text-[21px] font-medium leading-none">
+                  <span className="hidden sm:inline text-[18px] md:text-[21px] font-medium leading-none">
                     Valikko
                   </span>
 
@@ -93,7 +96,10 @@ const HeaderFI = () => {
               >
                 <div className="h-full flex flex-col px-8 py-8 overflow-y-auto overscroll-contain">
                   {/* CLOSE BUTTON */}
-                  <div className="flex justify-end">
+                  <div className="flex items-center justify-between sm:justify-end">
+                    <div className="sm:hidden">
+                      <ThemeToggle />
+                    </div>
                     <SheetClose asChild>
                       <button className="text-[1.6rem] text-foreground hover:text-muted-foreground transition-colors">
                         ✕

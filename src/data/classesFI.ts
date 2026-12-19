@@ -49,7 +49,7 @@ export const weeklyClasses: DanceClass[] = [
     level: "Alkeistaso",
     note: "Alkaa 7.1.2027",
     image: "/classes/g10.jpg",
-    href: "/beginner-classes",
+    href: "/fi/alkeiskurssit",
   },
   {
     id: "c5",
@@ -78,7 +78,7 @@ export const weeklyClasses: DanceClass[] = [
     level: "Alkeistaso",
     note: "Alkaa 10.1.2027",
     image: "/classes/g10.jpg",
-    href: "/beginner-classes",
+    href: "/fi/alkeiskurssit",
   },
   {
     id: "c8",
