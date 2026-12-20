@@ -58,10 +58,10 @@ const Kalenteri = () => {
                 Tangokalenteri Helsinki
               </h1>
               <p className="text-[1.8rem] leading-[1.8] text-muted-foreground md:text-[2rem]">
-                Kaikki Tango Club Helsingin argentiinalaisen tangon ja
-                neotangon tunnit, alkeiskurssit, työpajat, milongat ja
-                festivaalit yhdessä kalenterissa. Klikkaa tapahtumaa nähdäksesi
-                ajat, hinnat ja lisätiedot.
+                Kaikki Tango Club Helsingin argentiinalaisen tangon ja neotangon
+                tunnit, alkeiskurssit, työpajat, milongat ja festivaalit yhdessä
+                kalenterissa. Klikkaa tapahtumaa nähdäksesi ajat, hinnat ja
+                lisätiedot.
               </p>
               <p className="mt-5 text-[1.8rem] leading-[1.8] text-muted-foreground md:text-[2rem]">
                 Haluatko mukaan?{" "}
@@ -75,12 +75,12 @@ const Kalenteri = () => {
                 .
               </p>
             </div>
-
-            <div className="mt-12">
-              <MonthSchedule language="fi" />
-            </div>
           </div>
         </Section>
+
+        <div className="mx-auto -mt-4 w-full max-w-[130rem] px-4 pb-20 md:px-8 lg:-mt-16 lg:pb-32">
+          <MonthSchedule language="fi" />
+        </div>
 
         <section className="border-t border-border py-32 md:py-40">
           <div className="mx-auto max-w-7xl px-8">
@@ -128,8 +128,8 @@ const Kalenteri = () => {
                 Kaikki tunnit, milongat ja työpajat pidetään Tango Club
                 Helsingissä osoitteessa Kuortaneenkatu 13 B, 2. kerros, 00520
                 Helsinki. Studio sijaitsee Pasilassa, ja sinne pääsee helposti
-                julkisilla liikennevälineillä lyhyen kävelymatkan päästä
-                Pasilan asemalta.{" "}
+                julkisilla liikennevälineillä lyhyen kävelymatkan päästä Pasilan
+                asemalta.{" "}
                 <Link to="/fi/yhteystiedot" className={linkCls}>
                   Ota yhteyttä
                 </Link>

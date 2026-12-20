@@ -1,13 +1,10 @@
 import { useEffect, useMemo, useState } from "react";
 import FullCalendar from "@fullcalendar/react";
-import timeGridPlugin from "@fullcalendar/timegrid";
+import dayGridPlugin from "@fullcalendar/daygrid";
 import listPlugin from "@fullcalendar/list";
 import type { EventClickArg, EventInput } from "@fullcalendar/core";
 import { EVENT_KINDS, MONTH_COLORS } from "@/config/eventColors";
 import {
-  DAY_END,
-  DAY_START,
-  DayHeader,
   EventDialog,
   LOCALES,
   TEXT,
@@ -25,8 +22,6 @@ import {
 
 /** How many month tabs to show, starting from the current month. */
 const MONTHS_AHEAD = 6;
-
-const shortDate = (d: Date) => `${d.getDate()}.${d.getMonth() + 1}.`;
 
 const firstOfMonth = (d: Date) => new Date(d.getFullYear(), d.getMonth(), 1);
 
@@ -67,8 +62,8 @@ const Legend = ({ language }: { language: Language }) => (
 
 /**
  * Monthly timetable of our classes and events: a coloured tab for each
- * month, and for the chosen month one table per week with the weekdays and
- * dates across the top and the hours down the left. Phones get a list.
+ * month, and the chosen month as one table with the weekdays across the top
+ * and each day's classes as coloured blocks (name and time). Phones get a list.
  */
 const MonthSchedule = ({ language }: { language: Language }) => {
   const isPhone = useIsPhone();
@@ -205,52 +200,30 @@ const MonthSchedule = ({ language }: { language: Language }) => {
             noEventsText={t.noEvents}
           />
         ) : (
-          <div className="space-y-10">
-            {weeks.map((weekStart) => {
-              const weekEnd = addDays(weekStart, 6);
-              return (
-                <section key={weekStart.toISOString()}>
-                  <h3
-                    className="mb-3 text-[1.5rem] font-medium uppercase tracking-[0.2em]"
-                    style={{ color }}
-                  >
-                    {t.week} {shortDate(weekStart)}–{shortDate(weekEnd)}
-                  </h3>
-                  <FullCalendar
-                    key={weekStart.toISOString()}
-                    plugins={[timeGridPlugin]}
-                    initialView="timeGridWeek"
-                    initialDate={weekStart}
-                    headerToolbar={false}
-                    locales={LOCALES}
-                    locale={localeCode(language)}
-                    firstDay={1}
-                    height="auto"
-                    events={events}
-                    slotMinTime={DAY_START}
-                    slotMaxTime={DAY_END}
-                    slotDuration="01:00:00"
-                    expandRows
-                    nowIndicator={false}
-                    dayHeaderContent={(arg) => (
-                      <DayHeader arg={arg} language={language} />
-                    )}
-                    dayHeaderClassNames={(arg) =>
-                      isOtherMonth(arg.date) ? ["tch-other-month"] : []
-                    }
-                    dayCellClassNames={(arg) =>
-                      isOtherMonth(arg.date) ? ["tch-other-month"] : []
-                    }
-                    eventTimeFormat={TIME_FORMAT}
-                    slotLabelFormat={TIME_FORMAT}
-                    displayEventEnd
-                    eventClick={onEventClick}
-                    eventContent={renderEventContent}
-                  />
-                </section>
-              );
-            })}
-          </div>
+          <FullCalendar
+            key={`month-${month.toISOString()}`}
+            plugins={[dayGridPlugin]}
+            initialView="dayGridMonth"
+            initialDate={month}
+            headerToolbar={false}
+            locales={LOCALES}
+            locale={localeCode(language)}
+            firstDay={1}
+            height="auto"
+            fixedWeekCount={false}
+            showNonCurrentDates
+            events={events}
+            eventDisplay="block"
+            dayMaxEvents={false}
+            dayHeaderFormat={{ weekday: "long" }}
+            dayCellClassNames={(arg) =>
+              isOtherMonth(arg.date) ? ["tch-other-month"] : []
+            }
+            eventTimeFormat={TIME_FORMAT}
+            displayEventEnd
+            eventClick={onEventClick}
+            eventContent={renderEventContent}
+          />
         )}
       </div>
 
