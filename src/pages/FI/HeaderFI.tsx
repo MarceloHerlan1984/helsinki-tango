@@ -24,11 +24,11 @@ const navLinks = [
   { to: "/fi/yksityistunnit", label: "Yksityistunnit" },
   { to: "/fi/milongat", label: "Milongat" },
   { to: "/fi/tapahtumat", label: "Tapahtumat" },
+  { to: "/fi/kalenteri", label: "Kalenteri" },
   { to: "/fi/neotango", label: "Neotango" },
   { to: "/fi/tango-barre", label: "Tango Barre" },
   { to: "/fi/palvelut", label: "Lisää palveluita" },
   { to: "/fi/studion-vuokraus", label: "Vuokraa studio" },
-  { to: "/fi/salin-saatavuus", label: "Salin saatavuus" },
   { to: "/fi/yhteystiedot", label: "Yhteystiedot" },
 ];
 

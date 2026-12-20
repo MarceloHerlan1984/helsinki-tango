@@ -20,7 +20,7 @@ export const ROUTE_PAIRS: LocalePair[] = [
   { en: "/classes", fi: "/fi/tunnit" },
   { en: "/private-tango-lesson", fi: "/fi/yksityistunnit" },
   { en: "/rent", fi: "/fi/studion-vuokraus" },
-  { en: "/studio-calendar", fi: "/fi/salin-saatavuus" },
+  { en: "/calendar", fi: "/fi/kalenteri" },
   { en: "/our-story", fi: "/fi/historiamme" },
   { en: "/wedding-dance-helsinki", fi: "/fi/haatanssi" },
   { en: "/corporate-entertainment-helsinki", fi: "/fi/yritystilaisuudet" },

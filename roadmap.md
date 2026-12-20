@@ -18,7 +18,8 @@
 - [x] Link both eight-week course sessions and align schedules on related pages.
 - [x] Verify schedule content, navigation, tests and preview build without publishing.
 
-## Studio availability calendar
-- [x] Add the English and Finnish availability pages with responsive, localized Google Calendar views.
-- [x] Use /studio-calendar and /fi/salin-saatavuus, with redirects, navigation links, language alternates and sitemap entries.
-- [x] Verify responsive calendars, contact links, metadata and the preview build.
+## Calendars
+- [x] Public events calendar page at /calendar and /fi/kalenteri (Google Calendar "Tango Club Helsinki – Events", month view, agenda on phones).
+- [x] Studio availability (studio bookings + events, week view) shown on /rent and /fi/studion-vuokraus; old /studio-calendar, /sala, /fi/salin-saatavuus and /fi/sala redirect there.
+- [x] Calendar IDs live in src/config/calendars.ts; embeds use src/components/GoogleCalendarEmbed.tsx.
+- [ ] New events must also be added to the "Tango Club Helsinki – Events" Google Calendar.

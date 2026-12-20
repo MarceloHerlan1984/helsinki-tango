@@ -3,6 +3,8 @@ import BookingModal from "@/components/BookingModal";
 import { BOOKING_SERVICES } from "@/config/booking";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
+import GoogleCalendarEmbed from "@/components/GoogleCalendarEmbed";
+import { GOOGLE_CALENDARS } from "@/config/calendars";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
 import { studioFeatures } from "@/data/rentStudioFI";
 import { rentalHourlyRates } from "@/data/rentStudio";
@@ -600,6 +602,49 @@ function StudionVuokraus() {
           />
         </div>
       </Section>
+      {/* Saatavuus */}
+      <section
+        id="saatavuus"
+        className="py-32 md:py-40 border-t border-border scroll-mt-24"
+      >
+        <div className="max-w-7xl mx-auto px-8">
+          <div className="max-w-3xl mb-16">
+            <p className="uppercase tracking-[0.35em] text-[1.4rem] text-muted-foreground mb-6">
+              SAATAVUUS
+            </p>
+
+            <h2 className="font-serif text-[4.5rem] md:text-[6.5rem] leading-[1.05] tracking-tight">
+              Milloin studio
+              <br />
+              on vapaana?
+            </h2>
+
+            <p className="mt-10 text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground max-w-3xl">
+              Väritetyt lohkot ovat tuntejamme, tapahtumiamme ja olemassa olevia
+              varauksia. Tyhjät kohdat ovat vapaita. Löysitkö sopivan ajan?
+              Lähetä meille varauspyyntö.
+            </p>
+          </div>
+
+          <GoogleCalendarEmbed
+            calendars={[GOOGLE_CALENDARS.studio, GOOGLE_CALENDARS.events]}
+            desktopMode="WEEK"
+            language="fi"
+            title="Studion saatavuuskalenteri"
+          />
+
+          <div className="mt-16">
+            <BookingModal
+              service={BOOKING_SERVICES.studio}
+              trigger={
+                <button className="flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
+                  Pyydä varausta
+                </button>
+              }
+            />
+          </div>
+        </div>
+      </section>
       {/* Vuokrausehdot */}
       <section className="py-32 md:py-40 border-t border-border">
         <div className="max-w-7xl mx-auto px-8">
