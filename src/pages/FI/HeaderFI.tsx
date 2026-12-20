@@ -28,6 +28,7 @@ const navLinks = [
   { to: "/fi/tango-barre", label: "Tango Barre" },
   { to: "/fi/palvelut", label: "Lisää palveluita" },
   { to: "/fi/studion-vuokraus", label: "Vuokraa studio" },
+  { to: "/fi/sala", label: "Sali" },
   { to: "/fi/yhteystiedot", label: "Yhteystiedot" },
 ];
 

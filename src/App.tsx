@@ -24,6 +24,7 @@ const Terms = lazy(() => import("./pages/Terms"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Services = lazy(() => import("./pages/Services"));
 const RentStudio = lazy(() => import("./pages/RentStudio"));
+const Sala = lazy(() => import("./pages/Sala"));
 const Registration = lazy(() => import("./pages/Registration"));
 const LearnArgentineTango = lazy(() => import("./pages/LearnArgentineTango"));
 const SEOLandingRoute = lazy(() => import("./pages/seo/SEOLandingRoute"));
@@ -38,6 +39,7 @@ const OurHistory = lazy(() => import("./pages/OurHistory"));
 const Neotango = lazy(() => import("./pages/Neotango"));
 const TangoBarre = lazy(() => import("./pages/TangoBarre"));
 const StudionVuokraus = lazy(() => import("./pages/FI/StudionVuokraus"));
+const SalaFI = lazy(() => import("./pages/FI/SalaFI"));
 const Tunnit = lazy(() => import("./pages/FI/Tunnit"));
 const Yksityistunnit = lazy(() => import("./pages/FI/Yksityistunnit"));
 const Historiamme = lazy(() => import("./pages/FI/Historiamme"));
@@ -83,6 +85,7 @@ const App = () => (
             <Route path="/services" element={<Services />} />
             <Route path="/terms" element={<Terms />} />
             <Route path="/rent" element={<RentStudio />} />
+            <Route path="/sala" element={<Sala />} />
             <Route path="/fi" element={<HomeFI />} />
             <Route path="/milongas" element={<Milongas />} />
             <Route path="/registration" element={<Registration />} />
@@ -91,6 +94,7 @@ const App = () => (
             <Route path="/wedding-dance-helsinki" element={<WeddingDance />} />
             {/* --- Finnish routes --- */}
             <Route path="/fi/studion-vuokraus" element={<StudionVuokraus />} />
+            <Route path="/fi/sala" element={<SalaFI />} />
             <Route path="/fi/tunnit" element={<Tunnit />} />
             <Route path="/fi/yksityistunnit" element={<Yksityistunnit />} />
             <Route path="/fi/historiamme" element={<Historiamme />} />

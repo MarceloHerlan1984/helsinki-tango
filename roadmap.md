@@ -17,3 +17,8 @@
 - [x] Replace the Classes schedule with the requested Tuesday, Thursday and Sunday sessions.
 - [x] Link both eight-week course sessions and align schedules on related pages.
 - [x] Verify schedule content, navigation, tests and preview build without publishing.
+
+## Studio availability calendar
+- [x] Add the Spanish and Finnish availability pages with responsive Google Calendar views.
+- [x] Add both routes, navigation links, language alternates and sitemap entries.
+- [x] Verify desktop and mobile calendars, contact links, metadata and the preview build.
