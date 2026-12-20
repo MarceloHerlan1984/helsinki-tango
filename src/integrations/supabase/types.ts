@@ -29,6 +29,7 @@ export type Database = {
           time: string | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           capacity?: number | null
           created_at?: string
@@ -71,6 +72,7 @@ export type Database = {
           message: string | null
           status: Database["public"]["Enums"]["registration_status"]
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -113,6 +115,7 @@ export type Database = {
           name: string
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           dates?: string | null
@@ -139,6 +142,7 @@ export type Database = {
           email: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -158,6 +162,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
