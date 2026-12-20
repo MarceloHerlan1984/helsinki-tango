@@ -442,7 +442,7 @@ All colors MUST be HSL.
   color: inherit;
 }
 .tch-calendar .fc .fc-col-header-cell-cushion,
-.tch-calendar .fc .fc-list-day-text {
+.tch-calendar .fc .fc-list-day-side-text {
   text-transform: capitalize;
 }
 @media (max-width: 767px) {
@@ -458,8 +458,56 @@ All colors MUST be HSL.
   cursor: pointer;
   border-radius: 0.6rem;
 }
-.tch-calendar .fc .tch-source-studio {
+.tch-calendar .fc .tch-busy {
   cursor: default;
+}
+/* Column headers: weekday with the date underneath */
+.tch-calendar .tch-day-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.25;
+  padding: 0.4rem 0;
+}
+.tch-calendar .tch-day-name {
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.tch-calendar .tch-day-date {
+  font-size: 0.9em;
+  color: hsl(var(--muted-foreground));
+}
+/* Days that belong to the previous/next month in the monthly timetable */
+.tch-calendar .fc .tch-other-month {
+  opacity: 0.45;
+}
+.tch-calendar .fc-timegrid-event .fc-event-title {
+  font-weight: 500;
+  line-height: 1.25;
+}
+.tch-calendar.tch-schedule .fc .fc-timegrid-slot {
+  height: 6rem;
+}
+.tch-calendar .tch-ev {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.3rem 0.4rem;
+  overflow: hidden;
+  height: 100%;
+}
+.tch-calendar .tch-ev-title {
+  font-weight: 600;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.tch-calendar .tch-ev-time {
+  font-size: 0.85em;
+  opacity: 0.85;
+}
+.tch-month-tab:focus-visible {
+  outline: 2px solid hsl(var(--foreground));
+  outline-offset: 2px;
 }
 .tch-calendar .fc .fc-daygrid-block-event {
   padding: 0.2rem 0.4rem;

@@ -3,7 +3,7 @@ import FooterFI from "@/pages/FI/FooterFI";
 import HeaderFI from "@/pages/FI/HeaderFI";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import TangoCalendar from "@/components/TangoCalendar";
+import MonthSchedule from "@/components/calendar/MonthSchedule";
 
 const linkCls =
   "font-medium text-foreground underline underline-offset-4 transition-opacity hover:opacity-60";
@@ -77,7 +77,7 @@ const Kalenteri = () => {
             </div>
 
             <div className="mt-12">
-              <TangoCalendar sources={["events"]} view="month" language="fi" />
+              <MonthSchedule language="fi" />
             </div>
           </div>
         </Section>

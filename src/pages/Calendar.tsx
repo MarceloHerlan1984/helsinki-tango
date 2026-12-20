@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import TangoCalendar from "@/components/TangoCalendar";
+import MonthSchedule from "@/components/calendar/MonthSchedule";
 
 const linkCls =
   "font-medium text-foreground underline underline-offset-4 transition-opacity hover:opacity-60";
@@ -76,7 +76,7 @@ const Calendar = () => {
             </div>
 
             <div className="mt-12">
-              <TangoCalendar sources={["events"]} view="month" language="en" />
+              <MonthSchedule language="en" />
             </div>
           </div>
         </Section>

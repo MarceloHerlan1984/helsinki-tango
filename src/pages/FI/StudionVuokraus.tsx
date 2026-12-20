@@ -3,7 +3,7 @@ import BookingModal from "@/components/BookingModal";
 import { BOOKING_SERVICES } from "@/config/booking";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import TangoCalendar from "@/components/TangoCalendar";
+import StudioWeekCalendar from "@/components/calendar/StudioWeekCalendar";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
 import { studioFeatures } from "@/data/rentStudioFI";
 import { rentalHourlyRates } from "@/data/rentStudio";
@@ -625,9 +625,8 @@ function StudionVuokraus() {
             </p>
           </div>
 
-          <TangoCalendar
+          <StudioWeekCalendar
             sources={["studio", "events"]}
-            view="week"
             language="fi"
           />
 
