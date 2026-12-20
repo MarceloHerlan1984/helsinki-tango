@@ -19,6 +19,6 @@
 - [x] Verify schedule content, navigation, tests and preview build without publishing.
 
 ## Studio availability calendar
-- [x] Add the Spanish and Finnish availability pages with responsive Google Calendar views.
-- [x] Add both routes, navigation links, language alternates and sitemap entries.
-- [x] Verify desktop and mobile calendars, contact links, metadata and the preview build.
+- [x] Add the English and Finnish availability pages with responsive, localized Google Calendar views.
+- [x] Use /studio-calendar and /fi/salin-saatavuus, with redirects, navigation links, language alternates and sitemap entries.
+- [x] Verify responsive calendars, contact links, metadata and the preview build.

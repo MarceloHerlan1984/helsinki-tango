@@ -26,7 +26,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/sala</loc>
+    <loc>https://www.tangoclubhelsinki.com/studio-calendar</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -141,7 +141,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/fi/sala</loc>
+    <loc>https://www.tangoclubhelsinki.com/fi/salin-saatavuus</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

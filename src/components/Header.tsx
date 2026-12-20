@@ -20,7 +20,7 @@ const navLinks = [
   { to: "/tango-barre-helsinki", label: "Tango Barre" },
   { to: "/services", label: "More Services" },
   { to: "/rent", label: "Rent Studio" },
-  { to: "/sala", label: "Sala" },
+  { to: "/studio-calendar", label: "Studio Calendar" },
   { to: "/contact", label: "Contact" },
 ];
 

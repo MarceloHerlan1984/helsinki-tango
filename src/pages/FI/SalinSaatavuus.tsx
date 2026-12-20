@@ -8,15 +8,15 @@ const CALENDAR_ID =
   "71d8442f7ba6c748480aeabb71dbcec26e29ad33d976fbd6b97bf813af897c76@group.calendar.google.com";
 
 const calendarUrl = (mode: "WEEK" | "AGENDA") =>
-  `https://calendar.google.com/calendar/embed?src=${encodeURIComponent(CALENDAR_ID)}&ctz=Europe/Helsinki&mode=${mode}&wkst=2&showTitle=0&showPrint=0&showCalendars=0&showTz=0`;
+  `https://calendar.google.com/calendar/embed?src=${encodeURIComponent(CALENDAR_ID)}&ctz=Europe/Helsinki&hl=fi&mode=${mode}&wkst=2&showTitle=0&showPrint=0&showCalendars=0&showTz=0`;
 
-const SalaFI = () => {
+const SalinSaatavuus = () => {
   return (
     <>
       <SEO
         title="Salin saatavuus | Tango Club Helsinki"
         description="Tarkista Tango Club Helsingin salin vapaat ja varatut ajat Pasilassa. Katso ajantasainen viikkosaatavuus ja ota yhteyttä varauspyynnön tekemiseksi."
-        path="/fi/sala"
+        path="/fi/salin-saatavuus"
       />
       <HeaderFI />
 
@@ -73,4 +73,4 @@ const SalaFI = () => {
   );
 };
 
-export default SalaFI;
+export default SalinSaatavuus;
