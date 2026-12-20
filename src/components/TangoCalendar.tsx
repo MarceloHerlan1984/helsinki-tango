@@ -72,6 +72,30 @@ type Selected = {
   location?: string;
 };
 
+/**
+ * In the week grid, a timed event lasting more than a day (a festival
+ * weekend) would cover whole columns and hide the milongas inside it.
+ * Show it as a bar in the all-day row instead.
+ */
+const asBannerIfMultiDay = (event: EventInput): EventInput => {
+  if (
+    event.allDay ||
+    typeof event.start !== "string" ||
+    typeof event.end !== "string"
+  ) {
+    return event;
+  }
+  const start = new Date(event.start);
+  const end = new Date(event.end);
+  if (end.getTime() - start.getTime() < 20 * 60 * 60 * 1000) return event;
+  const day = (d: Date) =>
+    `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const lastDay = new Date(end);
+  if (end.getHours() || end.getMinutes())
+    lastDay.setDate(lastDay.getDate() + 1);
+  return { ...event, allDay: true, start: day(start), end: day(lastDay) };
+};
+
 const URL_PATTERN = /(https?:\/\/[^\s]+)/g;
 const IS_URL = /^https?:\/\//;
 
@@ -148,11 +172,13 @@ const TangoCalendar = ({ sources, view, language }: Props) => {
           color: source.color,
           textColor: "#ffffff",
           classNames: [`tch-source-${key}`],
-          eventDataTransform: (raw: EventInput) =>
-            source.details ? raw : { ...raw, title: t.busy },
+          eventDataTransform: (raw: EventInput) => {
+            const event = source.details ? raw : { ...raw, title: t.busy };
+            return view === "week" ? asBannerIfMultiDay(event) : event;
+          },
         };
       }),
-    [sources, t.busy],
+    [sources, t.busy, view],
   );
 
   const initialView = isPhone
