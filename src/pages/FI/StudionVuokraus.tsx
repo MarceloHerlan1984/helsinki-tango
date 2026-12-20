@@ -3,8 +3,7 @@ import BookingModal from "@/components/BookingModal";
 import { BOOKING_SERVICES } from "@/config/booking";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import GoogleCalendarEmbed from "@/components/GoogleCalendarEmbed";
-import { GOOGLE_CALENDARS } from "@/config/calendars";
+import TangoCalendar from "@/components/TangoCalendar";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
 import { studioFeatures } from "@/data/rentStudioFI";
 import { rentalHourlyRates } from "@/data/rentStudio";
@@ -626,11 +625,10 @@ function StudionVuokraus() {
             </p>
           </div>
 
-          <GoogleCalendarEmbed
-            calendars={[GOOGLE_CALENDARS.studio, GOOGLE_CALENDARS.events]}
-            desktopMode="WEEK"
+          <TangoCalendar
+            sources={["studio", "events"]}
+            view="week"
             language="fi"
-            title="Studion saatavuuskalenteri"
           />
 
           <div className="mt-16">

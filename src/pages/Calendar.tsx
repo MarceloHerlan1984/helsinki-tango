@@ -3,8 +3,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import GoogleCalendarEmbed from "@/components/GoogleCalendarEmbed";
-import { GOOGLE_CALENDARS } from "@/config/calendars";
+import TangoCalendar from "@/components/TangoCalendar";
 
 const Calendar = () => {
   return (
@@ -50,12 +49,7 @@ const Calendar = () => {
             </div>
 
             <div className="mt-12">
-              <GoogleCalendarEmbed
-                calendars={[GOOGLE_CALENDARS.events]}
-                desktopMode="MONTH"
-                language="en"
-                title="Tango Club Helsinki events calendar"
-              />
+              <TangoCalendar sources={["events"]} view="month" language="en" />
             </div>
           </div>
         </Section>

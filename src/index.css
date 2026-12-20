@@ -388,3 +388,97 @@ All colors MUST be HSL.
 .animate-fadeIn {
   animation: fadeIn 0.35s ease;
 }
+
+/* Calendario propio (FullCalendar) — usa los colores del tema claro/oscuro */
+.tch-calendar {
+  --fc-small-font-size: 0.85em;
+  --fc-page-bg-color: hsl(var(--card));
+  --fc-neutral-bg-color: hsl(var(--muted));
+  --fc-neutral-text-color: hsl(var(--muted-foreground));
+  --fc-border-color: hsl(var(--border));
+  --fc-today-bg-color: hsl(var(--muted) / 0.6);
+  --fc-list-event-hover-bg-color: hsl(var(--muted));
+  --fc-button-text-color: hsl(var(--foreground));
+  --fc-button-bg-color: transparent;
+  --fc-button-border-color: hsl(var(--border));
+  --fc-button-hover-bg-color: hsl(var(--muted));
+  --fc-button-hover-border-color: hsl(var(--border));
+  --fc-button-active-bg-color: hsl(var(--foreground));
+  --fc-button-active-border-color: hsl(var(--foreground));
+  --fc-event-border-color: transparent;
+  font-size: 1.4rem;
+  color: hsl(var(--card-foreground));
+}
+.tch-calendar .fc .fc-toolbar-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 2.4rem;
+}
+.tch-calendar .fc .fc-toolbar-title::first-letter {
+  text-transform: uppercase;
+}
+.tch-calendar .fc .fc-button {
+  border-radius: 9999px;
+  padding: 0.6rem 1.4rem;
+  font-size: 1.4rem;
+  text-transform: capitalize;
+  box-shadow: none;
+}
+.tch-calendar .fc .fc-button-primary:not(:disabled):active,
+.tch-calendar .fc .fc-button-primary:not(:disabled).fc-button-active {
+  color: hsl(var(--background));
+}
+.tch-calendar .fc .fc-button-primary:disabled {
+  opacity: 0.4;
+  background: transparent;
+  color: hsl(var(--foreground));
+}
+.tch-calendar .fc .fc-button:focus-visible {
+  outline: 2px solid hsl(var(--foreground));
+  outline-offset: 2px;
+}
+.tch-calendar .fc .fc-col-header-cell-cushion,
+.tch-calendar .fc .fc-daygrid-day-number,
+.tch-calendar .fc .fc-list-day-cushion a {
+  color: inherit;
+}
+.tch-calendar .fc .fc-col-header-cell-cushion,
+.tch-calendar .fc .fc-list-day-text {
+  text-transform: capitalize;
+}
+@media (max-width: 767px) {
+  .tch-calendar .fc .fc-toolbar {
+    flex-direction: column-reverse;
+    gap: 1.2rem;
+  }
+  .tch-calendar .fc .fc-toolbar-title {
+    font-size: 1.9rem;
+  }
+}
+.tch-calendar .fc .fc-event {
+  cursor: pointer;
+  border-radius: 0.6rem;
+}
+.tch-calendar .fc .tch-source-studio {
+  cursor: default;
+}
+.tch-calendar .fc .fc-daygrid-block-event {
+  padding: 0.2rem 0.4rem;
+}
+.tch-calendar .fc .fc-daygrid-block-event .fc-event-main-frame {
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.tch-calendar .fc .fc-daygrid-block-event .fc-event-time {
+  font-weight: 600;
+}
+.tch-calendar .fc .fc-daygrid-block-event .fc-event-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.3;
+}
+.tch-calendar .fc .fc-timegrid-slot {
+  height: 2.4rem;
+}
+.tch-calendar .fc .fc-list-event:hover td {
+  background: hsl(var(--muted));
+}

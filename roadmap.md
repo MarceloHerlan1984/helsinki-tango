@@ -21,5 +21,5 @@
 ## Calendars
 - [x] Public events calendar page at /calendar and /fi/kalenteri (Google Calendar "Tango Club Helsinki – Events", month view, agenda on phones).
 - [x] Studio availability (studio bookings + events, week view) shown on /rent and /fi/studion-vuokraus; old /studio-calendar, /sala, /fi/salin-saatavuus and /fi/sala redirect there.
-- [x] Calendar IDs live in src/config/calendars.ts; embeds use src/components/GoogleCalendarEmbed.tsx.
+- [x] Calendars are drawn by the site (FullCalendar, src/components/TangoCalendar.tsx) from the public Google Calendars via /api/calendar (Vercel function, api/calendar.ts). Week grid shows 10:00–24:00 only; studio bookings are sent to the browser as "Booked" without details.
 - [ ] New events must also be added to the "Tango Club Helsinki – Events" Google Calendar.

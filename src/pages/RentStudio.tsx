@@ -4,8 +4,7 @@ import BookingModal from "@/components/BookingModal";
 import { BOOKING_SERVICES } from "@/config/booking";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import GoogleCalendarEmbed from "@/components/GoogleCalendarEmbed";
-import { GOOGLE_CALENDARS } from "@/config/calendars";
+import TangoCalendar from "@/components/TangoCalendar";
 import { useState } from "react";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
 import { studioFeatures, rentalHourlyRates } from "@/data/rentStudio";
@@ -680,11 +679,10 @@ function RentStudio() {
             </p>
           </div>
 
-          <GoogleCalendarEmbed
-            calendars={[GOOGLE_CALENDARS.studio, GOOGLE_CALENDARS.events]}
-            desktopMode="WEEK"
+          <TangoCalendar
+            sources={["studio", "events"]}
+            view="week"
             language="en"
-            title="Studio availability calendar"
           />
 
           <div className="mt-16">

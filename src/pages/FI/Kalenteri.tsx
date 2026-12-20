@@ -3,8 +3,7 @@ import FooterFI from "@/pages/FI/FooterFI";
 import HeaderFI from "@/pages/FI/HeaderFI";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import GoogleCalendarEmbed from "@/components/GoogleCalendarEmbed";
-import { GOOGLE_CALENDARS } from "@/config/calendars";
+import TangoCalendar from "@/components/TangoCalendar";
 
 const Kalenteri = () => {
   return (
@@ -28,7 +27,8 @@ const Kalenteri = () => {
               </h1>
               <p className="text-[1.8rem] leading-[1.8] text-muted-foreground md:text-[2rem]">
                 Viikoittaiset tunnit, kurssit, työpajat, milongat ja festivaalit
-                Tango Club Helsingissä. Klikkaa tapahtumaa nähdäksesi lisätiedot.
+                Tango Club Helsingissä. Klikkaa tapahtumaa nähdäksesi
+                lisätiedot.
               </p>
               <p className="mt-5 text-[1.8rem] leading-[1.8] text-muted-foreground md:text-[2rem]">
                 Haluatko mukaan?{" "}
@@ -50,12 +50,7 @@ const Kalenteri = () => {
             </div>
 
             <div className="mt-12">
-              <GoogleCalendarEmbed
-                calendars={[GOOGLE_CALENDARS.events]}
-                desktopMode="MONTH"
-                language="fi"
-                title="Tango Club Helsingin tapahtumakalenteri"
-              />
+              <TangoCalendar sources={["events"]} view="month" language="fi" />
             </div>
           </div>
         </Section>
