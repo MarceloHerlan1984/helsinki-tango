@@ -74,12 +74,12 @@ const Calendar = () => {
                 .
               </p>
             </div>
-
-            <div className="mt-12">
-              <MonthSchedule language="en" />
-            </div>
           </div>
         </Section>
+
+        <div className="mx-auto -mt-4 w-full max-w-[130rem] px-4 pb-20 md:px-8 lg:-mt-16 lg:pb-32">
+          <MonthSchedule language="en" />
+        </div>
 
         <section className="border-t border-border py-32 md:py-40">
           <div className="mx-auto max-w-7xl px-8">

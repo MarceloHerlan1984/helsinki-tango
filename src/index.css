@@ -485,8 +485,22 @@ All colors MUST be HSL.
   font-weight: 500;
   line-height: 1.25;
 }
-.tch-calendar.tch-schedule .fc .fc-timegrid-slot {
-  height: 6rem;
+.tch-calendar.tch-schedule .fc .fc-daygrid-day-frame {
+  min-height: 9rem;
+}
+.tch-calendar.tch-schedule .fc .fc-daygrid-day-number {
+  font-weight: 600;
+  padding: 0.6rem 0.8rem;
+}
+.tch-calendar.tch-schedule .fc .fc-daygrid-event {
+  margin: 0.2rem 0.4rem 0.4rem;
+}
+.tch-calendar.tch-schedule .fc .fc-day-today {
+  background: transparent;
+}
+.tch-calendar.tch-schedule .fc .fc-day-today .fc-daygrid-day-number {
+  text-decoration: underline;
+  text-underline-offset: 0.4rem;
 }
 .tch-calendar .tch-ev {
   display: flex;
@@ -529,4 +543,15 @@ All colors MUST be HSL.
 }
 .tch-calendar .fc .fc-list-event:hover td {
   background: hsl(var(--muted));
+}
+.tch-calendar .fc .fc-daygrid-event,
+.tch-calendar .fc .fc-daygrid-event .tch-ev-title {
+  white-space: normal;
+}
+/* Month timetable: at most two lines of the name; the full name is in the dialog */
+.tch-calendar.tch-schedule .fc .fc-daygrid-event .tch-ev-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
