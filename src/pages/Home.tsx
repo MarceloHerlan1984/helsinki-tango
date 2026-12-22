@@ -253,7 +253,9 @@ const Home = () => {
           />
         </AppearOnScroll>
       </Section>
-      <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 w-full">
+      {/* mb: own space below, so the button never touches the next heading
+          when the upcoming-milongas strip is empty or still loading. */}
+      <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-6 mb-12 md:mb-20 lg:mb-32 w-full">
         <Link
           to="/classes"
           className="
