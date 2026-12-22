@@ -6,7 +6,6 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import SEO from "@/components/SEO";
 import { Play } from "lucide-react";
 import { videos } from "@/data/classes";
-import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
 const YouTubeThumbnail = ({
@@ -181,20 +180,19 @@ const Videos = () => {
           </AppearOnScroll>
 
           <AppearOnScroll delay={300}>
-            <div className="flex flex-col sm:flex-row justify-center gap-6 mt-20">
-              <Link to="/classes">
-                <Button
-                  size="lg"
-                  className="min-w-[220px] bg-foreground text-background hover:bg-foreground/90"
-                >
-                  Explore Classes
-                </Button>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-20">
+              <Link
+                to="/classes"
+                className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[52px] w-full max-w-[280px] sm:w-auto sm:max-w-none rounded-full transition-colors bg-foreground text-background border border-foreground hover:bg-foreground/90"
+              >
+                Explore Classes
               </Link>
 
-              <Link to="/events">
-                <Button size="lg" variant="outline" className="min-w-[220px]">
-                  Upcoming Events
-                </Button>
+              <Link
+                to="/events"
+                className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[52px] w-full max-w-[280px] sm:w-auto sm:max-w-none rounded-full transition-colors border border-foreground text-foreground hover:bg-foreground hover:text-background"
+              >
+                Upcoming Events
               </Link>
             </div>
           </AppearOnScroll>
