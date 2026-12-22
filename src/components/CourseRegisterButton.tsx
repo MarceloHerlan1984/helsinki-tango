@@ -5,6 +5,7 @@ import {
   isEarlyBird,
   type CourseGroup,
 } from "@/data/beginnerCourse";
+import { courseCalendarEvent, courseShare } from "@/data/beginnerCourseShare";
 import { beginnerCourseCopy } from "@/data/beginnerCourseCopy";
 import type { Locale } from "@/config/i18nRoutes";
 import { cn } from "@/lib/utils";
@@ -43,6 +44,8 @@ export default function CourseRegisterButton({
           : `€${regularPrice}`
       }
       title={`${copy.title} (${text.day})`}
+      calendarEvent={courseCalendarEvent(group, locale)}
+      share={courseShare(group, locale)}
       description={`${text.day} ${text.time}, ${text.starts.toLowerCase()}. ${copy.completeForm}`}
       trigger={
         <button

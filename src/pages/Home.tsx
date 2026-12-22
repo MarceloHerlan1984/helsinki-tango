@@ -15,7 +15,6 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import InviteFriend from "@/components/InviteFriend";
 import Img from "@/components/Img";
 import { rentalHourlyRates } from "@/data/rentStudio";
 
@@ -274,8 +273,6 @@ const Home = () => {
         >
           Book Your First Tango Class
         </Link>
-
-        <InviteFriend />
       </div>
       {/* Upcoming events strip */}
       <UpcomingMilongas />
@@ -469,8 +466,6 @@ const Home = () => {
                 >
                   Join a Class
                 </Link>
-
-                <InviteFriend />
               </div>
             </div>
           </div>

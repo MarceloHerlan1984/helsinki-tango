@@ -170,7 +170,6 @@ export const buildTallyEmbedUrl = (
   const params = new URLSearchParams({
     alignLeft: "1",
     hideTitle: "1",
-    transparentBackground: "1",
     dynamicHeight: "1",
   });
 
@@ -188,5 +187,8 @@ export const buildTallyEmbedUrl = (
   if (eventId) params.set("eventId", eventId);
   if (price) params.set("price", price);
 
-  return `${baseUrl}?${params.toString().replace(/\+/g, "%20")}`;
+  // The /embed/ address applies the layout options above and tells this page,
+  // through postMessage, when the form has been sent.
+  const embedUrl = baseUrl.replace("tally.so/r/", "tally.so/embed/");
+  return `${embedUrl}?${params.toString().replace(/\+/g, "%20")}`;
 };

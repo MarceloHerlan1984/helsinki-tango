@@ -1,5 +1,7 @@
 import Section from "@/components/Section";
 import CourseRegisterButton from "@/components/CourseRegisterButton";
+import InviteFriend from "@/components/InviteFriend";
+import { courseShare } from "@/data/beginnerCourseShare";
 import EditorialCard from "@/components/editorial/EditorialCard";
 import { beginnerCourse, isEarlyBird } from "@/data/beginnerCourse";
 import { beginnerCourseCopy } from "@/data/beginnerCourseCopy";
@@ -59,11 +61,17 @@ export default function FeaturedBeginnerCourse({
               ) : (
                 <p className="text-[2rem] font-semibold">{copy.priceOnly}</p>
               )}
-              <CourseRegisterButton
-                group={group}
-                locale={locale}
-                className="mt-8 w-full sm:w-auto"
-              />
+              <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-4">
+                <CourseRegisterButton
+                  group={group}
+                  locale={locale}
+                  className="w-full sm:w-auto"
+                />
+                <InviteFriend
+                  {...courseShare(group, locale)}
+                  className="h-[48px] text-[1.5rem]"
+                />
+              </div>
             </EditorialCard>
           );
         })}

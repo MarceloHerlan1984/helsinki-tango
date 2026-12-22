@@ -1,0 +1,116 @@
+/** Links and files that put an event in the visitor's own calendar. */
+export type CalendarEventInput = {
+  title: string;
+  description?: string | null;
+  location?: string | null;
+  /** ISO string or Date for the first start. */
+  start: string | Date;
+  /** ISO string or Date. If omitted, defaultDurationMinutes is used. */
+  end?: string | Date | null;
+  defaultDurationMinutes?: number;
+  /** Public page of the event, added to the description. */
+  url?: string;
+  /** Repeat every week this many times in total, e.g. 8 for a course. */
+  weeklyCount?: number;
+};
+
+const toDate = (v: string | Date) => (v instanceof Date ? v : new Date(v));
+
+export function resolveDates(e: CalendarEventInput) {
+  const start = toDate(e.start);
+  const end = e.end
+    ? toDate(e.end)
+    : new Date(start.getTime() + (e.defaultDurationMinutes ?? 90) * 60000);
+  return { start, end };
+}
+
+const toIcsUtc = (d: Date) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
+
+const rrule = (e: CalendarEventInput) =>
+  e.weeklyCount && e.weeklyCount > 1
+    ? `RRULE:FREQ=WEEKLY;COUNT=${e.weeklyCount}`
+    : null;
+
+const details = (e: CalendarEventInput) =>
+  [e.description, e.url].filter(Boolean).join("\n\n");
+
+export function googleCalendarUrl(e: CalendarEventInput) {
+  const { start, end } = resolveDates(e);
+  const params = new URLSearchParams({
+    action: "TEMPLATE",
+    text: e.title,
+    dates: `${toIcsUtc(start)}/${toIcsUtc(end)}`,
+    details: details(e),
+    location: e.location ?? "",
+    ctz: "Europe/Helsinki",
+  });
+  const repeat = rrule(e);
+  if (repeat) params.set("recur", repeat);
+  return `https://calendar.google.com/calendar/render?${params.toString()}`;
+}
+
+/** Outlook's web link cannot repeat an event, so a course uses the .ics file. */
+export function outlookCalendarUrl(e: CalendarEventInput) {
+  if (rrule(e)) return null;
+  const { start, end } = resolveDates(e);
+  const params = new URLSearchParams({
+    path: "/calendar/action/compose",
+    rru: "addevent",
+    subject: e.title,
+    body: details(e),
+    location: e.location ?? "",
+    startdt: start.toISOString(),
+    enddt: end.toISOString(),
+  });
+  return `https://outlook.live.com/calendar/0/deeplink/compose?${params.toString()}`;
+}
+
+export function buildIcs(e: CalendarEventInput): string {
+  const { start, end } = resolveDates(e);
+  const uid = `${start.getTime()}-${e.title.replace(/\W+/g, "-").toLowerCase()}@tangoclubhelsinki.com`;
+  const esc = (s: string) =>
+    s
+      .replace(/\\/g, "\\\\")
+      .replace(/\n/g, "\\n")
+      .replace(/,/g, "\\,")
+      .replace(/;/g, "\\;");
+  const desc = details(e);
+  return [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//Tango Club Helsinki//EN",
+    "CALSCALE:GREGORIAN",
+    "METHOD:PUBLISH",
+    "BEGIN:VEVENT",
+    `UID:${uid}`,
+    `DTSTAMP:${toIcsUtc(new Date())}`,
+    `DTSTART:${toIcsUtc(start)}`,
+    `DTEND:${toIcsUtc(end)}`,
+    rrule(e) ?? "",
+    `SUMMARY:${esc(e.title)}`,
+    desc ? `DESCRIPTION:${esc(desc)}` : "",
+    e.location ? `LOCATION:${esc(e.location)}` : "",
+    e.url ? `URL:${e.url}` : "",
+    "END:VEVENT",
+    "END:VCALENDAR",
+  ]
+    .filter(Boolean)
+    .join("\r\n");
+}
+
+export function downloadIcs(e: CalendarEventInput) {
+  const blob = new Blob([buildIcs(e)], { type: "text/calendar;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  const safe = e.title.replace(/[^a-z0-9]+/gi, "-").toLowerCase();
+  a.href = url;
+  a.download = `${safe || "event"}.ics`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 500);
+}
+
+/** Absolute address of a page on the site, for sharing and calendar notes. */
+export const siteUrl = (path: string) =>
+  `https://www.tangoclubhelsinki.com${path.startsWith("/") ? path : `/${path}`}`;

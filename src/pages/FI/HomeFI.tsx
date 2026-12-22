@@ -4,7 +4,6 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import { Link } from "react-router-dom";
 import BeginnerCoursePromo from "@/components/BeginnerCoursePromo";
 import Section from "@/components/Section";
-import InviteFriend from "@/components/InviteFriend";
 import {
   Accordion,
   AccordionContent,
@@ -282,8 +281,6 @@ export default function HomeFI() {
         >
           Aloita nyt
         </Link>
-
-        <InviteFriend />
       </div>
 
       {/* Upcoming events strip */}
@@ -375,8 +372,6 @@ export default function HomeFI() {
           >
             Kaikki milongat
           </Link>
-
-          <InviteFriend />
         </div>
       </Section>
 
@@ -477,8 +472,6 @@ export default function HomeFI() {
           >
             Katso kaikki kurssit
           </Link>
-
-          <InviteFriend />
         </div>
       </Section>
 
@@ -576,8 +569,6 @@ export default function HomeFI() {
           >
             Aloita nyt
           </Link>
-
-          <InviteFriend />
         </div>
       </Section>
 
@@ -638,8 +629,6 @@ export default function HomeFI() {
                 >
                   Aloita nyt
                 </Link>
-
-                <InviteFriend />
               </div>
             </div>
           </div>

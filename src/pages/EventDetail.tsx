@@ -20,6 +20,7 @@ import {
   type PortableTextBlocks,
 } from "@/lib/sanity";
 import EventActions from "@/components/EventActions";
+import { siteUrl } from "@/lib/calendarLinks";
 import BookingButton from "@/components/BookingButton";
 import SEO from "@/components/SEO";
 import image from "/og-image.jpg";
@@ -325,6 +326,17 @@ const EventDetail = () => {
   // Canonical always points at the slug URL, never a raw document id.
   const canonicalPath = `/events/${extras.slug ?? id}`;
 
+  const calendarEvent = {
+    title: event.title,
+    description: extras.shortDescription ?? event.description ?? undefined,
+    location:
+      [extras.venue || event.location, extras.address]
+        .filter(Boolean)
+        .join(", ") || undefined,
+    start: event.date,
+    end: extras.endDate ?? undefined,
+    url: siteUrl(`/events/${id}`),
+  };
   return (
     <div className="min-h-screen bg-background">
       <Header />
@@ -404,17 +416,7 @@ const EventDetail = () => {
             <AppearOnScroll delay={200}>
               <div className="mt-8">
                 <EventActions
-                  event={{
-                    title: event.title,
-                    description:
-                      extras.shortDescription ?? event.description ?? undefined,
-                    location:
-                      [extras.venue || event.location, extras.address]
-                        .filter(Boolean)
-                        .join(", ") || undefined,
-                    start: event.date,
-                    end: extras.endDate ?? undefined,
-                  }}
+                  event={calendarEvent}
                   registrationUrl={registrationUrl}
                   registerLabel={full ? "Sold out" : "Register"}
                 />
@@ -773,9 +775,24 @@ const EventDetail = () => {
             price={event.price?.toString()}
             title="Event Registration"
             description="Complete the registration form below to reserve your place."
-          >
-            Register Now
-          </BookingButton>
+            calendarEvent={finished ? undefined : calendarEvent}
+            share={{ url: calendarEvent.url, title: event.title }}
+            trigger={
+              <button
+                type="button"
+                className="inline-flex justify-center items-center gap-2 text-[1.6rem] font-medium h-[56px] px-8 rounded-full bg-foreground text-background hover:opacity-90 transition-opacity"
+              >
+                Register Now
+              </button>
+            }
+          />
+          {!finished && (
+            <EventActions
+              event={calendarEvent}
+              showRegister={false}
+              className="mt-4"
+            />
+          )}
         </div>
       </Section>
 
