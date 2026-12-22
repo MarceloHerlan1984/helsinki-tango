@@ -613,7 +613,7 @@ const Tunnit = () => {
               </div>
 
               <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
-                Viikoittaiset milongat, kansainväliset vierailevat opettajat,
+                Säännölliset milongat, kansainväliset vierailevat opettajat,
                 festivaalit ja säännölliset tanssitapahtumat antavat jokaiselle
                 oppilaalle mahdollisuuden harjoitella, kehittyä ja tulla osaksi
                 yhtä Suomen aktiivisimmista argentiinalaisen tangon yhteisöistä.

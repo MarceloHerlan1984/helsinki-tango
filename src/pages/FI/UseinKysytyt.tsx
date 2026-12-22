@@ -70,7 +70,7 @@ const UseinKysytyt = () => {
     {
       question: "Missä tunnit järjestetään?",
       answer:
-        "Tunnit järjestetään Tango Club Helsinki -studiolla osoitteessa Kuortaneenkatu 13, 2. krs, Helsinki. Studiolle on helppo saapua julkisilla liikennevälineillä.",
+        "Tunnit järjestetään Tango Club Helsinki -studiolla osoitteessa Kuortaneenkatu 13B, 2. krs, Helsinki. Studiolle on helppo saapua julkisilla liikennevälineillä.",
     },
     {
       question: "Voinko ottaa yksityistunteja?",

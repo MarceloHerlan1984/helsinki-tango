@@ -94,7 +94,10 @@ const Header = () => {
                       <ThemeToggle />
                     </div>
                     <SheetClose asChild>
-                      <button className="text-[1.6rem] text-foreground hover:text-muted-foreground transition-colors">
+                      <button
+                        type="button"
+                        aria-label="Close menu"
+                        className="inline-flex h-12 w-12 items-center justify-center text-[1.6rem] text-foreground hover:text-muted-foreground transition-colors">
                         ✕
                       </button>
                     </SheetClose>
@@ -121,6 +124,7 @@ const Header = () => {
                     <div className="flex items-center gap-6 justify-center py-14">
                       <a
                         href="https://www.instagram.com/neotangohelsinki/"
+                        aria-label="Instagram"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-foreground/70 hover:text-foreground transition-all duration-300 hover:scale-110"
@@ -130,6 +134,7 @@ const Header = () => {
 
                       <a
                         href="https://www.facebook.com/TangoClubHki/"
+                        aria-label="Facebook"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-foreground/70 hover:text-foreground transition-all duration-300 hover:scale-110"
@@ -139,6 +144,7 @@ const Header = () => {
 
                       <a
                         href="https://www.youtube.com/@neotangohelsinki"
+                        aria-label="YouTube"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-foreground/70 hover:text-foreground transition-all duration-300 hover:scale-110"
@@ -148,6 +154,7 @@ const Header = () => {
 
                       <a
                         href="https://www.tiktok.com/@tangoneohelsinki"
+                        aria-label="TikTok"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-foreground/70 hover:text-foreground transition-all duration-300 hover:scale-110"
@@ -157,6 +164,7 @@ const Header = () => {
 
                       <a
                         href="mailto:tangoclubhelsinki@gmail.com"
+                        aria-label="Email"
                         className="text-foreground/70 hover:text-foreground transition-all duration-300 hover:scale-110"
                       >
                         <Mail size={18} />

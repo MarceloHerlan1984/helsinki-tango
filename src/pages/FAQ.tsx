@@ -69,7 +69,7 @@ const FAQ = () => {
     {
       question: "Where are the classes held?",
       answer:
-        "Our classes take place at Tango Club Helsinki, Kuortaneenkatu 13, 2nd floor, Helsinki. The studio is easily accessible by public transport.",
+        "Our classes take place at Tango Club Helsinki, Kuortaneenkatu 13B, 2nd floor, Helsinki. The studio is easily accessible by public transport.",
     },
     {
       question: "Can I take private lessons?",

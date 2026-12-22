@@ -28,7 +28,7 @@ const rentFiJsonLd = {
   url: "https://www.tangoclubhelsinki.com/fi/studion-vuokraus",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Kuortaneenkatu 13, 2nd Floor",
+    streetAddress: "Kuortaneenkatu 13B, 2nd Floor",
     postalCode: "00520",
     addressLocality: "Helsinki",
     addressCountry: "FI",
@@ -457,7 +457,7 @@ function StudionVuokraus() {
               </p>
 
               <h3 className="font-serif text-[3.5rem] md:text-[4rem] leading-tight">
-                Kuortaneenkatu 13
+                Kuortaneenkatu 13B
               </h3>
 
               <p className="mt-4 text-[1.8rem] leading-[1.8] text-muted-foreground">

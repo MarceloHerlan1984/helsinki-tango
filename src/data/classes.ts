@@ -10,7 +10,7 @@ export type DanceClass = {
   note?: string;
 };
 
-const classLocation = "Kuortaneenkatu 13, 2nd floor, 00520 Helsinki";
+const classLocation = "Kuortaneenkatu 13B, 2nd floor, 00520 Helsinki";
 
 export const weeklyClasses: DanceClass[] = [
   {

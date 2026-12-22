@@ -40,7 +40,7 @@ export const beginnerCourse = {
   earlyBirdPricePerClass: 15,
   regularPrice: 150,
   registrationEmail: "tangoclubhelsinki@gmail.com",
-  location: "Kuortaneenkatu 13, 2nd floor, 00520 Helsinki",
+  location: "Kuortaneenkatu 13B, 2nd floor, 00520 Helsinki",
 } as const;
 
 export type CourseGroup = (typeof beginnerCourse.groups)[number];

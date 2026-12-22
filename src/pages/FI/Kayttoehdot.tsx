@@ -126,7 +126,7 @@ const Kayttoehdot = () => {
 
           <ul>
             <li>Sähköposti: tangoclubhelsinki@gmail.com</li>
-            <li>Sijainti: Kuortaneenkatu 13, 2. krs, Helsinki, Suomi</li>
+            <li>Sijainti: Kuortaneenkatu 13B, 2. krs, Helsinki, Suomi</li>
           </ul>
         </ArticleContent>
       </div>

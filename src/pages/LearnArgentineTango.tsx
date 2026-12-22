@@ -73,7 +73,7 @@ const benefits = [
   },
   {
     title: "A community in Helsinki",
-    text: "Join a welcoming Finnish and international tango community with weekly milongas, practicas and events.",
+    text: "Join a welcoming Finnish and international tango community with regular milongas, practicas and events.",
   },
 ];
 

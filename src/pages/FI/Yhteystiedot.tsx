@@ -46,7 +46,7 @@ const Yhteystiedot = () => {
     <>
       <SEO
         title="Yhteystiedot | Tango Club Helsinki | Argentiinalainen tango Helsingissä"
-        description="Ota yhteyttä Tango Club Helsinkiin tangotunneista, workshopeista ja tanssistudion vuokrauksesta Helsingissä. Kuortaneenkatu 13, 00520 Helsinki."
+        description="Ota yhteyttä Tango Club Helsinkiin tangotunneista, workshopeista ja tanssistudion vuokrauksesta Helsingissä. Kuortaneenkatu 13B, 00520 Helsinki."
         path="/fi/yhteystiedot"
       />
       <HeaderFI />

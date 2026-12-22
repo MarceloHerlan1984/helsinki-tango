@@ -136,7 +136,7 @@ export const neotangoFaqs = [
   {
     question: "Where are the classes held?",
     answer:
-      "All weekly Neotango classes take place at Tango Club Helsinki, Kuortaneenkatu 13, Helsinki.",
+      "All weekly Neotango classes take place at Tango Club Helsinki, Kuortaneenkatu 13B, Helsinki.",
   },
   {
     question: "Can I attend Aurora Neotango Festival as a beginner?",

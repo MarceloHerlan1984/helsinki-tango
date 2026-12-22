@@ -46,7 +46,7 @@ const Contact = () => {
     <>
       <SEO
         title="Contact — Tango Club Helsinki | Argentine Tango in Helsinki"
-        description="Contact Tango Club Helsinki for tango classes, workshops and dance studio rental in Helsinki. Kuortaneenkatu 13, 00520 Helsinki."
+        description="Contact Tango Club Helsinki for tango classes, workshops and dance studio rental in Helsinki. Kuortaneenkatu 13B, 00520 Helsinki."
         path="/contact"
       />
       <Header />

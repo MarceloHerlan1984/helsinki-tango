@@ -135,7 +135,7 @@ const Tietosuojaseloste = () => {
 
           <ul>
             <li>Sähköposti: dancehelsinki1@gmail.com</li>
-            <li>Sijainti: Kuortaneenkatu 13, 2. krs, Helsinki, Suomi</li>
+            <li>Sijainti: Kuortaneenkatu 13B, 2. krs, Helsinki, Suomi</li>
           </ul>
         </ArticleContent>
       </div>

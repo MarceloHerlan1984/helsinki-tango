@@ -135,7 +135,7 @@ export const neotangoFaqs = [
   {
     question: "Missä tunnit järjestetään?",
     answer:
-      "Kaikki viikoittaiset Neotangotunnit järjestetään Tango Club Helsinki -studiolla, Kuortaneenkatu 13, Helsinki.",
+      "Kaikki viikoittaiset Neotangotunnit järjestetään Tango Club Helsinki -studiolla, Kuortaneenkatu 13B, Helsinki.",
   },
   {
     question:

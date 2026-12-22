@@ -30,7 +30,7 @@ const homeJsonLd = [
     email: "tangoclubhelsinki@gmail.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Kuortaneenkatu 13, 2nd Floor",
+      streetAddress: "Kuortaneenkatu 13B, 2nd Floor",
       postalCode: "00520",
       addressLocality: "Helsinki",
       addressCountry: "FI",
@@ -56,7 +56,7 @@ const homeJsonLd = [
       "Dance studio rental in Helsinki for rehearsals, tango classes, workshops, private training and events.",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Kuortaneenkatu 13, 2nd Floor",
+      streetAddress: "Kuortaneenkatu 13B, 2nd Floor",
       postalCode: "00520",
       addressLocality: "Helsinki",
       addressCountry: "FI",
@@ -167,7 +167,7 @@ const Home = () => {
             <span>✓ Argentine Tango in Helsinki</span>
             <span>✓ Tango Schedule</span>
             <span>✓ Private Lessons</span>
-            <span>✓ Groupal lessons</span>
+            <span>✓ Group Lessons</span>
             <span>✓ Workshops</span>
             <span>✓ Try out Classes</span>
             <span>✓ Neotango</span>

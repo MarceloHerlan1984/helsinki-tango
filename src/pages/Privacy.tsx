@@ -130,7 +130,7 @@ const Privacy = () => {
 
           <ul>
             <li>Email: dancehelsinki1@gmail.com</li>
-            <li>Location: Kuortaneenkatu 13, 2nd floor, Helsinki, Finland</li>
+            <li>Location: Kuortaneenkatu 13B, 2nd floor, Helsinki, Finland</li>
           </ul>
         </ArticleContent>
       </div>
