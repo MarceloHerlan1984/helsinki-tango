@@ -61,7 +61,16 @@ const Img = forwardRef<HTMLImageElement, Props>(
 
     return (
       <picture className="contents">
-        <source type="image/webp" srcSet={srcSet} sizes={sizes} />
+        {/* `hidden`: con `<picture>` en `display: contents`, un `<source>`
+            visible se vuelve una celda vacía de la grilla del padre y corre
+            la foto y el texto de lugar. El navegador lo sigue usando para
+            elegir el WebP aunque no se pinte. */}
+        <source
+          type="image/webp"
+          srcSet={srcSet}
+          sizes={sizes}
+          className="hidden"
+        />
         <img ref={ref} src={src} alt={alt} sizes={sizes} {...rest} />
       </picture>
     );
