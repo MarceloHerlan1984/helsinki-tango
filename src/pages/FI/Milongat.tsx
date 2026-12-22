@@ -22,6 +22,7 @@ import {
 } from "@/components/ui/accordion";
 import { faqs } from "@/data/milongasFI";
 import PhotoGallery from "@/components/PhotGallery";
+import MilongaVideos from "@/components/MilongaVideos";
 import InviteFriend from "@/components/InviteFriend";
 import MilongaCardActions from "@/components/MilongaCardActions";
 
@@ -465,6 +466,29 @@ const Milongat = () => {
 
             <InviteFriend />
           </div>
+
+          <MilongaVideos
+            title="Videoita milongoistamme"
+            description="Katso, miltä tanssilattialla näyttää perinteisissä milongissamme ja neolongissamme Helsingissä."
+            videos={[
+              {
+                youtubeId: "fJWvg5fbCQQ",
+                title: "Perinteinen milonga Tango Club Helsingissä, tammikuu",
+              },
+              {
+                youtubeId: "q98iyNblXXk",
+                title: "Perinteinen milonga Tango Club Helsingissä, maaliskuu",
+              },
+              {
+                youtubeId: "O4SKfM8dC6M",
+                title: "Neolonga Tango Club Helsingissä",
+              },
+              {
+                youtubeId: "lEGUTYk7Zmk",
+                title: "Neotangoa tanssimassa Helsingissä",
+              },
+            ]}
+          />
         </>
       </Section>
 
