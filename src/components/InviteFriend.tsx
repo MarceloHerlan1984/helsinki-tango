@@ -17,13 +17,18 @@ import {
 import { useToast } from "@/hooks/use-toast";
 import { useLocation } from "react-router-dom";
 import { localeOf, type Locale } from "@/config/i18nRoutes";
+import { cn } from "@/lib/utils";
 
 type InviteFriendProps = {
   /** Override the shared title. Defaults to document.title. */
   title?: string;
   /** Override the shared message. Defaults to a friendly invitation. */
   message?: string;
-  /** Visual style of the trigger. */
+  /** Page to share. Defaults to the page the visitor is on. */
+  url?: string;
+  /** Text on the button. Defaults to "Invite a friend". */
+  label?: string;
+  /** Visual style of the trigger: outline button or a small round icon. */
   variant?: "button" | "compact";
   /** Additional classes for the trigger wrapper. */
   className?: string;
@@ -69,10 +74,8 @@ const COPY: Record<
 const baseTrigger =
   "inline-flex items-center justify-center gap-2 font-medium rounded-full transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
-const variants = {
-  button: `${baseTrigger} h-12 px-6 text-base bg-foreground text-background hover:opacity-90`,
-  compact: `${baseTrigger} h-10 w-10 p-0 border border-border text-foreground hover:bg-muted hover:text-foreground`,
-};
+const buttonTrigger = `${baseTrigger} gap-3 w-full sm:w-auto text-[1.6rem] px-8 md:px-10 h-[56px] border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors`;
+const compactTrigger = `${baseTrigger} h-11 w-11 p-0 border border-border text-foreground hover:bg-foreground hover:text-background transition-colors`;
 
 function encode(text: string) {
   return encodeURIComponent(text);
@@ -92,6 +95,8 @@ function buildShareLinks(url: string, title: string, message: string) {
 export default function InviteFriend({
   title,
   message,
+  url,
+  label,
   variant = "button",
   className,
 }: InviteFriendProps) {
@@ -105,10 +110,10 @@ export default function InviteFriend({
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    setShareUrl(window.location.href);
+    setShareUrl(url ?? window.location.href);
     setShareTitle(title ?? document.title);
     setCanShare("share" in navigator && typeof navigator.share === "function");
-  }, [title]);
+  }, [title, url]);
 
   const shareMessage = message ?? t.message;
 
@@ -147,28 +152,18 @@ export default function InviteFriend({
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
-        className="
-      inline-flex items-center justify-center
-      w-full sm:w-auto
-      text-[1.6rem]
-      font-medium
-      px-8 md:px-12
-      h-[56px]
-      rounded-full
-      border border-foreground
-      text-foreground
-      hover:bg-foreground
-      hover:text-background
-      transition-colors
-    "
-        aria-label={t.invite}
+        className={cn(
+          variant === "compact" ? compactTrigger : buttonTrigger,
+          className,
+        )}
+        aria-label={label ?? t.invite}
+        title={variant === "compact" ? (label ?? t.invite) : undefined}
       >
         <Share2
-          className="w-7 h-7 mr-3 transition-transform duration-200"
+          className={variant === "compact" ? "w-5 h-5" : "w-6 h-6"}
           aria-hidden="true"
         />
-
-        {variant === "button" && <span>{t.invite}</span>}
+        {variant === "button" && <span>{label ?? t.invite}</span>}
       </DropdownMenuTrigger>
 
       <DropdownMenuContent

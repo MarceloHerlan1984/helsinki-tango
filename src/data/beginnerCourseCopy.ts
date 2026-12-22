@@ -18,6 +18,9 @@ type CourseCopy = {
   intro: string;
   register: string;
   completeForm: string;
+  bringFriend: string;
+  calendarNote: string;
+  shareMessage: (when: string, starts: string) => string;
   earlyBird: string;
   regular: string;
   priceOnly: string;
@@ -52,6 +55,10 @@ export const beginnerCourseCopy: Record<Locale, CourseCopy> = {
     intro: `${beginnerCourse.duration}. ${beginnerCourse.requirement}. Our goal is for you to ${beginnerCourse.goal.toLowerCase()}. The course includes ${beginnerCourse.includes.toLowerCase()}.`,
     register: "Register",
     completeForm: "Complete the form below to register.",
+    bringFriend: "Bring a friend",
+    calendarNote: "8 classes at Tango Club Helsinki. Comfortable clothes and shoes that turn easily.",
+    shareMessage: (when, starts) =>
+      `Want to learn Argentine tango with me? 8-week beginners course at Tango Club Helsinki, ${when}. ${starts}. No partner or experience needed.`,
     earlyBird: `Early bird €${earlyBirdPrice} (€${earlyBirdPricePerClass} per class)`,
     regular: `Regular price €${regularPrice}`,
     priceOnly: `€${regularPrice}`,
@@ -75,6 +82,10 @@ export const beginnerCourseCopy: Record<Locale, CourseCopy> = {
       "Kahdeksan 60 minuutin tuntia, yksi viikossa. Et tarvitse paria etkä aiempaa kokemusta. Tavoitteena on, että voit lähteä tanssimaan milongaan kahden kuukauden jälkeen. Kurssiin sisältyvät edistymisen seuranta ja viikoittaiset harjoituskerrat (practicat).",
     register: "Ilmoittaudu",
     completeForm: "Ilmoittaudu täyttämällä alla oleva lomake.",
+    bringFriend: "Ota kaveri mukaan",
+    calendarNote: "8 tuntia Tango Club Helsingissä. Mukavat vaatteet ja kengät, joilla on helppo kääntyä.",
+    shareMessage: (when, starts) =>
+      `Lähtisitkö kanssani opettelemaan argentiinalaista tangoa? 8 viikon alkeiskurssi Tango Club Helsingissä, ${when.toLowerCase()}. ${starts}. Et tarvitse paria etkä aiempaa kokemusta.`,
     earlyBird: `Ennakkohinta ${earlyBirdPrice} € (${earlyBirdPricePerClass} € / tunti)`,
     regular: `Normaalihinta ${regularPrice} €`,
     priceOnly: `${regularPrice} €`,

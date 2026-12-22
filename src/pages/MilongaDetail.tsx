@@ -16,6 +16,7 @@ import {
   type SanityMilonga,
 } from "@/lib/sanity";
 import EventActions from "@/components/EventActions";
+import { siteUrl } from "@/lib/calendarLinks";
 
 const sectionHeadingCls =
   "text-[1.4rem] uppercase tracking-[0.2rem] text-muted-foreground mb-6 pb-4 border-b border-border";
@@ -102,6 +103,25 @@ const MilongaDetail = () => {
     .filter(Boolean)
     .join(" – ");
 
+  const [sh, sm] = (milonga.startTime ?? "20:00").split(":");
+  const start = fromHelsinki(milonga.date, Number(sh) || 20, Number(sm) || 0);
+  let end: Date | undefined;
+  if (milonga.endTime) {
+    const [eh, em] = milonga.endTime.split(":");
+    end = fromHelsinki(milonga.date, Number(eh) || 0, Number(em) || 0);
+    if (end <= start) end.setDate(end.getDate() + 1);
+  }
+  const calendarEvent = {
+    title: milonga.title,
+    description: milonga.shortDescription ?? undefined,
+    location:
+      [milonga.venueName, fullAddress].filter(Boolean).join(" · ") || undefined,
+    start,
+    end,
+    defaultDurationMinutes: 240,
+    url: siteUrl(`/milongas/${milonga.slug?.current ?? slug}`),
+  };
+
   return (
     <div className="min-h-screen bg-background">
       <SEO
@@ -140,39 +160,10 @@ const MilongaDetail = () => {
 
           <AppearOnScroll delay={200}>
             <div className="mt-8">
-              {(() => {
-                const [sh, sm] = (milonga.startTime ?? "20:00").split(":");
-                const start = fromHelsinki(
-                  milonga.date,
-                  Number(sh) || 20,
-                  Number(sm) || 0,
-                );
-                let end: Date | undefined;
-                if (milonga.endTime) {
-                  const [eh, em] = milonga.endTime.split(":");
-                  end = fromHelsinki(
-                    milonga.date,
-                    Number(eh) || 0,
-                    Number(em) || 0,
-                  );
-                  if (end <= start) end.setDate(end.getDate() + 1);
-                }
-                return (
-                  <EventActions
-                    event={{
-                      title: milonga.title,
-                      description: milonga.shortDescription ?? undefined,
-                      location:
-                        [milonga.venueName, fullAddress]
-                          .filter(Boolean)
-                          .join(" · ") || undefined,
-                      start,
-                      end,
-                    }}
-                    registrationUrl={milonga.registrationUrl}
-                  />
-                );
-              })()}
+              <EventActions
+                event={calendarEvent}
+                registrationUrl={milonga.registrationUrl}
+              />
               {milonga.facebookUrl && (
                 <a
                   href={milonga.facebookUrl}
@@ -291,6 +282,17 @@ const MilongaDetail = () => {
           </div>
         </Section>
       )}
+
+      {/* Save or share, for readers who reached the end of the page */}
+      <Section>
+        <div className="w-full max-w-[68rem] rounded-[var(--radius)] border border-border p-8 text-left">
+          <h2 className="text-[2.4rem] font-semibold mb-6">{milonga.title}</h2>
+          <EventActions
+            event={calendarEvent}
+            registrationUrl={milonga.registrationUrl}
+          />
+        </div>
+      </Section>
 
       <Footer />
     </div>

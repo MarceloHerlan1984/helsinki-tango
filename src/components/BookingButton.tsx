@@ -1,6 +1,8 @@
 import { ReactNode } from "react";
 import BookingModal from "@/components/BookingModal";
 import { BookingService } from "@/config/booking";
+import type { BookingShare } from "@/components/BookingModal";
+import type { CalendarEventInput } from "@/lib/calendarLinks";
 import { cn } from "@/lib/utils";
 
 interface BookingButtonProps {
@@ -17,6 +19,9 @@ interface BookingButtonProps {
   trigger?: ReactNode;
   title?: string;
   description?: string;
+  /** Offered after the form is sent. */
+  calendarEvent?: CalendarEventInput;
+  share?: BookingShare;
 }
 const defaultCls =
   "inline-flex justify-center items-center text-[1.5rem] font-medium px-6 h-[48px] rounded-full border border-border text-foreground hover:bg-foreground hover:text-background transition-colors";
@@ -33,6 +38,8 @@ const BookingButton = ({
   trigger,
   title,
   description,
+  calendarEvent,
+  share,
 }: BookingButtonProps) => (
   <BookingModal
     service={service}
@@ -43,6 +50,8 @@ const BookingButton = ({
     price={price}
     title={title}
     description={description}
+    calendarEvent={calendarEvent}
+    share={share}
     trigger={
       trigger ?? (
         <button type="button" className={cn(defaultCls, className)}>

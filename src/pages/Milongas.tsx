@@ -23,6 +23,7 @@ import {
 import { faqs } from "@/data/milongas";
 import PhotoGallery from "@/components/PhotGallery";
 import InviteFriend from "@/components/InviteFriend";
+import MilongaCardActions from "@/components/MilongaCardActions";
 
 type MilongaCard = {
   id: string;
@@ -31,6 +32,8 @@ type MilongaCard = {
   description: string | null;
   date: string;
   time: string | null;
+  endTime: string | null;
+  address: string | null;
   location: string | null;
   image: string | null;
 };
@@ -45,6 +48,10 @@ function fromSanity(m: SanityMilonga): MilongaCard | null {
     description: m.shortDescription ?? null,
     date: m.date,
     time: m.startTime ?? null,
+    endTime: m.endTime ?? null,
+    address:
+      [m.venueName, m.streetAddress, m.city].filter(Boolean).join(", ") ||
+      null,
     location: [m.venueName, m.city].filter(Boolean).join(" · ") || null,
     image: m.coverImage
       ? urlFor(m.coverImage).width(1200).fit("max").auto("format").url()
@@ -158,7 +165,8 @@ const Milongas = () => {
               });
 
             const renderCard = (m: MilongaCard) => (
-              <Link key={m.id} to={`/milongas/${m.slug}`} className="group">
+              <div key={m.id}>
+              <Link to={`/milongas/${m.slug}`} className="group">
                 <div className="relative w-full aspect-[19/10] overflow-hidden rounded-[var(--radius)] bg-black mb-6">
                   {m.image && (
                     <img
@@ -186,6 +194,16 @@ const Milongas = () => {
                   </p>
                 )}
               </Link>
+                <MilongaCardActions
+                  slug={m.slug}
+                  title={m.title}
+                  date={m.date}
+                  startTime={m.time}
+                  endTime={m.endTime}
+                  location={m.address}
+                  className="mt-5"
+                />
+              </div>
             );
 
             return (

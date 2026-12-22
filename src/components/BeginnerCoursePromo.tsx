@@ -1,4 +1,6 @@
 import CourseRegisterButton from "@/components/CourseRegisterButton";
+import InviteFriend from "@/components/InviteFriend";
+import { courseShare } from "@/data/beginnerCourseShare";
 import { beginnerCourse, isEarlyBird } from "@/data/beginnerCourse";
 import { beginnerCourseCopy } from "@/data/beginnerCourseCopy";
 import type { Locale } from "@/config/i18nRoutes";
@@ -47,6 +49,10 @@ export default function BeginnerCoursePromo({
           );
         })}
       </ul>
+      <InviteFriend
+        {...courseShare(upcoming[0], locale)}
+        className="mt-5 h-[44px] w-full sm:w-auto text-[1.5rem] px-6"
+      />
     </div>
   );
 }

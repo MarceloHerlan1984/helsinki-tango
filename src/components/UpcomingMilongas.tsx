@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { format } from "date-fns";
+import MilongaCardActions from "@/components/MilongaCardActions";
 import Section from "@/components/Section";
 import AppearOnScroll from "@/components/AppearOnScroll";
 // Sólo el tipo: los import de tipo se borran al compilar, así que esta línea
@@ -9,7 +10,6 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import type { SanityMilonga } from "@/lib/sanity";
 
 type UrlFor = typeof import("@/lib/sanity").urlFor;
-import InviteFriend from "./InviteFriend";
 
 type MilongaCard = {
   id: string;
@@ -17,6 +17,8 @@ type MilongaCard = {
   title: string;
   date: string;
   time: string | null;
+  endTime: string | null;
+  address: string | null;
   location: string | null;
   image: string | null;
 };
@@ -30,6 +32,10 @@ function fromSanity(m: SanityMilonga, urlFor: UrlFor): MilongaCard | null {
     title: m.title,
     date: m.date,
     time: m.startTime ?? null,
+    endTime: m.endTime ?? null,
+    address:
+      [m.venueName, m.streetAddress, m.city].filter(Boolean).join(", ") ||
+      null,
     location: [m.venueName, m.city].filter(Boolean).join(" · ") || null,
     image: m.coverImage
       ? urlFor(m.coverImage).width(1600).fit("max").auto("format").url()
@@ -119,10 +125,19 @@ export default function UpcomingMilongas() {
                 )}
               </div>
 
-              <h3 className="text-[2.4rem] md:text-[2.8rem] font-semibold leading-tight mb-6">
+              <h3 className="text-[2.4rem] md:text-[2.8rem] font-semibold leading-tight mb-4">
                 {m.title}
               </h3>
             </Link>
+            <MilongaCardActions
+              slug={m.slug}
+              title={m.title}
+              date={m.date}
+              startTime={m.time}
+              endTime={m.endTime}
+              location={m.address}
+              className="mb-6"
+            />
           </div>
         ))}
       </div>
@@ -148,7 +163,6 @@ export default function UpcomingMilongas() {
           All Milongas
         </Link>
 
-        <InviteFriend />
       </div>
     </Section>
   );
