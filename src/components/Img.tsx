@@ -61,7 +61,14 @@ const Img = forwardRef<HTMLImageElement, Props>(
 
     return (
       <picture className="contents">
-        <source type="image/webp" srcSet={srcSet} sizes={sizes} />
+        {/* Without display:none, a <source> inside a "contents" picture
+            takes up its own empty cell when the picture sits in a grid. */}
+        <source
+          type="image/webp"
+          srcSet={srcSet}
+          sizes={sizes}
+          style={{ display: "none" }}
+        />
         <img ref={ref} src={src} alt={alt} sizes={sizes} {...rest} />
       </picture>
     );

@@ -397,6 +397,24 @@ function NeotangoFI() {
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
+
+              <iframe
+                className="w-full aspect-video rounded-[var(--radius)]"
+                src="https://www.youtube-nocookie.com/embed/6wPGggj0HQM"
+                title="Neolonga Tango Club Helsingissä, helmikuu"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+
+              <iframe
+                className="w-full aspect-video rounded-[var(--radius)]"
+                src="https://www.youtube-nocookie.com/embed/gfq252DZvAU"
+                title="Neolonga-ilta Helsingissä, helmikuu"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
             </div>
           </AppearOnScroll>
 
@@ -409,7 +427,7 @@ function NeotangoFI() {
                 src="/classes/g14.jpg"
                 alt="Neolongan tanssijoita Helsingissä"
                 className="rounded-[var(--radius)] object-cover w-full aspect-square"
-                sizes="100vw"
+                sizes="(min-width: 1024px) 25vw, 50vw"
               />
 
               <Img
@@ -417,7 +435,7 @@ function NeotangoFI() {
                 src="/milongas/milonga1.jpg"
                 alt="Modernin tangon sosiaalista tanssia"
                 className="rounded-[var(--radius)] object-cover w-full aspect-square"
-                sizes="100vw"
+                sizes="(min-width: 1024px) 25vw, 50vw"
               />
 
               <Img
@@ -425,7 +443,7 @@ function NeotangoFI() {
                 src="/neolongas/neolonga3.jpg"
                 alt="Neotangon halloween Helsingissä"
                 className="rounded-[var(--radius)] object-cover w-full aspect-square"
-                sizes="100vw"
+                sizes="(min-width: 1024px) 25vw, 50vw"
               />
 
               <Img
@@ -433,7 +451,71 @@ function NeotangoFI() {
                 src="/neolongas/g12.jpg"
                 alt="Pareja tanssimassa Neotangoa"
                 className="rounded-[var(--radius)] object-cover w-full aspect-square"
-                sizes="100vw"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+              />
+
+              <Img
+                loading="lazy"
+                src="/neolongas/neolonga1.jpg"
+                alt="Neotangopari tanssii sinisessä ja pinkissä valossa"
+                className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+              />
+
+              <Img
+                loading="lazy"
+                src="/milongas/milonga2.jpg"
+                alt="Neolongan syleily pinkissä valossa Tango Club Helsingissä"
+                className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+              />
+
+              <Img
+                loading="lazy"
+                src="/milongas/milonga4.jpg"
+                alt="Tanssijoita neolonga-illassa Helsingissä"
+                className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+              />
+
+              <Img
+                loading="lazy"
+                src="/milongas/milonga8.jpg"
+                alt="Läheinen syleily helsinkiläisessä neolongassa"
+                className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+              />
+
+              <Img
+                loading="lazy"
+                src="/milongas/milonga9.jpg"
+                alt="Neotangotanssijoita värivaloissa"
+                className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+              />
+
+              <Img
+                loading="lazy"
+                src="/classes/g4.jpg"
+                alt="Pari tanssii neotangoa punaisessa valossa"
+                className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+              />
+
+              <Img
+                loading="lazy"
+                src="/classes/g5.jpg"
+                alt="Neotangosyleily Tango Club Helsingissä"
+                className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="(min-width: 1024px) 25vw, 50vw"
+              />
+
+              <Img
+                loading="lazy"
+                src="/classes/g9.jpg"
+                alt="Täysi tanssilattia neolongassa violetissa valossa"
+                className="rounded-[var(--radius)] object-cover w-full aspect-square"
+                sizes="(min-width: 1024px) 25vw, 50vw"
               />
             </div>
           </AppearOnScroll>
