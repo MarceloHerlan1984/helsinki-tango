@@ -22,16 +22,16 @@ const relatedLinks = [
   { label: "Argentine Tango in Helsinki", href: "/argentine-tango-helsinki" },
   { label: "Tango Classes Helsinki", href: "/tango-classes-helsinki" },
   { label: "Beginner Tango Helsinki", href: "/beginner-tango-helsinki" },
-  { label: "Private Tango Lessons", href: "/private-tango-lessons-helsinki" },
-  { label: "Neotango Helsinki", href: "/neotango-helsinki" },
-  { label: "Milonga Helsinki", href: "/milonga-helsinki" },
+  { label: "Private Tango Lessons", href: "/private-tango-lesson" },
+  { label: "Neotango Helsinki", href: "/neotango" },
+  { label: "Milonga Helsinki", href: "/milongas" },
   { label: "Tango Barre", href: "/tango-barre-helsinki" },
   { label: "Wedding Dance Helsinki", href: "/wedding-dance-helsinki" },
   {
     label: "Corporate Tango Workshops",
-    href: "/corporate-tango-workshops-helsinki",
+    href: "/corporate-entertainment-helsinki",
   },
-  { label: "Tango Festival Helsinki", href: "/tango-festival-helsinki" },
+  { label: "Tango Festival Helsinki", href: "/events" },
   { label: "Alejandro Herlan", href: "/alejandro-herlan" },
 ];
 
@@ -45,7 +45,12 @@ const coreInternalLinks = [
 
 function linksFor(slug: string) {
   const self = `/${slug}`;
-  return [...coreInternalLinks, ...relatedLinks.filter((l) => l.href !== self)];
+  const seen = new Set<string>([self]);
+  return [...coreInternalLinks, ...relatedLinks].filter((l) => {
+    if (seen.has(l.href)) return false;
+    seen.add(l.href);
+    return true;
+  });
 }
 
 export const seoLandingPages: SEOLandingMeta[] = [
