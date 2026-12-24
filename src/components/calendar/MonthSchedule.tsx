@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import FullCalendar from "@fullcalendar/react";
 import dayGridPlugin from "@fullcalendar/daygrid";
-import listPlugin from "@fullcalendar/list";
 import type { EventClickArg, EventInput } from "@fullcalendar/core";
 import { EVENT_KINDS, MONTH_COLORS } from "@/config/eventColors";
+import PhoneMonth from "./PhoneMonth";
 import {
   EventDialog,
   LOCALES,
@@ -63,7 +63,8 @@ const Legend = ({ language }: { language: Language }) => (
 /**
  * Monthly timetable of our classes and events: a coloured tab for each
  * month, and the chosen month as one table with the weekdays across the top
- * and each day's classes as coloured blocks (name and time). Phones get a list.
+ * and each day's classes as coloured blocks (name and time). Phones get the
+ * same month as a compact table that fits the screen without scrolling.
  */
 const MonthSchedule = ({ language }: { language: Language }) => {
   const isPhone = useIsPhone();
@@ -133,6 +134,67 @@ const MonthSchedule = ({ language }: { language: Language }) => {
   const color = MONTH_COLORS[month.getMonth()];
   const isOtherMonth = (d: Date) => d.getMonth() !== month.getMonth();
 
+  if (isPhone) {
+    const shortMonth = new Intl.DateTimeFormat(intlLocale(language), {
+      month: "short",
+    });
+    return (
+      <div className="tch-calendar tch-phone bg-card">
+        <div
+          role="tablist"
+          aria-label={language === "fi" ? "Kuukaudet" : "Months"}
+          className="tch-phone-tabs"
+        >
+          {months.map((m) => {
+            const active = m.getTime() === month.getTime();
+            return (
+              <button
+                key={m.toISOString()}
+                role="tab"
+                aria-selected={active}
+                aria-label={monthName(m, true)}
+                onClick={() => setMonth(m)}
+                className="tch-month-tab"
+                style={{ background: MONTH_COLORS[m.getMonth()] }}
+              >
+                {shortMonth.format(m).slice(0, 5)}
+              </button>
+            );
+          })}
+        </div>
+        <p className="tch-phone-title" style={{ background: color }}>
+          {monthName(month, true)}
+          {loading && <span> · {t.loading}</span>}
+        </p>
+        {failed && (
+          <p role="alert" className="px-3 py-1 text-[1.3rem]">
+            {t.error}
+          </p>
+        )}
+        <PhoneMonth
+          month={month}
+          weeks={weeks}
+          events={events}
+          language={language}
+          onSelect={setSelected}
+        />
+        <ul aria-label={t.legend} className="tch-phone-legend">
+          {EVENT_KINDS.map((kind) => (
+            <li key={kind.key}>
+              <span aria-hidden style={{ background: kind.background }} />
+              {kind.label[language]}
+            </li>
+          ))}
+        </ul>
+        <EventDialog
+          selected={selected}
+          onClose={() => setSelected(null)}
+          language={language}
+        />
+      </div>
+    );
+  }
+
   return (
     <div className="tch-calendar tch-schedule rounded-3xl border border-border bg-card p-4 shadow-xl md:p-8">
       {/* Month tabs */}
@@ -183,48 +245,30 @@ const MonthSchedule = ({ language }: { language: Language }) => {
       )}
 
       <div aria-busy={loading}>
-        {isPhone ? (
-          <FullCalendar
-            key={`list-${month.toISOString()}`}
-            plugins={[listPlugin]}
-            initialView="listMonth"
-            initialDate={month}
-            headerToolbar={false}
-            locales={LOCALES}
-            locale={localeCode(language)}
-            firstDay={1}
-            height="auto"
-            events={events}
-            eventTimeFormat={TIME_FORMAT}
-            eventClick={onEventClick}
-            noEventsText={t.noEvents}
-          />
-        ) : (
-          <FullCalendar
-            key={`month-${month.toISOString()}`}
-            plugins={[dayGridPlugin]}
-            initialView="dayGridMonth"
-            initialDate={month}
-            headerToolbar={false}
-            locales={LOCALES}
-            locale={localeCode(language)}
-            firstDay={1}
-            height="auto"
-            fixedWeekCount={false}
-            showNonCurrentDates
-            events={events}
-            eventDisplay="block"
-            dayMaxEvents={false}
-            dayHeaderFormat={{ weekday: "long" }}
-            dayCellClassNames={(arg) =>
-              isOtherMonth(arg.date) ? ["tch-other-month"] : []
-            }
-            eventTimeFormat={TIME_FORMAT}
-            displayEventEnd
-            eventClick={onEventClick}
-            eventContent={renderEventContent}
-          />
-        )}
+        <FullCalendar
+          key={`month-${month.toISOString()}`}
+          plugins={[dayGridPlugin]}
+          initialView="dayGridMonth"
+          initialDate={month}
+          headerToolbar={false}
+          locales={LOCALES}
+          locale={localeCode(language)}
+          firstDay={1}
+          height="auto"
+          fixedWeekCount={false}
+          showNonCurrentDates
+          events={events}
+          eventDisplay="block"
+          dayMaxEvents={false}
+          dayHeaderFormat={{ weekday: "long" }}
+          dayCellClassNames={(arg) =>
+            isOtherMonth(arg.date) ? ["tch-other-month"] : []
+          }
+          eventTimeFormat={TIME_FORMAT}
+          displayEventEnd
+          eventClick={onEventClick}
+          eventContent={renderEventContent}
+        />
       </div>
 
       <EventDialog

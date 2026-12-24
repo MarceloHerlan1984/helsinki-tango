@@ -555,3 +555,162 @@ All colors MUST be HSL.
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
+/* Calendario en el móvil: el mes entero cabe en la pantalla, sin scroll.
+   72px es la altura de la cabecera. */
+.tch-phone {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 72px);
+  height: calc(100svh - 72px);
+  min-height: 42rem;
+  line-height: 1.15;
+}
+.tch-phone-tabs {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+}
+.tch-phone-tabs button {
+  height: 3.6rem;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  opacity: 0.8;
+}
+.tch-phone-tabs button[aria-selected="true"] {
+  opacity: 1;
+  font-weight: 700;
+}
+.tch-phone-title {
+  padding: 0.5rem;
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: center;
+}
+.tch-phone-title::first-letter {
+  text-transform: uppercase;
+}
+.tch-phone-title span {
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+.tch-phone-month {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+.tch-phone-weekdays,
+.tch-phone-dates,
+.tch-phone-bars,
+.tch-phone-cells {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.tch-phone-weekdays {
+  padding: 0.4rem 0;
+  background: hsl(var(--foreground));
+  color: hsl(var(--background));
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+  text-transform: capitalize;
+}
+.tch-phone-week {
+  display: flex;
+  flex-basis: 0;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  border-bottom: 1px solid hsl(var(--border));
+}
+.tch-phone-dates time {
+  padding: 0.2rem 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+}
+.tch-phone-dates time[data-other] {
+  opacity: 0.35;
+}
+.tch-phone-dates time[data-today] {
+  background: hsl(var(--foreground));
+  color: hsl(var(--background));
+}
+.tch-phone-bar {
+  overflow: hidden;
+  margin: 0 1px 1px;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.3rem;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tch-phone-cells {
+  flex: 1;
+  min-height: 0;
+}
+.tch-phone-cells > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  min-height: 0;
+  padding: 0 1px 1px;
+}
+.tch-phone-cells > div + div {
+  border-left: 1px solid hsl(var(--border));
+}
+.tch-phone-cells > div[data-other] {
+  opacity: 0.5;
+}
+.tch-phone-event {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  min-height: 0;
+  max-height: 7rem;
+  overflow: hidden;
+  padding: 0.2rem 0.1rem;
+  border-radius: 0.3rem;
+  font-size: 0.95rem;
+  line-height: 1.1;
+  text-align: center;
+}
+.tch-phone-event b {
+  font-size: 1.05rem;
+}
+.tch-phone-event span {
+  max-width: 100%;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.tch-phone-event:focus-visible,
+.tch-phone-bar:focus-visible {
+  outline: 2px solid hsl(var(--foreground));
+  outline-offset: -2px;
+}
+.tch-phone-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem 0.9rem;
+  padding: 0.5rem 0.4rem;
+  font-size: 1rem;
+}
+.tch-phone-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.tch-phone-legend span {
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 0.2rem;
+}

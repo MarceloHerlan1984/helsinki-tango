@@ -47,8 +47,9 @@ const Kalenteri = () => {
       />
       <HeaderFI />
 
-      <main>
-        <Section className="py-20 lg:py-32">
+      {/* Phones show the calendar first, filling the screen. */}
+      <main className="flex flex-col md:block">
+        <Section className="order-2 py-20 md:order-none lg:py-32">
           <div className="w-full max-w-6xl">
             <div className="mx-auto max-w-3xl text-center">
               <p className="mb-6 text-[1.4rem] uppercase tracking-[0.35em] text-muted-foreground">
@@ -78,11 +79,11 @@ const Kalenteri = () => {
           </div>
         </Section>
 
-        <div className="mx-auto -mt-4 w-full max-w-[130rem] px-4 pb-20 md:px-8 lg:-mt-16 lg:pb-32">
+        <div className="order-1 mx-auto w-full max-w-[130rem] md:order-none md:-mt-4 md:px-8 md:pb-20 lg:-mt-16 lg:pb-32">
           <MonthSchedule language="fi" />
         </div>
 
-        <section className="border-t border-border py-32 md:py-40">
+        <section className="order-3 border-t border-border py-32 md:order-none md:py-40">
           <div className="mx-auto max-w-7xl px-8">
             <div className="mb-16 max-w-3xl">
               <p className="mb-6 text-[1.4rem] uppercase tracking-[0.35em] text-muted-foreground">
