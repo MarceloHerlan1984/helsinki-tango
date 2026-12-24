@@ -62,14 +62,12 @@ const KINDS = {
   },
 } satisfies Record<string, EventKind>;
 
+/** Kinds listed in the colour legend of the tango calendar. */
 export const EVENT_KINDS: EventKind[] = [
   KINDS.tango,
   KINDS.neotango,
   KINDS.tangoEvent,
   KINDS.neotangoEvent,
-  KINDS.zouk,
-  KINDS.salsa,
-  KINDS.hawaiian,
 ];
 
 /** Studio bookings by others, shown as "Booked". */
