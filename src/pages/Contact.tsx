@@ -5,6 +5,7 @@ import Section from "@/components/Section";
 import SEO from "@/components/SEO";
 import { useToast } from "@/hooks/use-toast";
 import BookingButton from "@/components/BookingButton";
+import GettingThere from "@/components/GettingThere";
 
 const Contact = () => {
   const { toast } = useToast();
@@ -130,6 +131,8 @@ const Contact = () => {
             </div>
           </div>
         </div>
+
+        <GettingThere lang="en" />
       </Section>
 
       <Footer />
