@@ -15,7 +15,7 @@ export type EventKind = {
 
 /** Events (milongas, festivals, special nights) rather than regular classes. */
 const EVENT_WORDS =
-  /milonga|neolonga|festival|experience|weekend|night|show|ystävänpäivä|anniversary|years/i;
+  /milonga|neolonga|encuentro|festival|experience|weekend|night|show|ystävänpäivä|anniversary|years/i;
 
 const KINDS = {
   zouk: {
