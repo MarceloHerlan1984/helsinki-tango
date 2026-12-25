@@ -19,7 +19,7 @@ const GettingThere = ({ lang }: { lang: GettingThereLang }) => {
   const t = GETTING_THERE_TEXT[lang];
   const steps = [...t.steps, ...(t.entranceStep ? [t.entranceStep] : []), t.lastStep];
   const linkClass =
-    "mt-8 inline-block text-[1.7rem] underline underline-offset-4 transition-opacity hover:opacity-60";
+    "mt-8 inline-block text-[1.8rem] underline underline-offset-4 transition-opacity hover:opacity-60";
 
   return (
     <div id="getting-there" className="mt-24 w-full scroll-mt-32 md:mt-32">
@@ -30,11 +30,11 @@ const GettingThere = ({ lang }: { lang: GettingThereLang }) => {
       <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-20">
         <div>
           <h3 className="mb-2 text-[2.2rem] font-semibold">{t.walkHeading}</h3>
-          <p className="mb-8 text-[1.7rem] text-muted-foreground">{t.walkTime}</p>
+          <p className="mb-8 text-[1.8rem] text-muted-foreground">{t.walkTime}</p>
 
           <ol className="space-y-6">
             {steps.map((step, i) => (
-              <li key={step} className="flex gap-5 text-[1.7rem] leading-[1.7]">
+              <li key={step} className="flex gap-5 text-[1.8rem] leading-[1.7]">
                 <span
                   aria-hidden="true"
                   className="w-8 shrink-0 font-semibold tabular-nums text-muted-foreground"
@@ -53,7 +53,7 @@ const GettingThere = ({ lang }: { lang: GettingThereLang }) => {
 
         <div>
           <h3 className="mb-8 text-[2.2rem] font-semibold">{t.parkingHeading}</h3>
-          <div className="space-y-5 text-[1.7rem] leading-[1.7]">
+          <div className="space-y-5 text-[1.8rem] leading-[1.7]">
             {t.parking.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
@@ -78,7 +78,7 @@ const GettingThere = ({ lang }: { lang: GettingThereLang }) => {
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="aspect-square w-full rounded-[var(--radius)] object-cover"
                   />
-                  <figcaption className="mt-3 text-[1.5rem] text-muted-foreground">
+                  <figcaption className="mt-3 text-[1.6rem] text-muted-foreground">
                     {photo.caption[lang]}
                   </figcaption>
                 </figure>
@@ -103,7 +103,7 @@ const GettingThere = ({ lang }: { lang: GettingThereLang }) => {
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
                 />
-                <figcaption className="mt-3 text-[1.5rem] text-muted-foreground">
+                <figcaption className="mt-3 text-[1.6rem] text-muted-foreground">
                   {video.title[lang]}
                 </figcaption>
               </figure>
