@@ -19,7 +19,7 @@ function Haatanssi() {
   return (
     <>
       <SEO
-        title="Häätanssitunnit Helsingissä | Ensimmäisen tanssin koreografia"
+        title="Häätanssitunnit Helsingissä | Oma koreografia hääparille"
         description="Häätanssitunnit Helsingissä hääpareille. Opetelkaa ensimmäinen tanssinne omalla koreografialla. Ei vaadi aiempaa kokemusta. Varatkaa yksityistunti."
         path="/fi/haatanssi"
         jsonLd={[

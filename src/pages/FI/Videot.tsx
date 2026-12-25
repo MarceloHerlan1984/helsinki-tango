@@ -37,7 +37,7 @@ const Videot = () => {
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">
       <SEO
-        title="Videot | Tango Club Helsinki | Argentiinalainen tango ja Neotango"
+        title="Tangovideot | Tango Club Helsinki"
         description="Katso Tango Club Helsinki -studion tango- ja Neotango-videoita – esityksiä, tunteja ja hetkiä yhteisömme parissa Helsingissä."
         path="/fi/videot"
       />

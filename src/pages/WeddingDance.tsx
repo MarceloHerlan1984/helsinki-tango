@@ -19,7 +19,7 @@ function WeddingDance() {
   return (
     <>
       <SEO
-        title="Wedding Dance Lessons Helsinki | First Dance Choreography for Couples"
+        title="Wedding Dance Lessons Helsinki | First Dance Choreography"
         description="Wedding dance lessons in Helsinki for couples. Learn your first dance with custom choreography. No experience needed. Book private lessons."
         path="/wedding-dance-helsinki"
         jsonLd={[

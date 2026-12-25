@@ -101,16 +101,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.tangoclubhelsinki.com/tango-classes-helsinki</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.tangoclubhelsinki.com/beginner-tango-helsinki</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.tangoclubhelsinki.com/tango-barre-helsinki</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -212,6 +202,11 @@
   </url>
   <url>
     <loc>https://www.tangoclubhelsinki.com/fi/aloittelijat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tangoclubhelsinki.com/fi/paritanssikurssi</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

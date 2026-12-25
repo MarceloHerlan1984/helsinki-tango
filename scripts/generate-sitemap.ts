@@ -57,8 +57,6 @@ const staticEntries: SitemapEntry[] = [
   // SEO landing pages (only those with real, publish-ready content)
   ...[
     "argentine-tango-helsinki",
-    "tango-classes-helsinki",
-    "beginner-tango-helsinki",
     "tango-barre-helsinki",
     "wedding-dance-helsinki",
   ].map((slug) => ({
@@ -89,6 +87,11 @@ const finnishEntries: SitemapEntry[] = ROUTE_PAIRS.flatMap((pair) => {
     priority: twin.priority,
   }];
 });
+
+/** Páginas que sólo existen en finés, sin par en ROUTE_PAIRS. */
+const finnishOnlyEntries: SitemapEntry[] = [
+  { path: "/fi/paritanssikurssi", changefreq: "monthly", priority: "0.8" },
+];
 
 async function fetchEventEntries(): Promise<SitemapEntry[]> {
   if (!SANITY_PROJECT_ID) return [];
@@ -166,7 +169,7 @@ function generateSitemap(entries: SitemapEntry[]) {
 
 (async () => {
   const [eventEntries, milongaEntries] = await Promise.all([fetchEventEntries(), fetchMilongaEntries()]);
-  const all = [...staticEntries, ...finnishEntries, ...eventEntries, ...milongaEntries];
+  const all = [...staticEntries, ...finnishEntries, ...finnishOnlyEntries, ...eventEntries, ...milongaEntries];
   writeFileSync(resolve("public/sitemap.xml"), generateSitemap(all));
   console.log(
     `sitemap.xml written (${all.length} entries, ${finnishEntries.length} finnish, ${eventEntries.length} events, ${milongaEntries.length} milongas)`,

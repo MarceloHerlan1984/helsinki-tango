@@ -4,9 +4,15 @@ import { readFileSync } from 'node:fs';
 const sitemap = readFileSync('public/sitemap.xml', 'utf8');
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => new URL(match[1]).pathname);
 
-test('sitemap includes both requested tango landing pages', () => {
-  expect(urls).toContain('/tango-classes-helsinki');
-  expect(urls).toContain('/beginner-tango-helsinki');
+test('sitemap lists the full pages and not the ones merged into them', () => {
+  expect(urls).toContain('/classes');
+  expect(urls).toContain('/beginners');
+  expect(urls).not.toContain('/tango-classes-helsinki');
+  expect(urls).not.toContain('/beginner-tango-helsinki');
+});
+
+test('sitemap includes the Finnish-only partner dance page', () => {
+  expect(urls).toContain('/fi/paritanssikurssi');
 });
 
 test('sitemap includes all four November 2026 try outs', () => {

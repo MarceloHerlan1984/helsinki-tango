@@ -59,6 +59,7 @@ const TangoBarreFI = lazy(() => import("./pages/FI/TangoBarreFI"));
 const Palvelut = lazy(() => import("./pages/FI/Palvelut"));
 const NeotangoFI = lazy(() => import("./pages/FI/NeotangoFI"));
 const Aloittelijat = lazy(() => import("./pages/FI/Aloittelijat"));
+const Paritanssikurssi = lazy(() => import("./pages/FI/Paritanssikurssi"));
 const HomeFI = lazy(() => import("./pages/FI/HomeFI"));
 
 const App = () => (
@@ -135,6 +136,7 @@ const App = () => (
             <Route path="/fi/tango-barre" element={<TangoBarreFI />} />
             <Route path="/fi/palvelut" element={<Palvelut />} />
             <Route path="/fi/neotango" element={<NeotangoFI />} />
+            <Route path="/fi/paritanssikurssi" element={<Paritanssikurssi />} />
             <Route path="/fi/aloittelijat" element={<Aloittelijat />} />
             <Route
               path="/private-tango-lesson"
@@ -151,11 +153,17 @@ const App = () => (
               path="/learn-argentine-tango"
               element={<LearnArgentineTango />}
             />
+            {/* Unificadas con sus páginas completas; el 308 está en vercel.json */}
+            <Route
+              path="/tango-classes-helsinki"
+              element={<Navigate to="/classes" replace />}
+            />
+            <Route
+              path="/beginner-tango-helsinki"
+              element={<Navigate to="/beginners" replace />}
+            />
             {[
               "argentine-tango-helsinki",
-              "tango-classes-helsinki",
-              "beginner-tango-helsinki",
-
               "alejandro-herlan",
             ].map((slug) => (
               <Route
