@@ -15,7 +15,7 @@ function CorporateEntertainment() {
   return (
     <>
       <SEO
-        title="Corporate Entertainment Helsinki | Argentine Tango Shows for Events"
+        title="Corporate Entertainment Helsinki | Argentine Tango Shows"
         description="Professional Argentine tango shows and interactive performances for corporate events, Christmas parties, gala dinners and private celebrations in Helsinki."
         path="/corporate-entertainment-helsinki"
         jsonLd={[

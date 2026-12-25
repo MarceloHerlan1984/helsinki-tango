@@ -111,7 +111,7 @@ export default function Services() {
 
       <div className="min-h-screen bg-background">
         <SEO
-          title="Tango Services Helsinki | Tango Lessons,Wedding Dance,Corporate Events"
+          title="Tango Services Helsinki | Lessons, Weddings & Events"
           description="Private Argentine tango lessons in Helsinki, wedding first dance choreography and corporate tango experiences with Tango Club Helsinki."
           path="/services"
         />

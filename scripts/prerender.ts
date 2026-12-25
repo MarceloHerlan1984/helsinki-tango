@@ -37,16 +37,6 @@ const SANITY_PROJECT_ID = process.env.VITE_SANITY_PROJECT_ID || "zos8z5hl";
 const SANITY_DATASET = process.env.VITE_SANITY_DATASET || "production";
 const SANITY_API_VERSION = process.env.VITE_SANITY_API_VERSION || "2024-01-01";
 
-/**
- * Landings que existen en App.tsx pero quedan fuera del sitemap por ser finas o
- * `noindex`. Se prerenderizan igual para que su HTML no sea un div vacío.
- *
- * Antes de agregar un slug acá, verificá que tenga su <Route> en App.tsx: si no
- * existe, el router devuelve el 404 y ese 404 queda escrito como HTML estático,
- * que Vercel sirve con HTTP 200. Un soft-404 de manual.
- */
-const EXTRA_ROUTES = ["/tango-classes-helsinki", "/beginner-tango-helsinki"];
-
 async function routesFromSitemap(): Promise<string[]> {
   const file = path.resolve(__dirname, "../public/sitemap.xml");
   if (!existsSync(file)) return [];
@@ -168,7 +158,7 @@ async function main() {
     routesFromSitemap(),
     routesFromSanity(),
   ]);
-  const routes = [...new Set([...sitemapRoutes, ...sanityRoutes, ...EXTRA_ROUTES])];
+  const routes = [...new Set([...sitemapRoutes, ...sanityRoutes])];
   console.log(`[prerender] ${routes.length} routes to render`);
 
   const server = await startStaticServer(PORT);

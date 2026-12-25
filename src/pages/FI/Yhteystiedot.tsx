@@ -46,7 +46,7 @@ const Yhteystiedot = () => {
   return (
     <>
       <SEO
-        title="Yhteystiedot | Tango Club Helsinki | Argentiinalainen tango Helsingissä"
+        title="Yhteystiedot | Tango Club Helsinki, Kuortaneenkatu 13B"
         description="Ota yhteyttä Tango Club Helsinkiin tangotunneista, workshopeista ja tanssistudion vuokrauksesta Helsingissä. Kuortaneenkatu 13B, 00520 Helsinki."
         path="/fi/yhteystiedot"
       />

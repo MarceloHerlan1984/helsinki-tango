@@ -50,7 +50,7 @@ const Galleria = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Galleria | Tango Club Helsinki | Argentiinalainen tango Helsingissä"
+        title="Galleria | Argentiinalainen tango | Tango Club Helsinki"
         description="Kuvagalleria Tango Club Helsinki -studiosta – tunteja, milongoja ja tapahtumia 84 m²:n tanssistudiollamme Helsingissä."
         path="/fi/galleria"
       />

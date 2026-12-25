@@ -23,6 +23,7 @@ import EventActions from "@/components/EventActions";
 import { siteUrl } from "@/lib/calendarLinks";
 import BookingButton from "@/components/BookingButton";
 import SEO from "@/components/SEO";
+import { seoDescription, seoTitle } from "@/lib/seoText";
 import image from "/og-image.jpg";
 
 type EventRow = {
@@ -342,12 +343,16 @@ const EventDetail = () => {
       <Header />
 
       <SEO
-        title={`${event.title} | Tango Club Helsinki`}
-        description={
-          extras?.shortDescription ||
-          event.description ||
-          `Discover ${event.title} in Helsinki.`
-        }
+        title={seoTitle(event.title)}
+        // La fecha va adelante: varias ediciones de una misma clase comparten
+        // texto, y sin ella Google recibía descripciones idénticas.
+        description={seoDescription(
+          `${format(toHelsinki(event.date), "d MMM yyyy")}: ${
+            extras?.shortDescription ||
+            event.description ||
+            `Discover ${event.title} in Helsinki.`
+          }`,
+        )}
         image={event.image || undefined}
         path={canonicalPath}
         type="website"

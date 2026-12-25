@@ -103,6 +103,10 @@ function FooterFI() {
               Alkeistunnit
             </Link>
 
+            <Link to="/fi/paritanssikurssi" className={linkCls}>
+              Paritanssikurssi
+            </Link>
+
             <Link to="/fi/yksityistunnit" className={linkCls}>
               Yksityistunnit
             </Link>

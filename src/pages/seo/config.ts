@@ -20,8 +20,7 @@ type SEOLandingMeta = {
 
 const relatedLinks = [
   { label: "Argentine Tango in Helsinki", href: "/argentine-tango-helsinki" },
-  { label: "Tango Classes Helsinki", href: "/tango-classes-helsinki" },
-  { label: "Beginner Tango Helsinki", href: "/beginner-tango-helsinki" },
+  { label: "Beginner Tango Helsinki", href: "/beginners" },
   { label: "Private Tango Lessons", href: "/private-tango-lesson" },
   { label: "Neotango Helsinki", href: "/neotango" },
   { label: "Milonga Helsinki", href: "/milongas" },
@@ -61,22 +60,6 @@ export const seoLandingPages: SEOLandingMeta[] = [
     seoTitle: "Argentine Tango in Helsinki — Classes, Milongas & Events",
     metaDescription:
       "Learn Argentine tango in Helsinki with Tango Club Helsinki. Weekly classes, milongas, workshops and festivals in a welcoming community.",
-  },
-  {
-    slug: "tango-classes-helsinki",
-    title: "Tango Classes in Helsinki",
-    subtitle: "Weekly Argentine tango classes for every level.",
-    seoTitle: "Tango Classes Helsinki — Weekly Argentine Tango Courses",
-    metaDescription:
-      "Argentine tango classes in Helsinki for beginners, intermediate and advanced dancers. Small groups, expert teachers, welcoming studio.",
-  },
-  {
-    slug: "beginner-tango-helsinki",
-    title: "Beginner Tango in Helsinki",
-    subtitle: "Start your tango journey — no partner or experience needed.",
-    seoTitle: "Beginner Tango Helsinki — Try-out Classes & Intensives",
-    metaDescription:
-      "Beginner-friendly Argentine tango in Helsinki. Try-out classes, weekend intensives and a weekly beginner course. No partner required.",
   },
   {
     slug: "private-tango-lessons-helsinki",
@@ -133,7 +116,7 @@ export const seoLandingPages: SEOLandingMeta[] = [
     subtitle:
       "Argentine Tango Teacher, Performer & Founder of Tango Club Helsinki",
     seoTitle:
-      "Alejandro Herlan | Tango Teacher in Helsinki | Tango Club Helsinki",
+      "Alejandro Herlan | Argentine Tango Teacher in Helsinki",
     metaDescription:
       "Meet Alejandro Herlan, Argentine Tango teacher from Buenos Aires and founder of Tango Club Helsinki. Private lessons, classes and workshops.",
   },

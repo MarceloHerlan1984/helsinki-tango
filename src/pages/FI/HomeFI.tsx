@@ -1,7 +1,8 @@
 import HeaderFI from "@/pages/FI/HeaderFI";
 import SEO from "@/components/SEO";
 import AppearOnScroll from "@/components/AppearOnScroll";
-import { Link } from "react-router-dom";
+import { useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 import BeginnerCoursePromo from "@/components/BeginnerCoursePromo";
 import Section from "@/components/Section";
 import {
@@ -87,6 +88,18 @@ type EventRow = {
 };
 
 export default function HomeFI() {
+  const { hash } = useLocation();
+
+  // <ScrollToTop /> lleva cada página arriba; con ancla, se baja a la sección.
+  useEffect(() => {
+    if (!hash) return;
+    const timer = window.setTimeout(
+      () => document.getElementById(hash.slice(1))?.scrollIntoView(),
+      100,
+    );
+    return () => window.clearTimeout(timer);
+  }, [hash]);
+
   return (
     <div className="min-h-screen bg-background">
       <SEO
@@ -124,7 +137,7 @@ export default function HomeFI() {
 
                 <AppearOnScroll delay={200}>
                   <p className="text-[1.8rem] md:text-[2rem] leading-[1.6] text-muted-foreground max-w-[58rem] mb-10">
-                    Tango Club Helsinki tarjoaa viikoittaisia Argentiinalainen
+                    Tango Club Helsinki tarjoaa viikoittaisia argentiinalaisen
                     tangon kursseja, alkeiskursseja, milongoja, työpajoja ja
                     yksityistunteja Helsingin sydämessä. Opi tanssimaan
                     kokeneiden opettajien johdolla ja liity ystävälliseen
@@ -225,7 +238,7 @@ export default function HomeFI() {
           <AppearOnScroll delay={200}>
             <div className="space-y-6 text-[1.8rem] leading-[1.8] text-muted-foreground">
               <p>
-                Tango Club Helsinki tarjoaa korkeatasoisia Argentiinalainen
+                Tango Club Helsinki tarjoaa korkeatasoisia argentiinalaisen
                 tangon kursseja kaiken tasoisille tanssijoille. Olitpa
                 aloittelija tai kokenut tanssija, löydät meiltä viikoittaiset
                 tunnit, milongat, työpajat ja inspiroivan yhteisön.
@@ -282,6 +295,94 @@ export default function HomeFI() {
           Aloita nyt
         </Link>
       </div>
+
+      {/* Mitä argentiinalainen tango on */}
+      <Section>
+        <div id="mita-on-argentiinalainen-tango" className="w-full scroll-mt-40">
+          <h2 className="text-[3.2rem] md:text-[4.4rem] font-semibold leading-[1.15] tracking-[-0.01em] mb-10">
+            Mitä argentiinalainen tango on?
+          </h2>
+          <div className="max-w-[80rem] space-y-6 text-[1.8rem] leading-[1.8] text-muted-foreground">
+            <p>
+              Argentiinalainen tango on improvisoitu paritanssi, joka syntyi
+              1800-luvun lopulla Buenos Airesin ja Montevideon satamakaupungeissa.
+              Tanssissa ei ole valmista koreografiaa: viejä ehdottaa liikettä,
+              seuraaja vastaa siihen, ja musiikki ohjaa molempia. Unesco lisäsi
+              tangon ihmiskunnan aineettoman kulttuuriperinnön luetteloon vuonna
+              2009.
+            </p>
+            <p>
+              Samaan perheeseen kuuluu kolme rytmiä: tango, vals ja nopeampi
+              milonga. Milonga tarkoittaa myös tanssi-iltaa, jossa tangoa
+              tanssitaan. Tutustu tuleviin{" "}
+              <Link
+                to="/fi/milongat"
+                className="underline underline-offset-4 text-foreground"
+              >
+                milongoihin Helsingissä
+              </Link>
+              .
+            </p>
+          </div>
+
+          <h3 className="text-[2.6rem] font-semibold mt-16 mb-8">
+            Argentiinalainen ja suomalainen tango – mitä eroa?
+          </h3>
+          <div className="grid gap-6 md:grid-cols-2">
+            <div className="rounded-2xl border p-8">
+              <h4 className="text-[2rem] font-semibold mb-4">
+                Argentiinalainen tango
+              </h4>
+              <ul className="space-y-3 text-[1.7rem] leading-[1.7] text-muted-foreground">
+                <li>Askeleet, tauot ja suunnat improvisoidaan musiikkiin.</li>
+                <li>Pari voi pysähtyä, kääntyä ja koristella liikettä.</li>
+                <li>Ote vaihtelee tiiviistä avoimeen.</li>
+                <li>Tanssitaan milongoissa.</li>
+              </ul>
+            </div>
+            <div className="rounded-2xl border p-8">
+              <h4 className="text-[2rem] font-semibold mb-4">
+                Suomalainen tango
+              </h4>
+              <ul className="space-y-3 text-[1.7rem] leading-[1.7] text-muted-foreground">
+                <li>Perustuu tasaisesti etenevään perusaskeleeseen.</li>
+                <li>Pari liikkuu jatkuvasti eteenpäin tanssilattialla.</li>
+                <li>Ote on tavallisesti tiivis koko tanssin ajan.</li>
+                <li>Tanssitaan tanssilavoilla muiden lavatanssien rinnalla.</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 className="text-[2.6rem] font-semibold mt-16 mb-8">
+            Näin pääset alkuun
+          </h3>
+          <ol className="max-w-[80rem] list-decimal pl-8 space-y-4 text-[1.8rem] leading-[1.8] text-muted-foreground">
+            <li>
+              Tule kokeiletunnille. Se maksaa 15 €, etkä tarvitse paria tai
+              tanssikenkiä.
+            </li>
+            <li>
+              Jatka kahdeksan viikon alkeiskurssille, jolla opit kävelyn, otteen
+              ja ensimmäiset käännökset.
+            </li>
+            <li>Harjoittele practicoissa ja lähde ensimmäiseen milongaasi.</li>
+          </ol>
+          <div className="flex flex-wrap gap-4 mt-10">
+            <Link
+              to="/fi/aloittelijat"
+              className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
+            >
+              Opas aloittelijalle
+            </Link>
+            <Link
+              to="/fi/paritanssikurssi"
+              className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
+            >
+              Etsitkö paritanssikurssia?
+            </Link>
+          </div>
+        </div>
+      </Section>
 
       {/* Upcoming events strip */}
       <Section className="pt-20 md:pt-22">
@@ -702,8 +803,8 @@ export default function HomeFI() {
                   <AccordionContent className="text-[1.6rem] leading-[1.8] text-muted-foreground pb-6">
                     Argentiinalainen tango perustuu improvisaatioon,
                     musiikillisuuteen ja parin väliseen yhteyteen. Suomalainen
-                    tango puolestaan tanssitaan yleensä ennalta määrättyjen
-                    askelkuvioiden mukaan. Molemmilla on oma ainutlaatuinen
+                    tango etenee tasaisemmin perusaskeleen varassa, ja sitä
+                    tanssitaan tanssilavoilla muiden lavatanssien rinnalla. Molemmilla on oma ainutlaatuinen
                     historiansa ja tanssityylinsä.
                   </AccordionContent>
                 </AccordionItem>
