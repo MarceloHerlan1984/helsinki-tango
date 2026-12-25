@@ -11,14 +11,31 @@ type EntrancePhoto = {
 
 /** Fotos de la fachada, en el orden en que se ven al llegar. */
 export const ENTRANCE_PHOTOS: EntrancePhoto[] = [
-  // {
-  //   src: "/entrance/facade.jpg",
-  //   caption: { en: "The building from the street", fi: "Rakennus kadulta katsottuna" },
-  // },
+  {
+    src: "/entrance/street-sign.jpg",
+    caption: {
+      en: "Look for the blue Kuortaneenkatu 13 sign",
+      fi: "Etsi sininen Kuortaneenkatu 13 -kyltti",
+    },
+  },
+  {
+    src: "/entrance/entrance-b.jpg",
+    caption: {
+      en: "The entrance is under the canopy, to the left of the loading dock",
+      fi: "Sisäänkäynti on katoksen alla, lastauslaiturin vasemmalla puolella",
+    },
+  },
+  {
+    src: "/entrance/door-b.jpg",
+    caption: {
+      en: "Door B, with the stairs right behind it",
+      fi: "B-ovi, jonka takana ovat heti portaat",
+    },
+  },
 ];
 
-/** Lo que va después de "v=" en el enlace de YouTube. Vacío = no se muestra. */
-export const ENTRANCE_VIDEO_ID = "";
+/** ID del Short de YouTube (lo que va después de "/shorts/"). Se muestra en vertical. Vacío = no se muestra. */
+export const ENTRANCE_VIDEO_ID = "nZTw65Ke2po";
 
 export const WALKING_ROUTE_URL =
   "https://www.google.com/maps/dir/?api=1&origin=Pasila+station+Helsinki&destination=Kuortaneenkatu+13B+00520+Helsinki&travelmode=walking";
@@ -63,8 +80,8 @@ export const GETTING_THERE_TEXT: Record<GettingThereLang, Text> = {
       "Turn right and follow Asemapäällikönkatu, which becomes Ratamestarinkatu.",
       "At the end, where the road curves left, our building is straight ahead: Kuortaneenkatu 13B.",
     ],
-    entranceStep: "",
-    lastStep: "Come up to the 2nd floor.",
+    entranceStep: "Go in through door B: the glass door under the canopy, to the left of the loading dock.",
+    lastStep: "Take the stairs or the lift to the 2nd floor.",
     routeLink: "Open the walking route in Google Maps",
     parkingHeading: "Free evening and weekend parking",
     parking: [
@@ -74,7 +91,7 @@ export const GETTING_THERE_TEXT: Record<GettingThereLang, Text> = {
     ],
     parkingLink: "See street parking on the City of Helsinki map",
     photosHeading: "What the entrance looks like",
-    videoHeading: "Video: how to get to the studio",
+    videoHeading: "Video: the entrance in winter",
   },
   fi: {
     heading: "Näin löydät meille",
@@ -86,8 +103,8 @@ export const GETTING_THERE_TEXT: Record<GettingThereLang, Text> = {
       "Käänny oikealle ja seuraa Asemapäällikönkatua, joka jatkuu Ratamestarinkatuna.",
       "Kadun lopussa, missä tie kaartuu vasemmalle, rakennuksemme on suoraan edessä: Kuortaneenkatu 13B.",
     ],
-    entranceStep: "",
-    lastStep: "Tule 2. kerrokseen.",
+    entranceStep: "Tule sisään B-ovesta: lasiovi on katoksen alla, lastauslaiturin vasemmalla puolella.",
+    lastStep: "Nouse portaita tai hissillä 2. kerrokseen.",
     routeLink: "Avaa kävelyreitti Google Mapsissa",
     parkingHeading: "Ilmainen pysäköinti iltaisin ja viikonloppuisin",
     parking: [
@@ -97,6 +114,6 @@ export const GETTING_THERE_TEXT: Record<GettingThereLang, Text> = {
     ],
     parkingLink: "Katso kadunvarsipysäköinti Helsingin palvelukartalta",
     photosHeading: "Tältä sisäänkäynti näyttää",
-    videoHeading: "Video: näin tulet studiolle",
+    videoHeading: "Video: sisäänkäynti talvella",
   },
 };

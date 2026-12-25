@@ -76,7 +76,7 @@ const GettingThere = ({ lang }: { lang: GettingThereLang }) => {
                     src={photo.src}
                     alt={photo.caption[lang]}
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    className="aspect-[4/3] w-full rounded-[var(--radius)] object-cover"
+                    className="aspect-square w-full rounded-[var(--radius)] object-cover"
                   />
                   <figcaption className="mt-3 text-[1.5rem] text-muted-foreground">
                     {photo.caption[lang]}
@@ -92,7 +92,7 @@ const GettingThere = ({ lang }: { lang: GettingThereLang }) => {
         <div className="mt-20">
           <h3 className="mb-8 text-[2.2rem] font-semibold">{t.videoHeading}</h3>
           <iframe
-            className="aspect-video w-full max-w-5xl rounded-[var(--radius)]"
+            className="aspect-[9/16] w-full max-w-[36rem] rounded-[var(--radius)]"
             src={`https://www.youtube-nocookie.com/embed/${ENTRANCE_VIDEO_ID}`}
             title={t.videoHeading}
             loading="lazy"

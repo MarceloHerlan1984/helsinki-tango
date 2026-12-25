@@ -157,6 +157,21 @@
     400,
     800
   ],
+  "/entrance/door-b.jpg": [
+    400,
+    800,
+    1600
+  ],
+  "/entrance/entrance-b.jpg": [
+    400,
+    800,
+    1600
+  ],
+  "/entrance/street-sign.jpg": [
+    400,
+    800,
+    1600
+  ],
   "/footerimage.png": [
     400
   ],
