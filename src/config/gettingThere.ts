@@ -34,11 +34,27 @@ export const ENTRANCE_PHOTOS: EntrancePhoto[] = [
   },
 ];
 
-/** ID del Short de YouTube (lo que va después de "/shorts/"). Se muestra en vertical. Vacío = no se muestra. */
-export const ENTRANCE_VIDEO_ID = "nZTw65Ke2po";
+type EntranceVideo = {
+  /** ID del Short de YouTube: lo que va después de "/shorts/". */
+  youtubeId: string;
+  title: Record<GettingThereLang, string>;
+};
 
+/** Videos verticales de la entrada. Lista vacía = no se muestra la sección. */
+export const ENTRANCE_VIDEOS: EntranceVideo[] = [
+  {
+    youtubeId: "DeA4c5qX3dw",
+    title: { en: "The entrance in summer", fi: "Sisäänkäynti kesällä" },
+  },
+  {
+    youtubeId: "nZTw65Ke2po",
+    title: { en: "The entrance in winter", fi: "Sisäänkäynti talvella" },
+  },
+];
+
+/** El destino es el patio de la puerta B, del lado de Teollisuuskatu. */
 export const WALKING_ROUTE_URL =
-  "https://www.google.com/maps/dir/?api=1&origin=Pasila+station+Helsinki&destination=Kuortaneenkatu+13B+00520+Helsinki&travelmode=walking";
+  "https://www.google.com/maps/dir/?api=1&origin=Pasila+station+Helsinki&destination=60.1962,24.94096&travelmode=walking";
 
 /** Mapa oficial de la ciudad con las plazas de parking alrededor del estudio. */
 const parkingMap = (lang: GettingThereLang) =>
@@ -75,10 +91,10 @@ export const GETTING_THERE_TEXT: Record<GettingThereLang, Text> = {
     walkHeading: "Walking from Pasila station",
     walkTime: "Around 10–15 minutes",
     steps: [
-      "Go up to the main station hall and exit onto the Pasilansilta bridge.",
-      "Turn towards Itä-Pasila (east) and go straight along Opastinsilta to the roundabout.",
-      "Turn right and follow Asemapäällikönkatu, which becomes Ratamestarinkatu.",
-      "At the end, where the road curves left, our building is straight ahead: Kuortaneenkatu 13B.",
+      "Go up to the main station hall, exit onto the Pasilansilta bridge towards Itä-Pasila (east) and cross Ratapihantie.",
+      "Turn right and walk down Ratapihantie, with the buildings on your left, to the corner of Teollisuuskatu.",
+      "Turn left and follow the path beside Teollisuuskatu for about 300 metres, passing under the footbridge.",
+      "At the blue Kuortaneenkatu 13 sign and the spiral staircase, turn left into the yard with the KIINNIKETALO sign.",
     ],
     entranceStep: "Go in through door B: the glass door under the canopy, to the left of the loading dock.",
     lastStep: "Take the stairs or the lift to the 2nd floor.",
@@ -91,17 +107,17 @@ export const GETTING_THERE_TEXT: Record<GettingThereLang, Text> = {
     ],
     parkingLink: "See street parking on the City of Helsinki map",
     photosHeading: "What the entrance looks like",
-    videoHeading: "Video: the entrance in winter",
+    videoHeading: "Watch how to get in",
   },
   fi: {
     heading: "Näin löydät meille",
     walkHeading: "Kävellen Pasilan asemalta",
     walkTime: "Noin 10–15 minuuttia",
     steps: [
-      "Nouse aseman pääaulaan ja poistu Pasilansillalle.",
-      "Käänny Itä-Pasilan suuntaan ja kulje suoraan Opastinsiltaa pitkin liikenneympyrään.",
-      "Käänny oikealle ja seuraa Asemapäällikönkatua, joka jatkuu Ratamestarinkatuna.",
-      "Kadun lopussa, missä tie kaartuu vasemmalle, rakennuksemme on suoraan edessä: Kuortaneenkatu 13B.",
+      "Nouse aseman pääaulaan, poistu Pasilansillalle Itä-Pasilan suuntaan ja ylitä Ratapihantie.",
+      "Käänny oikealle ja kävele Ratapihantietä, rakennukset vasemmalla puolellasi, Teollisuuskadun kulmaan.",
+      "Käänny vasemmalle ja seuraa Teollisuuskadun vieressä kulkevaa väylää noin 300 metriä kävelysillan ali.",
+      "Käänny sinisen Kuortaneenkatu 13 -kyltin ja kierreportaiden kohdalla vasemmalle pihaan, jossa on KIINNIKETALO-kyltti.",
     ],
     entranceStep: "Tule sisään B-ovesta: lasiovi on katoksen alla, lastauslaiturin vasemmalla puolella.",
     lastStep: "Nouse portaita tai hissillä 2. kerrokseen.",
@@ -114,6 +130,6 @@ export const GETTING_THERE_TEXT: Record<GettingThereLang, Text> = {
     ],
     parkingLink: "Katso kadunvarsipysäköinti Helsingin palvelukartalta",
     photosHeading: "Tältä sisäänkäynti näyttää",
-    videoHeading: "Video: sisäänkäynti talvella",
+    videoHeading: "Katso, miten pääset sisään",
   },
 };

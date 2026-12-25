@@ -2,7 +2,7 @@ import AppearOnScroll from "@/components/AppearOnScroll";
 import Img from "@/components/Img";
 import {
   ENTRANCE_PHOTOS,
-  ENTRANCE_VIDEO_ID,
+  ENTRANCE_VIDEOS,
   GETTING_THERE_TEXT,
   PARKING_MAP_URL,
   WALKING_ROUTE_URL,
@@ -88,18 +88,27 @@ const GettingThere = ({ lang }: { lang: GettingThereLang }) => {
         </AppearOnScroll>
       )}
 
-      {ENTRANCE_VIDEO_ID && (
+      {ENTRANCE_VIDEOS.length > 0 && (
         <div className="mt-20">
           <h3 className="mb-8 text-[2.2rem] font-semibold">{t.videoHeading}</h3>
-          <iframe
-            className="aspect-[9/16] w-full max-w-[36rem] rounded-[var(--radius)]"
-            src={`https://www.youtube-nocookie.com/embed/${ENTRANCE_VIDEO_ID}`}
-            title={t.videoHeading}
-            loading="lazy"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
-          />
+          <div className="grid max-w-[76rem] grid-cols-2 gap-4 sm:gap-8">
+            {ENTRANCE_VIDEOS.map((video) => (
+              <figure key={video.youtubeId}>
+                <iframe
+                  className="aspect-[9/16] w-full rounded-[var(--radius)]"
+                  src={`https://www.youtube-nocookie.com/embed/${video.youtubeId}`}
+                  title={video.title[lang]}
+                  loading="lazy"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+                <figcaption className="mt-3 text-[1.5rem] text-muted-foreground">
+                  {video.title[lang]}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       )}
     </div>
