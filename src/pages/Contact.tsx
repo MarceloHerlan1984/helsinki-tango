@@ -53,11 +53,11 @@ const Contact = () => {
       <Header />
 
       <Section className="py-20 lg:py-32">
-        <div className="mx-auto ">
+        <div className="mx-auto w-full">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             {/* Left */}
             <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
-              <p className="mb-5 text-sm uppercase tracking-[0.35em] text-muted-foreground">
+              <p className="mb-5 text-[1.4rem] uppercase tracking-[0.35em] text-muted-foreground">
                 Contact
               </p>
 
@@ -69,7 +69,7 @@ const Contact = () => {
                 Helsinki
               </h1>
 
-              <p className="mb-12 max-w-xl lg:max-w-2xl text-lg md:text-xl leading-8 text-muted-foreground">
+              <p className="mb-12 max-w-xl lg:max-w-2xl text-[1.8rem] leading-[1.7] text-muted-foreground">
                 Looking for <strong>Argentine tango classes in Helsinki</strong>
                 , private lessons, workshops, milongas or dance studio rental?
                 Get in touch with Tango Club Helsinki and we'll help you choose
@@ -84,7 +84,7 @@ const Contact = () => {
                 Contact Us
               </BookingButton>
 
-              <div className="mt-12 flex flex-wrap justify-center lg:justify-start gap-8 text-lg">
+              <div className="mt-12 flex flex-wrap justify-center lg:justify-start gap-8 text-[1.7rem]">
                 <a
                   href="https://www.facebook.com/TangoClubHki"
                   target="_blank"
