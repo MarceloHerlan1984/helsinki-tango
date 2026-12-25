@@ -28,8 +28,8 @@ export const ENTRANCE_PHOTOS: EntrancePhoto[] = [
   {
     src: "/entrance/door-b.jpg",
     caption: {
-      en: "Door B, with the stairs right behind it",
-      fi: "B-ovi, jonka takana ovat heti portaat",
+      en: "Door B: the lift is next to the stairs. Don't take the stairs, they are a dead end",
+      fi: "B-ovi: hissi on portaiden vieressä. Älä käytä portaita, sillä ne päättyvät umpikujaan",
     },
   },
 ];
@@ -97,7 +97,7 @@ export const GETTING_THERE_TEXT: Record<GettingThereLang, Text> = {
       "At the blue Kuortaneenkatu 13 sign and the spiral staircase, turn left into the yard with the KIINNIKETALO sign.",
     ],
     entranceStep: "Go in through door B: the glass door under the canopy, to the left of the loading dock.",
-    lastStep: "Take the stairs or the lift to the 2nd floor.",
+    lastStep: "Take the lift, next to the stairs, to the 2nd floor. Don't use the stairs: they are a dead end.",
     routeLink: "Open the walking route in Google Maps",
     parkingHeading: "Free evening and weekend parking",
     parking: [
@@ -120,7 +120,7 @@ export const GETTING_THERE_TEXT: Record<GettingThereLang, Text> = {
       "Käänny sinisen Kuortaneenkatu 13 -kyltin ja kierreportaiden kohdalla vasemmalle pihaan, jossa on KIINNIKETALO-kyltti.",
     ],
     entranceStep: "Tule sisään B-ovesta: lasiovi on katoksen alla, lastauslaiturin vasemmalla puolella.",
-    lastStep: "Nouse portaita tai hissillä 2. kerrokseen.",
+    lastStep: "Nouse 2. kerrokseen hissillä, joka on portaiden vieressä. Älä käytä portaita: ne päättyvät umpikujaan.",
     routeLink: "Avaa kävelyreitti Google Mapsissa",
     parkingHeading: "Ilmainen pysäköinti iltaisin ja viikonloppuisin",
     parking: [
