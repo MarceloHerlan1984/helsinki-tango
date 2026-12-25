@@ -258,7 +258,7 @@ export default function () {
             </h2>
 
             <p className="max-w-[70rem] text-[1.8rem] leading-[1.9] text-muted-foreground mb-8">
-              Alejandro Herlan on opettanut argentiinalaista tangoa yli 25
+              Alejandro Herlan on opettanut argentiinalaista tangoa yli 15
               vuoden ajan ja auttanut tuhansia oppilaita löytämään seuratanssin
               ilon. Alun perin Buenos Airesista kotoisin oleva Alejandro on
               opettanut työpajoissa, festivaaleilla ja säännöllisillä tunneilla
@@ -880,7 +880,7 @@ export default function () {
                 icon: "🎓",
                 title: "Kokenutta opetusta",
                 description:
-                  "Yli 25 vuoden kansainvälinen opetuskokemus sekä jäsennelty ja aloittelijaystävällinen menetelmä.",
+                  "Yli 15 vuoden kansainvälinen opetuskokemus sekä jäsennelty ja aloittelijaystävällinen menetelmä.",
               },
               {
                 icon: "🌍",
@@ -1101,7 +1101,7 @@ export default function () {
             </div>
             <div className="grid md:grid-cols-3 gap-10 border-t border-border pt-12">
               <div>
-                <p className="text-[3.4rem] font-semibold mb-2">25+</p>
+                <p className="text-[3.4rem] font-semibold mb-2">15+</p>
 
                 <p className="text-[1.6rem] text-muted-foreground">
                   Vuotta kansainvälistä opetusta

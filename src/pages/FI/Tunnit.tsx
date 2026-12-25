@@ -363,7 +363,7 @@ const Tunnit = () => {
                   Buenos Airesissa syntynyt Alejandro on opettanut
                   argentiinalaista tangoa yli kuudessatoista maassa yhdistäen
                   aidon perinteen nykyaikaisiin opetusmenetelmiin ja
-                  vuosikymmenten kansainväliseen kokemukseen.
+                  yli 15 vuoden kansainväliseen kokemukseen.
                 </p>
 
                 <div className="mt-8 inline-flex items-center gap-2 text-[1.4rem] uppercase tracking-[0.15rem] font-medium">
