@@ -260,7 +260,7 @@ export default function () {
               Alejandro Herlan has been teaching Argentine Tango for more than
               15 years, helping thousands of students discover the joy of social
               dancing. Originally from Buenos Aires, he has taught workshops,
-              festivals and regular classes in 16 countries, always focusing on
+              festivals and regular classes in more than 20 countries, always focusing on
               connection, musicality and clear, beginner-friendly instruction.
             </p>
 
@@ -279,7 +279,7 @@ export default function () {
               </div>
 
               <div className="rounded-[var(--radius)] border border-border p-6 text-center">
-                <h3 className="text-[3rem] font-semibold">16</h3>
+                <h3 className="text-[3rem] font-semibold">20+</h3>
                 <p className="text-[1.5rem] text-muted-foreground">Countries</p>
               </div>
 
@@ -1088,7 +1088,7 @@ export default function () {
               </div>
 
               <div>
-                <p className="text-[3.4rem] font-semibold mb-2">16</p>
+                <p className="text-[3.4rem] font-semibold mb-2">20+</p>
 
                 <p className="text-[1.6rem] text-muted-foreground">
                   Countries Where We Have Taught

@@ -138,7 +138,7 @@ const TietoaMeista = () => {
                   Herlan on Helsingissä toimiva kansainvälisesti kokenut
                   argentiinalaisen tangon opettaja, DJ ja tapahtumajärjestäjä.
                   Hän on opettanut työpajoissa, festivaaleilla ja
-                  yksityistunneilla 16 maassa sekä jakanut argentiinalaisen
+                  yksityistunneilla yli 20 maassa sekä jakanut argentiinalaisen
                   tangon aitoa kulttuuria tanssijoille ympäri Eurooppaa.
                 </p>
 
