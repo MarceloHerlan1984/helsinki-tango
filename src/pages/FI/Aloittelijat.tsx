@@ -262,7 +262,7 @@ export default function () {
               vuoden ajan ja auttanut tuhansia oppilaita löytämään seuratanssin
               ilon. Alun perin Buenos Airesista kotoisin oleva Alejandro on
               opettanut työpajoissa, festivaaleilla ja säännöllisillä tunneilla
-              16 maassa keskittyen aina yhteyteen, musiikillisuuteen sekä
+              yli 20 maassa keskittyen aina yhteyteen, musiikillisuuteen sekä
               selkeään ja aloittelijaystävälliseen opetukseen.
             </p>
 
@@ -281,7 +281,7 @@ export default function () {
               </div>
 
               <div className="rounded-[var(--radius)] border border-border p-6 text-center">
-                <h3 className="text-[3rem] font-semibold">16</h3>
+                <h3 className="text-[3rem] font-semibold">20+</h3>
                 <p className="text-[1.5rem] text-muted-foreground">Maata</p>
               </div>
 
@@ -1109,7 +1109,7 @@ export default function () {
               </div>
 
               <div>
-                <p className="text-[3.4rem] font-semibold mb-2">16</p>
+                <p className="text-[3.4rem] font-semibold mb-2">20+</p>
 
                 <p className="text-[1.6rem] text-muted-foreground">
                   Maata, joissa olemme opettaneet

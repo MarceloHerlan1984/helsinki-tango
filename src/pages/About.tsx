@@ -136,7 +136,7 @@ const About = () => {
                   Originally from Buenos Aires, Argentina, Alejandro Herlan is
                   an internationally experienced Argentine Tango teacher, DJ and
                   event organiser based in Helsinki. He has taught workshops,
-                  festivals and private lessons in 16 countries, sharing the
+                  festivals and private lessons in more than 20 countries, sharing the
                   authentic culture of Argentine Tango with dancers across
                   Europe.
                 </p>
