@@ -17,7 +17,7 @@ const content: SEOLandingContent = {
           </p>
 
           <p>
-            For more than two decades, Alejandro has taught thousands of
+            For more than 15 years, Alejandro has taught thousands of
             students ranging from complete beginners to experienced dancers. His
             classes combine the tradition of Buenos Aires social tango with
             modern teaching methods, creating an environment where every student
@@ -287,7 +287,7 @@ const content: SEOLandingContent = {
   cta: {
     heading:
       "Learn Argentine Tango from an Authentic Teacher from Buenos Aires",
-    body: "Whether you're taking your very first steps or looking to refine your technique, musicality and connection, join Alejandro Herlan at Tango Club Helsinki and experience authentic Argentine tango taught with more than two decades of international teaching experience.",
+    body: "Whether you're taking your very first steps or looking to refine your technique, musicality and connection, join Alejandro Herlan at Tango Club Helsinki and experience authentic Argentine tango taught with more than 15 years of international teaching experience.",
     primary: {
       label: "Book a Group Class",
       href: "/classes",

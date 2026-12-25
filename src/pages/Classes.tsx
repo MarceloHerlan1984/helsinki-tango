@@ -356,8 +356,8 @@ const Classes = () => {
                 <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
                   Born in Buenos Aires, Alejandro has taught Argentine Tango in
                   more than sixteen countries, combining authentic tradition
-                  with modern teaching methods and decades of international
-                  experience.
+                  with modern teaching methods and more than 15 years of
+                  international experience.
                 </p>
 
                 <div className="mt-8 inline-flex items-center gap-2 text-[1.4rem] uppercase tracking-[0.15rem] font-medium">
