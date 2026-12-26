@@ -1,4 +1,5 @@
 import HeaderFI from "@/pages/FI/HeaderFI";
+import { rentalHourlyRates } from "@/data/rentStudio";
 import SEO from "@/components/SEO";
 import AppearOnScroll from "@/components/AppearOnScroll";
 import { useEffect } from "react";
@@ -18,7 +19,6 @@ import image from "/og-image.jpg";
 import FooterFI from "./FooterFI";
 import Img from "@/components/Img";
 import LazyVideo from "@/components/LazyVideo";
-import { rentalHourlyRates } from "@/data/rentStudio";
 
 
 const homeJsonLd = [
@@ -742,6 +742,27 @@ export default function HomeFI() {
               className="rounded-[32px] object-cover w-full"
             />
           </AppearOnScroll>
+        </div>
+      </Section>
+
+      {/* Tanssisalin vuokraus */}
+      <Section>
+        <div className="w-full rounded-2xl border p-8 md:p-12">
+          <h2 className="text-[3rem] md:text-[3.6rem] font-semibold leading-[1.15] mb-6">
+            Tanssisalin vuokraus Pasilassa
+          </h2>
+          <p className="max-w-[80rem] text-[1.8rem] leading-[1.8] text-muted-foreground mb-10">
+            Vuokraamme 84 m²:n tanssisalia tunteihin, harjoituksiin, työpajoihin
+            ja kuvauksiin. Salissa on puulattia, suuret peilit ja
+            LED-valaistus. Hinta arkisin alkaen {rentalHourlyRates.individual} €
+            tunnilta.
+          </p>
+          <Link
+            to="/fi/studion-vuokraus"
+            className="inline-flex items-center justify-center text-[1.6rem] font-medium px-10 h-[56px] rounded-full border border-foreground text-foreground hover:bg-foreground hover:text-background transition-colors"
+          >
+            Katso sali ja hinnat
+          </Link>
         </div>
       </Section>
 

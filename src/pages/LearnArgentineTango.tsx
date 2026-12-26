@@ -95,10 +95,26 @@ const whyItems = [
   { icon: InfinityIcon, title: "A lifelong hobby", text: "Tango is a practice you can enjoy and grow with for the rest of your life." },
 ];
 
+// Reseñas reales de Google; las mismas que muestra /classes.
 const testimonials = [
-  { name: "Testimonial name", country: "Country", text: "Placeholder testimonial text. A short, warm quote from a student about their first weeks learning Argentine tango in Helsinki." },
-  { name: "Testimonial name", country: "Country", text: "Placeholder testimonial text. Another authentic voice from the community — what they discovered, how it felt, why they stayed." },
-  { name: "Testimonial name", country: "Country", text: "Placeholder testimonial text. A third student sharing their beginner journey and the friendships they made along the way." },
+  {
+    name: "Annika Hafren",
+    lang: "en",
+    href: "https://maps.app.goo.gl/gY8So5u737wXvkk78",
+    text: "I highly recommend! Skilled teachers with creative ideas and interesting international guest dancers for different levels of Argentine tango. I always feel inspired after a lesson or event❣️",
+  },
+  {
+    name: "Beata Angervo",
+    lang: "fi",
+    href: "https://maps.app.goo.gl/BE6ubwAoDP8vWq769",
+    text: "Tango Clubilla on sydämellinen ja inspiroiva tunnelma, tasokkaita tunteja, huipputason vierailevia opettajia hienoja milongoja ja jopa festivaali matkoja ❤️, sinusta huolehditaan aina lämpimästi!",
+  },
+  {
+    name: "Sanna Peterson",
+    lang: "fi",
+    href: "https://maps.app.goo.gl/A8rAqqMpdncZDA7p6",
+    text: "Todella lämminhenkinen tangokoulu, jossa oppimista tukee iloinen ja hyväksyvä ilmapiiri. Pienehköt opetusryhmät, joissa jokainen saa henkilökohtaista palautetta. Ihanat osaavat opettajat, paljon myös vierailevia tähtiä. Milongoissa kaikki pääsevät tanssimaan ja kaikki ovat tervetulleita. Lämmin suositus ❤️",
+  },
 ];
 
 const faqs = [
@@ -563,16 +579,23 @@ const LearnArgentineTango = () => {
                 <div className="flex items-center gap-4 mb-6">
                   <div
                     className="w-16 h-16 rounded-full bg-muted/60 border border-border flex items-center justify-center text-muted-foreground text-[1.1rem] uppercase tracking-[0.15rem]"
-                    aria-label="Student photo placeholder"
+                    aria-hidden="true"
                   >
-                    Photo
+                    {t.name.charAt(0)}
                   </div>
                   <div>
                     <p className="text-[1.6rem] font-semibold leading-tight">
                       {t.name}
                     </p>
                     <p className="text-[1.3rem] text-muted-foreground">
-                      {t.country}
+                      <a
+                        href={t.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline underline-offset-4"
+                      >
+                        Google review
+                      </a>
                     </p>
                   </div>
                 </div>
@@ -581,7 +604,10 @@ const LearnArgentineTango = () => {
                     <Star key={s} size={16} className="fill-foreground text-foreground" />
                   ))}
                 </div>
-                <p className="text-[1.5rem] text-muted-foreground leading-[1.7]">
+                <p
+                  lang={t.lang}
+                  className="text-[1.5rem] text-muted-foreground leading-[1.7]"
+                >
                   "{t.text}"
                 </p>
               </div>

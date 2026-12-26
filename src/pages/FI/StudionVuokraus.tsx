@@ -77,7 +77,7 @@ function StudionVuokraus() {
   return (
     <>
       <SEO
-        title={`Tanssisali vuokralle Helsinki, Pasila – alk. ${rentalHourlyRates.individual} €/h`}
+        title={`Tanssisalin vuokraus Helsinki, Pasila – alk. ${rentalHourlyRates.individual} €/h`}
         description={`Vuokraa 84 m² tanssisali Pasilassa: puulattia, peilit ja LED-valot. Arkisin alk. ${rentalHourlyRates.individual} €/h. Tunnit, harjoitukset, kuvaukset. Pyydä varaus!`}
         path="/fi/studion-vuokraus"
         jsonLd={[rentFiJsonLd, faqPageJsonLd]}
@@ -97,12 +97,12 @@ function StudionVuokraus() {
 
         <div className="relative z-10 h-full max-w-7xl mx-auto px-6 md:px-8 flex items-center">
           <div className="max-w-2xl text-white pt-10 md:pt-16">
-            <h1 className="font-semibold tracking-tight leading-[0.9] text-[6.15rem] max-w-[300px] md:max-w-none">
-              Tanssisali ja
+            <h1 className="font-semibold tracking-tight leading-[0.95] text-[5rem] md:text-[6.15rem] max-w-[300px] md:max-w-none">
+              Tanssisalin
               <br />
-              tanssistudio
+              vuokraus
               <br />
-              vuokralle Helsingissä
+              Helsingissä
             </h1>
 
             <p className="mt-5 md:mt-6 text-[2.05rem] sm:text-[3.15rem] md:text-[1.7rem] text-white/90 leading-[1.1] md:leading-[1.6] max-w-[320px] md:max-w-xl">
@@ -314,6 +314,7 @@ function StudionVuokraus() {
         intro="Tila mukautuu monenlaiseen käyttöön aina keskittyneestä harjoittelusta workshopeihin ja yksityistilaisuuksiin. Studio tarjoaa joustavat puitteet tanssiin, liikkumiseen ja luovaan työskentelyyn."
         images={studioGallery}
         galleryLink={{
+          prompt: "Haluatko nähdä lisää?",
           label: "Katso lisää kuvia",
           href: "/fi/galleria",
         }}

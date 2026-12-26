@@ -13,6 +13,7 @@ import {
   type SanityMilonga,
 } from "@/lib/sanity";
 import { format } from "date-fns";
+import { fi } from "date-fns/locale";
 import { toHelsinki } from "@/lib/helsinkiTime";
 import {
   Accordion,
@@ -59,6 +60,12 @@ function fromSanity(m: SanityMilonga): MilongaCard | null {
       : null,
   };
 }
+
+/** "Tammikuu 2027": date-fns devuelve los meses fineses en minúscula. */
+const monthLabel = (d: Date) => {
+  const label = format(d, "LLLL yyyy", { locale: fi });
+  return label.charAt(0).toUpperCase() + label.slice(1);
+};
 
 const Milongat = () => {
   const [selectedMonth, setSelectedMonth] = useState<string>("all");
@@ -138,7 +145,7 @@ const Milongat = () => {
               )
               .forEach((m) => {
                 const d = toHelsinki(m.date);
-                const key = format(d, "MMMM yyyy");
+                const key = monthLabel(d);
                 if (!monthMap.has(key)) {
                   monthMap.set(key, new Date(d.getFullYear(), d.getMonth(), 1));
                 }
@@ -150,7 +157,7 @@ const Milongat = () => {
                 ? items
                 : items.filter(
                     (m) =>
-                      format(toHelsinki(m.date), "MMMM yyyy") === selectedMonth,
+                      monthLabel(toHelsinki(m.date)) === selectedMonth,
                   );
 
             // Group filtered milongas by month (chronological)
@@ -161,7 +168,7 @@ const Milongat = () => {
                   new Date(a.date).getTime() - new Date(b.date).getTime(),
               )
               .forEach((m) => {
-                const key = format(toHelsinki(m.date), "MMMM yyyy");
+                const key = monthLabel(toHelsinki(m.date));
                 if (!grouped.has(key)) grouped.set(key, []);
                 grouped.get(key)!.push(m);
               });
@@ -179,8 +186,8 @@ const Milongat = () => {
                   )}
                 </div>
                 <p className="text-[1.3rem] uppercase tracking-[0.2rem] text-muted-foreground mb-3">
-                  {format(toHelsinki(m.date), "EEEE, MMMM d")}
-                  {m.time ? ` · ${m.time}` : ""}
+                  {format(toHelsinki(m.date), "cccc d.M.yyyy", { locale: fi })}
+                  {m.time ? ` · klo ${m.time.replace(":", ".")}` : ""}
                 </p>
                 <h2 className="text-[3rem] md:text-[3.6rem] font-semibold leading-[1.15] mb-3">
                   {m.title}
@@ -215,7 +222,7 @@ const Milongat = () => {
                   <div className="flex gap-3 min-w-max md:flex-wrap">
                     {["all", ...months].map((m) => {
                       const isActive = selectedMonth === m;
-                      const label = m === "all" ? "All Milongas" : m;
+                      const label = m === "all" ? "Kaikki milongat" : m;
                       return (
                         <button
                           key={m}
@@ -255,6 +262,35 @@ const Milongat = () => {
             );
           })()
         )}
+      </Section>
+
+      <Section className="py-16">
+        <div className="">
+          <h2 className="text-[3rem] md:text-[4rem] font-semibold mb-8">
+            Mitä on milonga?
+          </h2>
+
+          <p className="text-[1.8rem] leading-[1.9] text-muted-foreground mb-8">
+            Milonga on tanssi-ilta, jossa tanssitaan argentiinalaista tangoa.
+            Sana tarkoittaa myös nopeaa ja leikkisää tanssia, joka on yksi
+            tangomusiikin kolmesta rytmistä tangon ja valsin rinnalla. Siksi
+            milongassa voi tanssia milongaa.
+          </p>
+
+          <p className="text-[1.8rem] leading-[1.9] text-muted-foreground">
+            Musiikki soi muutaman kappaleen sarjoina, joita kutsutaan tandoiksi.
+            Tandojen välissä kuullaan lyhyt välisoitto, cortina, jonka aikana
+            vaihdetaan tanssiparia. Voit tulla yksin tai parin kanssa. Jos tango
+            on sinulle uutta, aloita{" "}
+            <Link
+              to="/fi/alkeiskurssit"
+              className="underline underline-offset-4 text-foreground"
+            >
+              alkeiskurssilta
+            </Link>
+            .
+          </p>
+        </div>
       </Section>
 
       <Section className="py-16">
