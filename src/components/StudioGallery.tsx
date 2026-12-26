@@ -12,6 +12,8 @@ type StudioGalleryProps = {
   intro?: string;
   images: GalleryImage[];
   galleryLink?: {
+    /** Texto sobre el botón; en inglés si no se indica. */
+    prompt?: string;
     label: string;
     href: string;
   };
@@ -137,7 +139,7 @@ export default function StudioGallery({
         {galleryLink && (
           <div className="mt-16 flex flex-col items-center text-center">
             <p className="text-[1.7rem] md:text-[1.8rem] text-muted-foreground mb-6">
-              Want to see more?
+              {galleryLink.prompt ?? "Want to see more?"}
             </p>
 
             <a
