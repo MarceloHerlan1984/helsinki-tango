@@ -186,7 +186,7 @@ const Milongat = () => {
                   )}
                 </div>
                 <p className="text-[1.3rem] uppercase tracking-[0.2rem] text-muted-foreground mb-3">
-                  {format(toHelsinki(m.date), "EEEE d.M.yyyy", { locale: fi })}
+                  {format(toHelsinki(m.date), "cccc d.M.yyyy", { locale: fi })}
                   {m.time ? ` · klo ${m.time.replace(":", ".")}` : ""}
                 </p>
                 <h2 className="text-[3rem] md:text-[3.6rem] font-semibold leading-[1.15] mb-3">
