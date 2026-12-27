@@ -28,15 +28,19 @@ interface AddToCalendarMenuProps {
   /** "icon" shows only the calendar icon, for small cards. */
   variant?: "button" | "icon";
   className?: string;
+  /** Added to the label when a page has several, e.g. the course group. */
+  group?: string;
 }
 
 export default function AddToCalendarMenu({
   event,
   variant = "button",
   className,
+  group,
 }: AddToCalendarMenuProps) {
   const { pathname } = useLocation();
-  const label = LABEL[localeOf(pathname)];
+  const base = LABEL[localeOf(pathname)];
+  const label = group ? `${base} – ${group}` : base;
   const outlook = outlookCalendarUrl(event);
   const open = (href: string) =>
     window.open(href, "_blank", "noopener,noreferrer");

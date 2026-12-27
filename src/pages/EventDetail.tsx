@@ -20,7 +20,8 @@ import {
   type PortableTextBlocks,
 } from "@/lib/sanity";
 import EventActions from "@/components/EventActions";
-import { siteUrl } from "@/lib/calendarLinks";
+import { asWeeklyClasses, siteUrl } from "@/lib/calendarLinks";
+import { courseCalendarGroups } from "@/data/beginnerCourseShare";
 import BookingButton from "@/components/BookingButton";
 import SEO from "@/components/SEO";
 import { seoDescription, seoTitle } from "@/lib/seoText";
@@ -327,7 +328,8 @@ const EventDetail = () => {
   // Canonical always points at the slug URL, never a raw document id.
   const canonicalPath = `/events/${extras.slug ?? id}`;
 
-  const calendarEvent = {
+  const calendarGroups = courseCalendarGroups(event.title, event.date);
+  const calendarEvent = asWeeklyClasses({
     title: event.title,
     description: extras.shortDescription ?? event.description ?? undefined,
     location:
@@ -337,7 +339,7 @@ const EventDetail = () => {
     start: event.date,
     end: extras.endDate ?? undefined,
     url: siteUrl(`/events/${id}`),
-  };
+  });
   return (
     <div className="min-h-screen bg-background">
       <Header />
@@ -422,6 +424,7 @@ const EventDetail = () => {
               <div className="mt-8">
                 <EventActions
                   event={calendarEvent}
+                  calendarGroups={calendarGroups}
                   registrationUrl={registrationUrl}
                   registerLabel={full ? "Sold out" : "Register"}
                 />
@@ -781,6 +784,7 @@ const EventDetail = () => {
             title="Event Registration"
             description="Complete the registration form below to reserve your place."
             calendarEvent={finished ? undefined : calendarEvent}
+            calendarGroups={calendarGroups}
             share={{ url: calendarEvent.url, title: event.title }}
             trigger={
               <button
@@ -794,6 +798,7 @@ const EventDetail = () => {
           {!finished && (
             <EventActions
               event={calendarEvent}
+              calendarGroups={calendarGroups}
               showRegister={false}
               className="mt-4"
             />

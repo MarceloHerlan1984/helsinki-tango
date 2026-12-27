@@ -1,3 +1,5 @@
+import { fromHelsinki, toHelsinki } from "@/lib/helsinkiTime";
+
 /** Links and files that put an event in the visitor's own calendar. */
 export type CalendarEventInput = {
   title: string;
@@ -24,7 +26,61 @@ export function resolveDates(e: CalendarEventInput) {
   return { start, end };
 }
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/**
+ * A course is stored with the start of its first class and the end of its last
+ * one. Taken literally that is one entry covering every day in between, so an
+ * event lasting a week or more becomes one class repeated weekly. Shorter
+ * events (a festival weekend) stay as they are.
+ */
+export function asWeeklyClasses(e: CalendarEventInput): CalendarEventInput {
+  if (!e.end || e.weeklyCount) return e;
+  const start = toHelsinki(e.start);
+  const end = toHelsinki(e.end);
+  const day = (d: Date) => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  const days = Math.round((day(end) - day(start)) / DAY_MS);
+  if (!(days >= 7)) return e;
+
+  const pad = (n: number) => String(n).padStart(2, "0");
+  const firstDay = `${start.getFullYear()}-${pad(start.getMonth() + 1)}-${pad(start.getDate())}`;
+  const classEnd = fromHelsinki(firstDay, end.getHours(), end.getMinutes());
+  return {
+    ...e,
+    // An end time before the start time says nothing about the class length.
+    end: classEnd > toDate(e.start) ? classEnd : undefined,
+    weeklyCount: Math.floor(days / 7) + 1,
+  };
+}
+
 const toIcsUtc = (d: Date) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
+
+/** Helsinki clock time, so a weekly class keeps its hour when DST changes. */
+const toIcsHelsinki = (d: Date) => {
+  const l = toHelsinki(d);
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${l.getFullYear()}${pad(l.getMonth() + 1)}${pad(l.getDate())}T${pad(l.getHours())}${pad(l.getMinutes())}${pad(l.getSeconds())}`;
+};
+
+const HELSINKI_VTIMEZONE = [
+  "BEGIN:VTIMEZONE",
+  "TZID:Europe/Helsinki",
+  "BEGIN:DAYLIGHT",
+  "TZOFFSETFROM:+0200",
+  "TZOFFSETTO:+0300",
+  "TZNAME:EEST",
+  "DTSTART:19700329T030000",
+  "RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU",
+  "END:DAYLIGHT",
+  "BEGIN:STANDARD",
+  "TZOFFSETFROM:+0300",
+  "TZOFFSETTO:+0200",
+  "TZNAME:EET",
+  "DTSTART:19701025T040000",
+  "RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU",
+  "END:STANDARD",
+  "END:VTIMEZONE",
+];
 
 const rrule = (e: CalendarEventInput) =>
   e.weeklyCount && e.weeklyCount > 1
@@ -75,18 +131,24 @@ export function buildIcs(e: CalendarEventInput): string {
       .replace(/,/g, "\\,")
       .replace(/;/g, "\\;");
   const desc = details(e);
+  const repeat = rrule(e);
+  const when = (name: string, d: Date) =>
+    repeat
+      ? `${name};TZID=Europe/Helsinki:${toIcsHelsinki(d)}`
+      : `${name}:${toIcsUtc(d)}`;
   return [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
     "PRODID:-//Tango Club Helsinki//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
+    ...(repeat ? HELSINKI_VTIMEZONE : []),
     "BEGIN:VEVENT",
     `UID:${uid}`,
     `DTSTAMP:${toIcsUtc(new Date())}`,
-    `DTSTART:${toIcsUtc(start)}`,
-    `DTEND:${toIcsUtc(end)}`,
-    rrule(e) ?? "",
+    when("DTSTART", start),
+    when("DTEND", end),
+    repeat ?? "",
     `SUMMARY:${esc(e.title)}`,
     desc ? `DESCRIPTION:${esc(desc)}` : "",
     e.location ? `LOCATION:${esc(e.location)}` : "",

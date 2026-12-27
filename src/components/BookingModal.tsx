@@ -58,6 +58,8 @@ interface BookingModalProps {
   title?: string;
   description?: string;
   calendarEvent?: CalendarEventInput;
+  /** One calendar button per group, instead of one for the whole event. */
+  calendarGroups?: { label: string; event: CalendarEventInput }[];
   share?: BookingShare;
 }
 
@@ -72,6 +74,7 @@ const BookingModal = ({
   title,
   description,
   calendarEvent,
+  calendarGroups,
   share,
 }: BookingModalProps) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -122,12 +125,17 @@ const BookingModal = ({
               {done.text}
             </p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
-              {calendarEvent && (
-                <AddToCalendarMenu
-                  event={calendarEvent}
-                  className="h-[48px] text-[1.5rem]"
-                />
-              )}
+              {calendarEvent &&
+                (calendarGroups ?? [{ label: undefined, event: calendarEvent }]).map(
+                  (g) => (
+                    <AddToCalendarMenu
+                      key={g.label ?? "event"}
+                      event={g.event}
+                      group={g.label}
+                      className="h-[48px] text-[1.5rem]"
+                    />
+                  ),
+                )}
               <InviteFriend
                 {...share}
                 className="h-[48px] text-[1.5rem]"

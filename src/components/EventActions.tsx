@@ -10,6 +10,8 @@ export type { CalendarEventInput };
 
 type Props = {
   event: CalendarEventInput;
+  /** One calendar button per group, instead of one for the whole event. */
+  calendarGroups?: { label: string; event: CalendarEventInput }[];
   registrationUrl?: string | null;
   registerLabel?: string;
   showRegister?: boolean;
@@ -24,6 +26,7 @@ const btnOutline = `${btnBase} border border-foreground text-foreground hover:bg
 
 export default function EventActions({
   event,
+  calendarGroups,
   registrationUrl,
   registerLabel = "Register",
   showRegister = true,
@@ -79,7 +82,13 @@ export default function EventActions({
         </a>
       )}
 
-      <AddToCalendarMenu event={event} />
+      {calendarGroups?.length ? (
+        calendarGroups.map((g) => (
+          <AddToCalendarMenu key={g.label} event={g.event} group={g.label} />
+        ))
+      ) : (
+        <AddToCalendarMenu event={event} />
+      )}
 
       {showShare && (
         <button

@@ -24,6 +24,22 @@ export const courseCalendarEvent = (
   };
 };
 
+/**
+ * Calendar entries per group when an event page is this season's course.
+ * The page has one start and one end date for two groups on different days.
+ */
+export const courseCalendarGroups = (title: string, start: string) => {
+  const sameCourse =
+    title.startsWith(beginnerCourse.title) &&
+    new Date(start).getTime() ===
+      new Date(beginnerCourse.groups[0].startDate).getTime();
+  if (!sameCourse) return undefined;
+  return beginnerCourse.groups.map((group) => ({
+    label: group.day,
+    event: courseCalendarEvent(group),
+  }));
+};
+
 /** Ready-made message for inviting a friend to the same group. */
 export const courseShare = (group: CourseGroup, locale: Locale = "en") => {
   const copy = beginnerCourseCopy[locale];

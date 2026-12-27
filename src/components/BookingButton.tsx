@@ -21,6 +21,8 @@ interface BookingButtonProps {
   description?: string;
   /** Offered after the form is sent. */
   calendarEvent?: CalendarEventInput;
+  /** One calendar button per group, instead of one for the whole event. */
+  calendarGroups?: { label: string; event: CalendarEventInput }[];
   share?: BookingShare;
 }
 const defaultCls =
@@ -39,6 +41,7 @@ const BookingButton = ({
   title,
   description,
   calendarEvent,
+  calendarGroups,
   share,
 }: BookingButtonProps) => (
   <BookingModal
@@ -51,6 +54,7 @@ const BookingButton = ({
     title={title}
     description={description}
     calendarEvent={calendarEvent}
+    calendarGroups={calendarGroups}
     share={share}
     trigger={
       trigger ?? (
