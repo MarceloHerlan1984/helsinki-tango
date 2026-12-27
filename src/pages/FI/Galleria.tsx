@@ -85,7 +85,7 @@ const Galleria = () => {
       </Section>
 
       <Section className="pt-20 md:pt-22">
-        <div className="">
+        <div className="w-full">
           {/* Hero */}
           <div className="relative overflow-hidden rounded-[32px] aspect-[16/9]">
             <Img

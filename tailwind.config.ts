@@ -19,7 +19,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ["Satoshi", "system-ui", "sans-serif"],
+        sans: ["Satoshi", "Satoshi Fallback Arial", "Satoshi Fallback Roboto", "system-ui", "sans-serif"],
         serif: ["Playfair Display", "Georgia", "serif"],
       },
       colors: {

@@ -115,15 +115,37 @@ async function startStaticServer(port: number) {
 async function renderRoute(browser: any, route: string) {
   const page = await browser.newPage();
   try {
+    // Con movimiento reducido, AppearOnScroll deja todo visible: el HTML guardado
+    // no lleva bloques en `opacity: 0` que dependan de JavaScript para verse.
+    await page.emulateMediaFeatures([
+      { name: "prefers-reduced-motion", value: "reduce" },
+    ]);
     await page.goto(`http://localhost:${PORT}${route}`, {
       waitUntil: "networkidle0",
       timeout: 60000,
     });
     // Give helmet a tick to flush any late head mutations.
     await new Promise((r) => setTimeout(r, 250));
-    const html = await page.evaluate(
-      () => "<!doctype html>\n" + document.documentElement.outerHTML,
-    );
+    const html = await page.evaluate(() => {
+      /**
+       * Las hojas de fuentes de index.html se piden con `media="print"` y su
+       * `onload` las pasa a `all`. Acá ese `onload` ya corrió, así que guardar
+       * el DOM tal cual escribía `media="all"` en las páginas publicadas y las
+       * fuentes volvían a bloquear el primer pintado. Se devuelve el valor
+       * original antes de serializar.
+       */
+      document
+        .querySelectorAll<HTMLLinkElement>('link[rel="stylesheet"][onload*="this.media"]')
+        .forEach((link) => link.setAttribute("media", "print"));
+
+      // Marca que lee src/lib/mountOverPrerender.ts para no borrar esta página.
+      document.getElementById("root")?.setAttribute("data-prerendered", "");
+
+      return "<!doctype html>\n" + document.documentElement.outerHTML;
+    });
+    if (/<link[^>]+media="all"[^>]+onload/.test(html)) {
+      throw new Error("font stylesheet would block the first paint");
+    }
     const outDir =
       route === "/" ? DIST : path.join(DIST, route.replace(/^\//, ""));
     await mkdir(outDir, { recursive: true });

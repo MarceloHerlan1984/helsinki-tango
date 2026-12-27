@@ -2,6 +2,73 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+  Tipografía de reserva con las medidas de Satoshi.
+
+  Las hojas de fuentes no bloquean el pintado, así que el texto se ve primero con
+  una fuente del sistema y luego cambia a Satoshi (`display=swap`). Con los anchos
+  originales, un titular podía pasar de dos renglones a uno y empujar la página.
+  `size-adjust` iguala los anchos, medidos sobre textos reales del sitio en EN y
+  FI. Arial cubre Windows, macOS e iOS; Roboto cubre Android.
+
+  `unicode-range` la limita a letras, números y puntuación: los símbolos que Satoshi
+  no trae (→, ✓, ★) siguen saliendo de la fuente del sistema, como siempre.
+*/
+@font-face {
+  font-family: "Satoshi Fallback Arial";
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans");
+  font-weight: 400;
+  size-adjust: 97.5%;
+  ascent-override: 103.6%;
+  descent-override: 24.6%;
+  unicode-range: U+0020-024F;
+}
+@font-face {
+  font-family: "Satoshi Fallback Arial";
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans");
+  font-weight: 500;
+  size-adjust: 100.6%;
+  ascent-override: 100.4%;
+  descent-override: 23.9%;
+  unicode-range: U+0020-024F;
+}
+@font-face {
+  font-family: "Satoshi Fallback Arial";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+  font-weight: 700;
+  size-adjust: 96%;
+  ascent-override: 105.2%;
+  descent-override: 25.0%;
+  unicode-range: U+0020-024F;
+}
+@font-face {
+  font-family: "Satoshi Fallback Roboto";
+  src: local("Roboto"), local("Roboto-Regular");
+  font-weight: 400;
+  size-adjust: 97.3%;
+  ascent-override: 103.8%;
+  descent-override: 24.7%;
+  unicode-range: U+0020-024F;
+}
+@font-face {
+  font-family: "Satoshi Fallback Roboto";
+  src: local("Roboto Medium"), local("Roboto-Medium");
+  font-weight: 500;
+  size-adjust: 99.3%;
+  ascent-override: 101.7%;
+  descent-override: 24.2%;
+  unicode-range: U+0020-024F;
+}
+@font-face {
+  font-family: "Satoshi Fallback Roboto";
+  src: local("Roboto Bold"), local("Roboto-Bold");
+  font-weight: 700;
+  size-adjust: 101.8%;
+  ascent-override: 99.2%;
+  descent-override: 23.6%;
+  unicode-range: U+0020-024F;
+}
+
 /* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
 All colors MUST be HSL.
 */
@@ -713,4 +780,30 @@ All colors MUST be HSL.
   width: 0.9rem;
   height: 0.9rem;
   border-radius: 0.2rem;
+}
+
+/*
+  Entrada de la cabecera en la primera carga.
+
+  La hace el navegador sobre el HTML prerenderizado, desde el primer pintado y
+  sin esperar a React. Mueve el texto pero no toca la opacidad: se puede leer
+  desde el primer fotograma y no retrasa el contenido principal.
+*/
+@media (prefers-reduced-motion: no-preference) {
+  [data-prerendered] .appear-on-scroll {
+    animation: prerender-rise 0.4s cubic-bezier(0.39, 0.57, 0.56, 1);
+  }
+}
+@keyframes prerender-rise {
+  from {
+    transform: translateY(1.6rem);
+  }
+}
+
+/*
+  Alto reservado para las fotos de `<Img>` mientras bajan. `auto` hace que, una
+  vez cargada, mande la proporción real; `:where` deja ganar a las clases.
+*/
+:where(img[style*="--img-ratio"]) {
+  aspect-ratio: auto var(--img-ratio);
 }

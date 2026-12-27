@@ -86,6 +86,12 @@ const publicUrl = (file) => {
  */
 const MANIFEST = path.join(ROOT, "src", "generated", "image-variants.json");
 
+/**
+ * Proporción de cada imagen del manifiesto. `<Img>` la usa para reservar el alto
+ * antes de que llegue la foto y que el contenido de abajo no salte.
+ */
+const RATIOS = path.join(ROOT, "src", "generated", "image-ratios.json");
+
 /** `foo.jpg` + 400 -> `foo-400.webp`, al lado del original. */
 const variantPath = (file, width) => {
   const dir = path.dirname(file);
@@ -110,6 +116,7 @@ async function main() {
   let skipped = 0;
   let upToDate = 0;
   const manifest = {};
+  const ratios = {};
 
   for (const file of files) {
     const meta = await sharp(file).metadata();
@@ -124,7 +131,10 @@ async function main() {
       }
       const out = variantPath(file, width);
       const url = publicUrl(file);
-      if (url) (manifest[url] ??= []).push(width);
+      if (url) {
+        (manifest[url] ??= []).push(width);
+        ratios[url] = `${meta.width} / ${meta.height}`;
+      }
 
       // Idempotente: si el derivado ya existe y es más nuevo que el original,
       // no se rehace. Así el paso de build cuesta ~1 min la primera vez y casi
@@ -147,8 +157,10 @@ async function main() {
 
   if (!DRY && !ONLY) {
     fs.mkdirSync(path.dirname(MANIFEST), { recursive: true });
-    const sorted = Object.fromEntries(Object.keys(manifest).sort().map((k) => [k, manifest[k]]));
+    const sortKeys = (obj) => Object.fromEntries(Object.keys(obj).sort().map((k) => [k, obj[k]]));
+    const sorted = sortKeys(manifest);
     fs.writeFileSync(MANIFEST, JSON.stringify(sorted, null, 2) + "\n");
+    fs.writeFileSync(RATIOS, JSON.stringify(sortKeys(ratios), null, 2) + "\n");
     console.log(`manifiesto: ${rel(MANIFEST)} (${Object.keys(sorted).length} imágenes)`);
   }
 

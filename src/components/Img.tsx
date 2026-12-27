@@ -1,4 +1,5 @@
-import { forwardRef, type ImgHTMLAttributes } from "react";
+import { forwardRef, type CSSProperties, type ImgHTMLAttributes } from "react";
+import ratios from "@/generated/image-ratios.json";
 import variants from "@/generated/image-variants.json";
 
 /**
@@ -31,6 +32,13 @@ import variants from "@/generated/image-variants.json";
  * IntersectionObserver. Si `Img` no expone ese ref con `forwardRef`, React lo
  * descarta en silencio, el observer nunca dispara y la imagen se queda con
  * `opacity: 0` para siempre, dejando un hueco blanco del alto de la foto.
+ *
+ * ESPACIO RESERVADO
+ *
+ * `--img-ratio` le dice al navegador la proporción de la foto antes de bajarla
+ * (la regla está en index.css). Sin eso, el texto de abajo saltaba al llegar la
+ * imagen. Sólo vale mientras carga: después manda la proporción real, y las
+ * clases `aspect-*` siguen ganando.
  */
 
 type Props = Omit<ImgHTMLAttributes<HTMLImageElement>, "src"> & {
@@ -45,16 +53,17 @@ type Props = Omit<ImgHTMLAttributes<HTMLImageElement>, "src"> & {
 };
 
 const MAP = variants as Record<string, number[]>;
+const RATIOS = ratios as Record<string, string>;
 
 const webpFor = (src: string, width: number) =>
   `${src.replace(/\.[^./]+$/, "")}-${width}.webp`;
 
 const Img = forwardRef<HTMLImageElement, Props>(
-  ({ src, sizes, alt = "", ...rest }, ref) => {
+  ({ src, sizes, alt = "", style, ...rest }, ref) => {
     const widths = MAP[src];
 
     if (!widths || widths.length === 0) {
-      return <img ref={ref} src={src} alt={alt} {...rest} />;
+      return <img ref={ref} src={src} alt={alt} style={style} {...rest} />;
     }
 
     const srcSet = widths.map((w) => `${webpFor(src, w)} ${w}w`).join(", ");
@@ -69,7 +78,14 @@ const Img = forwardRef<HTMLImageElement, Props>(
           sizes={sizes}
           style={{ display: "none" }}
         />
-        <img ref={ref} src={src} alt={alt} sizes={sizes} {...rest} />
+        <img
+          ref={ref}
+          src={src}
+          alt={alt}
+          sizes={sizes}
+          style={{ "--img-ratio": RATIOS[src], ...style } as CSSProperties}
+          {...rest}
+        />
       </picture>
     );
   },
