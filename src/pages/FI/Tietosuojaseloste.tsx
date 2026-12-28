@@ -81,9 +81,10 @@ const Tietosuojaseloste = () => {
 
           <p>
             Käytämme luotettavia kolmansien osapuolten palveluita
-            verkkosivustomme ylläpitämiseen ja ilmoittautumisten hallintaan.
-            Näihin voivat kuulua Google Forms, Google Maps ja vastaavat
-            palveluntarjoajat. Nämä palvelut käsittelevät tietoja omien
+            verkkosivustomme ylläpitämiseen sekä ilmoittautumisten ja
+            studiovarausten hallintaan. Näihin voivat kuulua verkkohotelli-,
+            tietokanta- ja sähköpostipalvelut, Tally, Google Calendar, Google
+            Maps ja vastaavat palveluntarjoajat. Nämä palvelut käsittelevät tietoja omien
             tietosuojakäytäntöjensä ja sovellettavan tietosuojalainsäädännön
             mukaisesti.
           </p>

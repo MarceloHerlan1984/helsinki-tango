@@ -1,10 +1,9 @@
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import BookingModal from "@/components/BookingModal";
-import { BOOKING_SERVICES } from "@/config/booking";
+import StudioRentButton from "@/components/studio/StudioRentButton";
+import StudioAvailability from "@/components/studio/StudioAvailability";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import StudioWeekCalendar from "@/components/calendar/StudioWeekCalendar";
 import { useState } from "react";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
 import { studioFeatures, rentalHourlyRates } from "@/data/rentStudio";
@@ -119,8 +118,8 @@ function RentStudio() {
             </p>
 
             <div className="mt-6 md:mt-7">
-              <BookingModal
-                service={BOOKING_SERVICES.studio}
+              <StudioRentButton
+                target="availability"
                 trigger={
                   <button className="inline-flex items-center justify-center px-7 py-3 md:px-8 md:py-4 rounded-full bg-white text-black text-[1.1rem] md:text-[1.5rem] font-medium hover:bg-white/90 transition-colors">
                     Rent Studio
@@ -432,8 +431,8 @@ function RentStudio() {
               and pricing.
             </p>
 
-            <BookingModal
-              service={BOOKING_SERVICES.studio}
+            <StudioRentButton
+              target="availability"
               trigger={
                 <button className="mt-8 inline-flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
                   Request a Booking
@@ -644,8 +643,8 @@ function RentStudio() {
 
           {/* CTA */}
           <div className="mt-16">
-            <BookingModal
-              service={BOOKING_SERVICES.studio}
+            <StudioRentButton
+              target="availability"
               trigger={
                 <button className="flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
                   Request a Booking
@@ -679,21 +678,7 @@ function RentStudio() {
             </p>
           </div>
 
-          <StudioWeekCalendar
-            sources={["studio", "events"]}
-            language="en"
-          />
-
-          <div className="mt-16">
-            <BookingModal
-              service={BOOKING_SERVICES.studio}
-              trigger={
-                <button className="flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
-                  Request a Booking
-                </button>
-              }
-            />
-          </div>
+          <StudioAvailability language="en" buttonLabel="Request a Booking" />
         </div>
       </section>
       {/* Rental Conditions */}
@@ -872,8 +857,8 @@ function RentStudio() {
               help.
             </p>
 
-            <BookingModal
-              service={BOOKING_SERVICES.studio}
+            <StudioRentButton
+              target="availability"
               trigger={
                 <button className="inline-block px-8 py-3 text-[1.6rem] font-medium bg-foreground text-background rounded-lg hover:opacity-90 transition-opacity">
                   Request a Booking

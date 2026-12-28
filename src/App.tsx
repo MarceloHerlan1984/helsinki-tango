@@ -24,6 +24,8 @@ const Terms = lazy(() => import("./pages/Terms"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Services = lazy(() => import("./pages/Services"));
 const RentStudio = lazy(() => import("./pages/RentStudio"));
+const RentalBooking = lazy(() => import("./pages/RentalBooking"));
+const StudioPanel = lazy(() => import("./pages/StudioPanel"));
 const Calendar = lazy(() => import("./pages/Calendar"));
 const Registration = lazy(() => import("./pages/Registration"));
 const LearnArgentineTango = lazy(() => import("./pages/LearnArgentineTango"));
@@ -86,6 +88,9 @@ const App = () => (
             <Route path="/services" element={<Services />} />
             <Route path="/terms" element={<Terms />} />
             <Route path="/rent" element={<RentStudio />} />
+            {/* Private: a customer's booking and the owner's panel */}
+            <Route path="/rental-booking/:token" element={<RentalBooking />} />
+            <Route path="/panel" element={<StudioPanel />} />
             <Route path="/calendar" element={<Calendar />} />
             <Route
               path="/studio-calendar"

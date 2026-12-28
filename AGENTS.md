@@ -1,3 +1,4 @@
 # Project rules
 - The sitemap generator queries published Sanity content without CDN caching and filters dynamic entries by their end dates, matching the public listings; this prevents expired or stale events returning on subsequent builds.
-- Rental hourly rates are shared from the English rental data module by both languages, FAQs and structured data to prevent price drift.
+- Rental hourly rates live in src/data/rentalRates.ts, re-exported by the English rental data module, and are shared by both languages, FAQs, structured data and the booking API to prevent price drift.
+- Studio booking (api/studio, api/_studio): the public Google calendar never gets customer data, and files the API imports from src must use relative imports ending in .js. See docs/studio-booking.md.

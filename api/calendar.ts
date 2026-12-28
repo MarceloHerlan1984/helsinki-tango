@@ -13,7 +13,7 @@ import ICAL from "ical.js";
  * locations are never sent to the browser.
  */
 
-const CALENDARS = {
+export const CALENDARS = {
   events: {
     id: "cc8c935c81f68c7884f0cd56184cb4d27307334a0b2cedccefb71bc7de3bb6d3@group.calendar.google.com",
     details: true,
@@ -24,7 +24,7 @@ const CALENDARS = {
   },
 } as const;
 
-type CalendarKey = keyof typeof CALENDARS;
+export type CalendarKey = keyof typeof CALENDARS;
 
 const TIME_ZONE = "Europe/Helsinki";
 const MAX_RANGE_DAYS = 120;
@@ -52,7 +52,7 @@ const wallClock = new Intl.DateTimeFormat("en-CA", {
 });
 
 /** Date -> "YYYY-MM-DDTHH:mm:ss" in Helsinki time, no offset. */
-const toHelsinkiLocal = (date: Date) => {
+export const toHelsinkiLocal = (date: Date) => {
   const p = Object.fromEntries(
     wallClock.formatToParts(date).map(({ type, value }) => [type, value]),
   );
@@ -154,6 +154,20 @@ export const expandEvents = (
   return out.sort((a, b) => a.start.localeCompare(b.start));
 };
 
+/** Events of one calendar in a range. Also used by the studio booking API. */
+export const loadCalendar = async (
+  key: CalendarKey,
+  start: Date,
+  end: Date,
+): Promise<CalendarEvent[]> => {
+  const { id, details } = CALENDARS[key];
+  const response = await fetch(
+    `https://calendar.google.com/calendar/ical/${encodeURIComponent(id)}/public/basic.ics`,
+  );
+  if (!response.ok) throw new Error(`Calendar feed returned ${response.status}`);
+  return expandEvents(await response.text(), start, end, details);
+};
+
 export async function GET(request: Request) {
   const url = new URL(request.url);
   const key = url.searchParams.get("cal") as CalendarKey | null;
@@ -175,20 +189,8 @@ export async function GET(request: Request) {
     return json({ error: "Invalid range" }, 400, false);
   }
 
-  const { id, details } = CALENDARS[key];
-  const feed = `https://calendar.google.com/calendar/ical/${encodeURIComponent(id)}/public/basic.ics`;
-
   try {
-    const response = await fetch(feed);
-    if (!response.ok) {
-      return json(
-        { error: `Calendar feed returned ${response.status}` },
-        502,
-        false,
-      );
-    }
-    const events = expandEvents(await response.text(), start, end, details);
-    return json(events);
+    return json(await loadCalendar(key, start, end));
   } catch (error) {
     console.error("calendar feed failed", key, error);
     return json({ error: "Calendar feed unavailable" }, 502, false);
