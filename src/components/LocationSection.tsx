@@ -1,6 +1,5 @@
 import React from "react";
-import { BOOKING_SERVICES } from "@/config/booking";
-import BookingModal from "./BookingModal";
+import StudioRentButton from "./studio/StudioRentButton";
 
 type LocationSectionProps = {
   eyebrow?: string;
@@ -110,8 +109,8 @@ function LocationSection() {
 
               {/* Booking CTA */}
               <div className="pt-10">
-                <BookingModal
-                  service={BOOKING_SERVICES.studio}
+                <StudioRentButton
+                  target="availability"
                   trigger={
                     <button className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
                       Request a Booking

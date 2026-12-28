@@ -1,9 +1,8 @@
 import HeaderFI from "@/pages/FI/HeaderFI";
-import BookingModal from "@/components/BookingModal";
-import { BOOKING_SERVICES } from "@/config/booking";
+import StudioRentButton from "@/components/studio/StudioRentButton";
+import StudioAvailability from "@/components/studio/StudioAvailability";
 import Section from "@/components/Section";
 import SEO from "@/components/SEO";
-import StudioWeekCalendar from "@/components/calendar/StudioWeekCalendar";
 import StickyFeatureShowcase from "@/components/StickyFeatureShowcase";
 import { studioFeatures } from "@/data/rentStudioFI";
 import { rentalHourlyRates } from "@/data/rentStudio";
@@ -113,8 +112,8 @@ function StudionVuokraus() {
             </p>
 
             <div className="mt-6 md:mt-7">
-              <BookingModal
-                service={BOOKING_SERVICES.studio}
+              <StudioRentButton
+                target="saatavuus"
                 trigger={
                   <button className="inline-flex items-center justify-center px-7 py-3 md:px-8 md:py-4 rounded-full bg-white text-black text-[1.5rem] md:text-[1.5rem] font-medium hover:bg-white/90 transition-colors">
                     Vuokraa studio
@@ -412,8 +411,8 @@ function StudionVuokraus() {
             hinnan kanssa.
           </p>
 
-          <BookingModal
-            service={BOOKING_SERVICES.studio}
+          <StudioRentButton
+            target="saatavuus"
             trigger={
               <button className="mt-8 inline-flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
                 Pyydä varausta
@@ -509,8 +508,8 @@ function StudionVuokraus() {
 
             {/* Varaus CTA */}
             <div className="pt-10">
-              <BookingModal
-                service={BOOKING_SERVICES.studio}
+              <StudioRentButton
+                target="saatavuus"
                 trigger={
                   <button className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
                     Pyydä varausta
@@ -592,8 +591,8 @@ function StudionVuokraus() {
 
         {/* CTA */}
         <div className="mt-16">
-          <BookingModal
-            service={BOOKING_SERVICES.studio}
+          <StudioRentButton
+            target="saatavuus"
             trigger={
               <button className="flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
                 Pyydä varausta
@@ -626,21 +625,7 @@ function StudionVuokraus() {
             </p>
           </div>
 
-          <StudioWeekCalendar
-            sources={["studio", "events"]}
-            language="fi"
-          />
-
-          <div className="mt-16">
-            <BookingModal
-              service={BOOKING_SERVICES.studio}
-              trigger={
-                <button className="flex items-center justify-center px-8 py-4 rounded-full bg-foreground text-background text-[1.5rem] font-medium hover:opacity-90 transition-opacity">
-                  Pyydä varausta
-                </button>
-              }
-            />
-          </div>
+          <StudioAvailability language="fi" buttonLabel="Pyydä varausta" />
         </div>
       </section>
       {/* Vuokrausehdot */}
@@ -822,8 +807,8 @@ function StudionVuokraus() {
               autamme mielellämme.
             </p>
 
-            <BookingModal
-              service={BOOKING_SERVICES.studio}
+            <StudioRentButton
+              target="saatavuus"
               trigger={
                 <button className="inline-block px-8 py-3 text-[1.6rem] font-medium bg-foreground text-background rounded-lg hover:opacity-90 transition-opacity">
                   Lähetä varaustiedustelu

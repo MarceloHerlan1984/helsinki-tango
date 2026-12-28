@@ -1,6 +1,8 @@
 import type { StickyFeature } from "@/components/StickyFeatureShowcase";
 
-export const rentalHourlyRates = { group: 30, individual: 20 };
+import { rentalHourlyRates } from "./rentalRates";
+
+export { rentalHourlyRates };
 
 export const studioFeatures: StickyFeature[] = [
   {

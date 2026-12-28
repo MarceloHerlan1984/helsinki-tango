@@ -78,7 +78,8 @@ const Privacy = () => {
 
           <p>
             We use trusted third-party services to operate our website and
-            manage registrations. These may include Google Forms, Google Maps
+            manage registrations and studio bookings. These may include hosting,
+            database and email providers, Tally, Google Calendar, Google Maps
             and similar providers. These services process data according to
             their own privacy policies and applicable data protection laws.
           </p>
