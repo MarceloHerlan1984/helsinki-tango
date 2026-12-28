@@ -99,7 +99,7 @@ export const forClient = (r: Row, messages: Message[]): ClientBooking => ({
     r.price_cents !== null &&
     !holdExpired(r) &&
     ["awaiting_payment", "confirmed"].includes(r.status)
-      ? { ...paymentDetails(), message: `${r.code} ${r.name}` }
+      ? { ...paymentDetails(), message: r.code }
       : null,
 });
 
