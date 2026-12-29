@@ -37,7 +37,7 @@ const rentFiJsonLd = {
     latitude: 60.1963,
     longitude: 24.9388,
   },
-  priceRange: `${rentalHourlyRates.individual}–${rentalHourlyRates.group} € / tunti arkisin; viikonloput ja tapahtumat hinnoitellaan tapauskohtaisesti`,
+  priceRange: `${rentalHourlyRates.individual}–${rentalHourlyRates.group} € / tunti; yksityistilaisuudet hinnoitellaan tapauskohtaisesti`,
   areaServed: "Helsinki",
   amenityFeature: [
     {
@@ -327,9 +327,9 @@ function StudionVuokraus() {
 
         <p className="my-10 text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground ">
           Joustavaa tanssistudion vuokrausta yksityishenkilöille,
-          yksityistunneille, tanssinopettajille ja ryhmille. Arkisin hinnat ovat
-          selkeät, ja viikonlopuille sekä yksityistilaisuuksille tarjoamme
-          erillisen hinnan.
+          yksityistunneille, tanssinopettajille ja ryhmille. Ryhmävuokraus maksaa
+          saman verran arkisin ja viikonloppuisin, ja yksityistilaisuuksille
+          tarjoamme erillisen hinnan.
         </p>
 
         {/* Hinnoittelu */}
@@ -351,8 +351,8 @@ function StudionVuokraus() {
             </div>
 
             <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
-              Studion vuokraus arkisin tanssitunneille, harjoituksiin, työpajoihin ja muuhun
-              ryhmätoimintaan.
+              Studion vuokraus arkisin ja viikonloppuisin tanssitunneille,
+              harjoituksiin, työpajoihin ja muuhun ryhmätoimintaan.
             </p>
           </div>
 
@@ -374,13 +374,14 @@ function StudionVuokraus() {
 
             <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
               Studion käyttö arkisin yksilöharjoitteluun tai tangon yksityistunneille.
+              Viikonloppuisin {rentalHourlyRates.weekend} € tunnilta.
             </p>
           </div>
 
-          {/* Viikonloput / yksityistilaisuudet */}
+          {/* Yksityistilaisuudet */}
           <div className="border border-border rounded-[var(--radius)] mb- p-8 md:p-10 flex flex-col">
             <p className="uppercase tracking-[0.2em] text-[1.2rem] text-muted-foreground mb-8">
-              VIIKONLOPUT & TAPAHTUMAT
+              YKSITYISTILAISUUDET
             </p>
 
             <div className="mb-8">
@@ -394,8 +395,7 @@ function StudionVuokraus() {
             </div>
 
             <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
-              Viikonloppuvaraukset, yksityistilaisuudet ja erityistoiveet
-              hinnoitellaan varauksen tyypin ja keston mukaan.
+              Yksityistilaisuudet ja erityistoiveet hinnoitellaan varauksen tyypin ja keston mukaan.
             </p>
           </div>
         </div>

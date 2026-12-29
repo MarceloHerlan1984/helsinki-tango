@@ -124,15 +124,25 @@ export const occurrences = (t: Times) =>
     end: fromHelsinki(day, t.startHour + t.hours),
   }));
 
-/** Price in cents, or null when the club sets it (weekends and events). */
+/** Price per hour in cents, or null when the club sets it (events). */
+export const hourlyRateCents = (
+  kind: RentalKind,
+  day: string,
+): number | null =>
+  kind === "event"
+    ? null
+    : (isWeekend(day) ? rentalHourlyRates.weekend : rentalHourlyRates[kind]) *
+      100;
+
+/** Price in cents, or null when the club sets it (events). */
 export const listPriceCents = (
   kind: RentalKind,
   day: string,
   hours: number,
-): number | null =>
-  kind === "event" || isWeekend(day)
-    ? null
-    : rentalHourlyRates[kind] * hours * 100;
+): number | null => {
+  const rate = hourlyRateCents(kind, day);
+  return rate === null ? null : rate * hours;
+};
 
 export const formatEuros = (cents: number, lang: TextLang = "en") => {
   const amount = cents % 100 ? (cents / 100).toFixed(2) : String(cents / 100);

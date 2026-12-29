@@ -48,7 +48,7 @@ export const faqs = [
   {
     question: "Kuinka paljon studion vuokraus maksaa?",
     answer:
-      `Arkisin ryhmävuokrauksen hinta on ${rentalHourlyRates.group} € tunnilta tanssitunneille, harjoituksiin, työpajoihin ja muuhun ryhmätoimintaan. Studion käyttö yksilöharjoitteluun tai tangon yksityistunneille maksaa arkisin ${rentalHourlyRates.individual} € tunnilta. Viikonloppuvaraukset, yksityistilaisuudet ja erityistoiveet hinnoitellaan varauksen tyypin ja keston mukaan.`,
+      `Ryhmävuokrauksen hinta on arkisin ja viikonloppuisin ${rentalHourlyRates.group} € tunnilta tanssitunneille, harjoituksiin, työpajoihin ja muuhun ryhmätoimintaan. Studion käyttö yksilöharjoitteluun tai tangon yksityistunneille maksaa arkisin ${rentalHourlyRates.individual} € ja viikonloppuisin ${rentalHourlyRates.weekend} € tunnilta. Yksityistilaisuudet ja erityistoiveet hinnoitellaan varauksen tyypin ja keston mukaan.`,
   },
   {
     question: "Kuinka monta henkilöä studioon mahtuu?",
@@ -63,7 +63,7 @@ export const faqs = [
   {
     question: "Voinko vuokrata studion yksityistunteja varten?",
     answer:
-      `Kyllä. Yksilöharjoittelua ja yksityistunteja voi varata studion vapaiden vuokrausaikojen puitteissa. Studion käyttö yksilöharjoitteluun tai tangon yksityistunneille maksaa arkisin ${rentalHourlyRates.individual} € tunnilta.`,
+      `Kyllä. Yksilöharjoittelua ja yksityistunteja voi varata studion vapaiden vuokrausaikojen puitteissa. Studion käyttö yksilöharjoitteluun tai tangon yksityistunneille maksaa arkisin ${rentalHourlyRates.individual} € ja viikonloppuisin ${rentalHourlyRates.weekend} € tunnilta.`,
   },
   {
     question: "Voinko käyttää studiota valokuvaukseen tai videokuvaukseen?",
@@ -73,7 +73,7 @@ export const faqs = [
   {
     question: "Voinko vuokrata studion viikonloppuisin?",
     answer:
-      "Kyllä, viikonloppuvuokrauksia voi olla saatavilla aikataulun mukaan. Viikonloppuvaraukset, yksityistilaisuudet ja erityistoiveet hinnoitellaan varauksen tyypin ja keston mukaan. Ota yhteyttä ja pyydä saatavuus sekä tarjous.",
+      `Kyllä, viikonloppuvuokrauksia on saatavilla aikataulun mukaan, ja ne maksavat ${rentalHourlyRates.weekend} € tunnilta. Yksityistilaisuudet ja erityistoiveet hinnoitellaan varauksen tyypin ja keston mukaan. Valitse vapaa aika tämän sivun kalenterista ja lähetä pyyntö.`,
   },
   {
     question: "Voinko peruuttaa varaukseni?",

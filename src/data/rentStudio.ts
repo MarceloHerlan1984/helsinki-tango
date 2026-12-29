@@ -51,7 +51,7 @@ export const faqs = [
   {
     question: "How much does it cost to rent the studio?",
     answer:
-      `During weekdays, group rentals are €${rentalHourlyRates.group} per hour for dance classes, rehearsals, workshops and other group activities. Studio use for individual training or private tango lessons is €${rentalHourlyRates.individual} per hour on weekdays. Weekend bookings, private events and special requests are priced according to the type and duration of the booking.`,
+      `Group rentals are €${rentalHourlyRates.group} per hour, on weekdays and at weekends, for dance classes, rehearsals, workshops and other group activities. Studio use for individual training or private tango lessons is €${rentalHourlyRates.individual} per hour on weekdays and €${rentalHourlyRates.weekend} per hour at weekends. Private events and special requests are priced according to the type and duration of the booking.`,
   },
   {
     question: "How many people can the studio accommodate?",
@@ -66,7 +66,7 @@ export const faqs = [
   {
     question: "Can I use the studio for private lessons?",
     answer:
-      `Yes. Individual training and private lessons can be booked during the available rental hours. The rate for individual training or private tango lessons is €${rentalHourlyRates.individual} per hour on weekdays.`,
+      `Yes. Individual training and private lessons can be booked during the available rental hours. The rate for individual training or private tango lessons is €${rentalHourlyRates.individual} per hour on weekdays and €${rentalHourlyRates.weekend} per hour at weekends.`,
   },
   {
     question: "Can I use the studio for photography or filming?",
@@ -76,7 +76,7 @@ export const faqs = [
   {
     question: "Can I rent the studio on weekends?",
     answer:
-      "Yes, weekend rentals may be available depending on our schedule. Weekend bookings, private events and special requests are priced according to the type and duration of the booking. Please contact us to request availability and a quote.",
+      `Yes, weekend rentals are available depending on our schedule and cost €${rentalHourlyRates.weekend} per hour. Private events and special requests are priced according to the type and duration of the booking. Choose a free time in the calendar on this page to send a request.`,
   },
   {
     question: "Can I cancel my booking?",

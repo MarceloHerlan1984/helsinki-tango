@@ -182,12 +182,15 @@ const busy = async () =>
     ).json()
   ).busy as { start: string; end: string }[];
 
-test("prices follow the published weekday rates; weekends are on request", () => {
+test("prices follow the published rates; only events are on request", () => {
   expect(isWeekend(day)).toBe(false);
-  expect(listPriceCents("group", day, 2)).toBe(6000);
+  expect(listPriceCents("group", day, 2)).toBe(5000);
   expect(listPriceCents("individual", day, 3)).toBe(6000);
   expect(listPriceCents("event", day, 2)).toBeNull();
-  expect(listPriceCents("group", addDays(day, 5), 2)).toBeNull();
+  expect(isWeekend(addDays(day, 5))).toBe(true);
+  expect(listPriceCents("group", addDays(day, 5), 2)).toBe(5000);
+  expect(listPriceCents("individual", addDays(day, 5), 2)).toBe(5000);
+  expect(listPriceCents("event", addDays(day, 5), 2)).toBeNull();
 });
 
 test("weekly rentals keep their Helsinki hour when the clocks change", () => {
@@ -257,7 +260,7 @@ test("a request emails both sides and reserves nothing yet", async () => {
   expect(await busy()).toEqual([]);
   const b = await find("Laura");
   lauraId = b.id;
-  expect(b).toMatchObject({ status: "new", priceCents: 6000 });
+  expect(b).toMatchObject({ status: "new", priceCents: 5000 });
 });
 
 test("the private link needs its signature and shows no internal data", async () => {

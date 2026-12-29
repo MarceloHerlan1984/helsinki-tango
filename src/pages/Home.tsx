@@ -62,7 +62,7 @@ const homeJsonLd = [
       addressCountry: "FI",
     },
     areaServed: "Helsinki",
-    priceRange: `€${rentalHourlyRates.individual}–€${rentalHourlyRates.group} / hour on weekdays; custom pricing for weekends & events`,
+    priceRange: `€${rentalHourlyRates.individual}–€${rentalHourlyRates.group} / hour; custom pricing for private events`,
   },
   {
     "@context": "https://schema.org",

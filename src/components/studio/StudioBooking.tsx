@@ -14,7 +14,7 @@ import {
   formatEuros,
   formatHours,
   helsinkiToday,
-  isWeekend,
+  hourlyRateCents,
   listPriceCents,
   localHour,
   weekStart,
@@ -22,7 +22,6 @@ import {
   type Lang,
   type RentalKind,
 } from "@/lib/studioBooking";
-import { rentalHourlyRates } from "@/data/rentStudio";
 import { cn } from "@/lib/utils";
 import { inputCls, labelCls, primaryBtn, roundBtn, secondaryBtn } from "./styles";
 
@@ -326,15 +325,18 @@ const StudioBooking = ({ lang }: { lang: Lang }) => {
             {slot && (
               <>
                 <div className="space-y-2">
-                  {(["group", "individual", "event"] as const).map((k) => (
+                  {(["group", "individual", "event"] as const).map((k) => {
+                    const rate = hourlyRateCents(k, slot.day);
+                    return (
                     <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}
                       className={cn("flex w-full min-h-[50px] items-center justify-between gap-3 rounded-lg border-2 px-4 py-2 text-left text-[1.5rem] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground", kind === k ? "border-[#d92632]" : "border-border")}>
                       <span className="font-medium">{t.kinds[k]}</span>
                       <span className="whitespace-nowrap">
-                        {k === "event" || isWeekend(slot.day) ? t.onRequest : `${formatEuros(rentalHourlyRates[k] * 100, lang)} ${t.perHour}`}
+                        {rate === null ? t.onRequest : `${formatEuros(rate, lang)} ${t.perHour}`}
                       </span>
                     </button>
-                  ))}
+                    );
+                  })}
                 </div>
                 <div className="flex items-baseline justify-between gap-4 border-y border-border py-4 text-[1.5rem]">
                   <span>{cents === null ? t.weSend : `${hours} × ${formatEuros(cents / hours, lang)}`}</span>

@@ -3,8 +3,9 @@ import { pricing, youthDiscount } from "../src/data/classes";
 import { pricing as pricingFI, youthDiscount as youthDiscountFI } from "../src/data/classesFI";
 import { rentalHourlyRates } from "../src/data/rentStudio";
 
-test("weekday group studio rental costs €30 per hour", () => {
-  expect(rentalHourlyRates.group).toBe(30);
+test("group studio rental costs €25 per hour, weekends included", () => {
+  expect(rentalHourlyRates.group).toBe(25);
+  expect(rentalHourlyRates.weekend).toBe(25);
 });
 
 test("weekday individual and private studio rental costs €20 per hour", () => {

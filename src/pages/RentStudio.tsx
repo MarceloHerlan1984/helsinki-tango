@@ -34,7 +34,7 @@ const rentJsonLd = {
     addressCountry: "FI",
   },
   geo: { "@type": "GeoCoordinates", latitude: 60.1963, longitude: 24.9388 },
-  priceRange: `€${rentalHourlyRates.individual}–€${rentalHourlyRates.group} / hour on weekdays; custom pricing for weekends & events`,
+  priceRange: `€${rentalHourlyRates.individual}–€${rentalHourlyRates.group} / hour; custom pricing for private events`,
   areaServed: "Helsinki",
   amenityFeature: [
     { "@type": "LocationFeatureSpecification", name: "Wooden dance floor" },
@@ -346,8 +346,8 @@ function RentStudio() {
 
             <p className="mt-10 text-[1.8rem] md:text-[2rem] leading-[1.8] text-muted-foreground max-w-3xl">
               Flexible studio rental for individuals, private lessons, dance
-              teachers and groups. Weekday rates are kept simple, with custom
-              pricing available for weekends and private events.
+              teachers and groups. Group rental costs the same on weekdays and at
+              weekends, with custom pricing for private events.
             </p>
           </div>
 
@@ -370,8 +370,8 @@ function RentStudio() {
               </div>
 
               <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
-                Weekday rental for dance classes, rehearsals, workshops and
-                other group activities.
+                Weekdays and weekends, for dance classes, rehearsals, workshops
+                and other group activities.
               </p>
             </div>
 
@@ -393,14 +393,14 @@ function RentStudio() {
 
               <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
                 Weekday studio use for individual training or private tango
-                lessons.
+                lessons. €{rentalHourlyRates.weekend} per hour at weekends.
               </p>
             </div>
 
-            {/* Weekends / private events */}
+            {/* Private events */}
             <div className="border border-border rounded-[var(--radius)] p-8 md:p-10 flex flex-col">
               <p className="uppercase tracking-[0.2em] text-[1.2rem] text-muted-foreground mb-8">
-                WEEKENDS & EVENTS
+                PRIVATE EVENTS
               </p>
 
               <div className="mb-8">
@@ -414,8 +414,7 @@ function RentStudio() {
               </div>
 
               <p className="text-[1.7rem] leading-[1.8] text-muted-foreground">
-                Weekend bookings, private events and special requests are priced
-                according to the type and duration of the booking.
+                Private events and special requests are priced according to the type and duration of the booking.
               </p>
             </div>
           </div>
