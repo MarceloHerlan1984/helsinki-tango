@@ -42,6 +42,14 @@ export const studioFeatures: StickyFeature[] = [
     image: "/classes/g9.jpg",
     imageAlt: "Oleskelutila Tango Club Helsinki -studiossa",
   },
+  {
+    number: "06",
+    title: "Balettitangot, pöydät ja tuolit",
+    description:
+      "Kaksi kiinteää ja neljä siirrettävää balettitankoa sekä 10 pöytää ja 30 tuolia työpajoihin, kursseihin ja tapahtumiin.",
+    image: "/classes/g27.jpeg",
+    imageAlt: "Tanssija korkokengissä siirrettävän tangon äärellä Tango Club Helsinki -studiossa",
+  },
 ];
 
 export const faqs = [
@@ -83,12 +91,12 @@ export const faqs = [
   {
     question: "Mitä varusteita studiossa on?",
     answer:
-      "Studiossa on ammattitason puulattia, suuret seinäpeilit, ohjelmoitava LED-valaistus, viihtyisä oleskelutila, kahvinkeitin, mikroaaltouuni, jääkaappi, yksityinen suihku, hyvä ilmanvaihto sekä pieni määrä kuntosalivälineitä lämmittelyä varten.",
+      "Studiossa on ammattitason puulattia, suuret seinäpeilit, ohjelmoitava LED-valaistus, viihtyisä oleskelutila, kahvinkeitin, mikroaaltouuni, jääkaappi, yksityinen suihku, hyvä ilmanvaihto, kaksi kiinteää ja neljä siirrettävää balettitankoa, 10 pöytää, 30 tuolia sekä pieni määrä kuntosalivälineitä lämmittelyä varten.",
   },
   {
     question: "Millaisia tanssikenkiä voin käyttää?",
     answer:
-      "Tanssilattialla saa käyttää vain puhtaita sisäkenkiä tai sukkia. Ulkokenkien tai lattiaa naarmuttavien tai jälkiä jättävien jalkineiden käyttö ei ole sallittua.",
+      "Puhtaita sisäkenkiä tai sukkia. Korkokengät ja flamencokengät ovat tervetulleita, kunhan niitä käytetään vain sisällä. Ulkokenkiä ei saa käyttää tanssilattialla. Jos käytät muita kovapohjaisia kenkiä, kuten steppi- tai irlantilaisen tanssin kenkiä, kysy meiltä ennen varaamista.",
   },
   {
     question: "Miten voin pyytää varausta?",

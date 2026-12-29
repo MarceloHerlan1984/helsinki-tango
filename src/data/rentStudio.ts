@@ -45,6 +45,14 @@ export const studioFeatures: StickyFeature[] = [
     image: "/classes/g9.jpg",
     imageAlt: "Lounge area inside Tango Club Helsinki studio",
   },
+  {
+    number: "06",
+    title: "Barres, Tables & Chairs",
+    description:
+      "Two fixed and four portable ballet barres, plus 10 tables and 30 chairs for workshops, courses and events.",
+    image: "/classes/g27.jpeg",
+    imageAlt: "Dancer in heels at a portable barre at Tango Club Helsinki",
+  },
 ];
 
 export const faqs = [
@@ -86,12 +94,12 @@ export const faqs = [
   {
     question: "What equipment is available in the studio?",
     answer:
-      "The studio has a professional wooden dance floor, large wall mirrors, programmable LED lighting, a comfortable lounge area, coffee machine, microwave, refrigerator, private shower, good ventilation and small gym equipment for warm-up.",
+      "The studio has a professional wooden dance floor, large wall mirrors, programmable LED lighting, a comfortable lounge area, coffee machine, microwave, refrigerator, private shower, good ventilation, two fixed and four portable ballet barres, 10 tables, 30 chairs and small gym equipment for warm-up.",
   },
   {
     question: "What kind of shoes can I wear?",
     answer:
-      "Only clean indoor shoes or socks are allowed on the dance floor. Please do not use outdoor shoes or footwear that could damage or mark the floor.",
+      "Clean indoor shoes or socks. Dance heels and flamenco shoes are welcome, as long as they are only used indoors. Please do not wear outdoor shoes on the dance floor. If you use other hard-soled shoes, such as tap or Irish dance shoes, ask us before you book.",
   },
   {
     question: "How do I request a booking?",

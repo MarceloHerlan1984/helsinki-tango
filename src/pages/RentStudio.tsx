@@ -41,6 +41,8 @@ const rentJsonLd = {
     { "@type": "LocationFeatureSpecification", name: "Wall mirrors" },
     { "@type": "LocationFeatureSpecification", name: "LED lighting" },
     { "@type": "LocationFeatureSpecification", name: "Private shower" },
+    { "@type": "LocationFeatureSpecification", name: "Ballet barres" },
+    { "@type": "LocationFeatureSpecification", name: "Tables and chairs" },
   ],
 };
 

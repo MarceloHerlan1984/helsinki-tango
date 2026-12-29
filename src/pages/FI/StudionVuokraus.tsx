@@ -56,6 +56,14 @@ const rentFiJsonLd = {
       "@type": "LocationFeatureSpecification",
       name: "Yksityinen suihku",
     },
+    {
+      "@type": "LocationFeatureSpecification",
+      name: "Balettitangot",
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      name: "Pöydät ja tuolit",
+    },
   ],
 };
 
